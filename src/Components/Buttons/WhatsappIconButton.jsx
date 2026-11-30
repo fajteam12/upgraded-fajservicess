@@ -10,6 +10,7 @@ const WhatsappIconButton = ({
       className="whatsapp-now-btn"
       target="_blank"
       rel="noopener noreferrer"
+      aria-label="Chat with us on WhatsApp (opens in a new tab)"
     >
       <svg className="whatsapp-icon" width="250" height="80" viewBox="0 0 209 63" fill="none" xmlns="http://www.w3.org/2000/svg">
       <g filter="url(#filter0_d_549_24680)">
