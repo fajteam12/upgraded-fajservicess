@@ -26,7 +26,7 @@ const Services2 = () => {
               </div>
               <div className="cs_card_content_wrapper cs_white_bg">
                 <div className="cs_card_content">
-                  <Link to={item.btnLink} className="cs_card_thumbnail">
+                  <Link to={item.btnLink} className="cs_card_thumbnail" aria-label={`View details for ${item.title}`}>
                     <img src={`${import.meta.env.BASE_URL}${item.img}`} alt="Service Image" />
                   </Link>
                   <div className="cs_card_info cs_bg_filed" data-src="/assets/img/card_bg_1.svg">

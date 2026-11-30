@@ -28,7 +28,7 @@ const Video1 = () => {
             <div className="cs_section_heading cs_style_1 cs_mb_47 text-center">
               <h2 className="cs_section_title cs_fs_50 cs_white_color mb-0 wow fadeInUp">We Provide Awesome Repair <br/> Maintenance Services.</h2>
             </div>
-            <a onClick={handelClick} className="cs_video_open wow zoomIn" data-wow-delay="0.3s">
+            <a href="#video" onClick={handelClick} className="cs_video_open wow zoomIn" data-wow-delay="0.3s" aria-label="Play video" role="button">
               <span className="cs_player_btn cs_center">
                 <span></span>
               </span>

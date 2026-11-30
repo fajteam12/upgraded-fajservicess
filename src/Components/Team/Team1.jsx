@@ -45,10 +45,10 @@ const Team1 = () => {
                 <div className="cs_team_thumbnail cs_mb_10">
                   <img src={`${import.meta.env.BASE_URL}${item.img}`} alt="Team Member Image" />
                   <div className="cs_social_btns cs_style_1 cs_white_bg">
-                    <Link to={item.linkedin} className="cs_social_btn cs_center"><i className="bi bi-linkedin"></i></Link>
-                    <Link to={item.twitter} className="cs_social_btn cs_center"><i className="bi bi-twitter"></i></Link>
-                    <Link to={item.facebook} className="cs_social_btn cs_center"><i className="bi bi-facebook"></i></Link>
-                    <Link to={item.youtube} className="cs_social_btn cs_center"><i className="bi bi-youtube"></i></Link>
+                    <Link to={item.linkedin} className="cs_social_btn cs_center" aria-label="LinkedIn profile"><i className="bi bi-linkedin"></i></Link>
+                    <Link to={item.twitter} className="cs_social_btn cs_center" aria-label="Twitter profile"><i className="bi bi-twitter"></i></Link>
+                    <Link to={item.facebook} className="cs_social_btn cs_center" aria-label="Facebook profile"><i className="bi bi-facebook"></i></Link>
+                    <Link to={item.youtube} className="cs_social_btn cs_center" aria-label="YouTube profile"><i className="bi bi-youtube"></i></Link>
                   </div>
                   <span className="cs_share_btn cs_center">
                   <i className="bi bi-dash"></i>

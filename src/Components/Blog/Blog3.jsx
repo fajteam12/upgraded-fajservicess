@@ -87,7 +87,7 @@ const Blog3 = () => {
             {data.slice(0, 3).map((item, i) => (
               <div key={i} className="col-lg-4">
                 <div className="cs_post cs_style_1">
-                  <Link to={`/blog/${item.slug}/`} className="cs_post_thumbnail">
+                  <Link to={`/blog/${item.slug}/`} className="cs_post_thumbnail" aria-label={`Read article: ${item.title}`}>
                     <img 
                       src={getImageSrc(item.img)} 
                       alt={item.title}

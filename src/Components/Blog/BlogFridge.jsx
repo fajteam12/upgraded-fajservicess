@@ -124,6 +124,7 @@ const BlogFridge = () => {
                     <Link
                       to={`/blog/${item.slug}/`}
                       className="cs_text_btn cs_style_1 cs_logo_blue cs_white_color"
+                      aria-label={`Read article: ${item.title}`}
                     >
                       <svg
                         width="16"

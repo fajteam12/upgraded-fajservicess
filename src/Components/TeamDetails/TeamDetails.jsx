@@ -45,10 +45,10 @@ const TeamDetails = () => {
                 </div>
               </div>
               <div className="cs_social_btns cs_style_1 cs_mb_31">
-                <a href="#" className="cs_center cs_radius_50"><i className="bi bi-facebook"></i></a>
-                <a href="#" className="cs_center cs_radius_50"><i className="bi bi-youtube"></i></a>
-                <a href="#" className="cs_center cs_radius_50"><i className="bi bi-twitter"></i></a>
-                <a href="#" className="cs_center cs_radius_50"><i className="bi bi-linkedin"></i></a>
+                <a href="#" className="cs_center cs_radius_50" aria-label="Follow on Facebook"><i className="bi bi-facebook"></i></a>
+                <a href="#" className="cs_center cs_radius_50" aria-label="Follow on YouTube"><i className="bi bi-youtube"></i></a>
+                <a href="#" className="cs_center cs_radius_50" aria-label="Follow on X"><i className="bi bi-twitter"></i></a>
+                <a href="#" className="cs_center cs_radius_50" aria-label="Follow on LinkedIn"><i className="bi bi-linkedin"></i></a>
               </div>
               <div className="cs_progress_skills_wrapper">
                 <h3 className="cs_fs_30 cs_mb_23">Professional Skills</h3>

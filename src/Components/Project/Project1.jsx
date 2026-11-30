@@ -81,7 +81,7 @@ const Project1 = () => {
               {data.map((item, i) => (
                 <div key={i} className="col-xl-3 col-md-6 wow fadeInLeft">
                   <div className="cs_card cs_style_2 position-relative">
-                    <Link to={item.serviceLink} className="cs_card_thumbnail position-relative">
+                    <Link to={item.serviceLink} className="cs_card_thumbnail position-relative" aria-label={`View project: ${item.title || "Portfolio Project"}`}>
                       <img 
                         src={getImageSrc(item.img)} 
                         alt={item.title || "Portfolio Image"}

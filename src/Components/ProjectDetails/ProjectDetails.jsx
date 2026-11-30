@@ -62,10 +62,10 @@ const ProjectDetails = () => {
                       </div>
                     </div>
                     <div className="cs_social_btns cs_style_1">
-                      <a href="#"  className="cs_center cs_radius_50"><i className="bi bi-linkedin"></i></a>
-                      <a href="#"  className="cs_center cs_radius_50"><i className="bi bi-twitter"></i></a>
-                      <a href="#"  className="cs_center cs_radius_50"><i className="bi bi-youtube"></i></a>
-                      <a href="#"  className="cs_center cs_radius_50"><i className="bi bi-facebook"></i></a>
+                      <a href="#" className="cs_center cs_radius_50" aria-label="Follow FAJ on LinkedIn"><i className="bi bi-linkedin"></i></a>
+                      <a href="#" className="cs_center cs_radius_50" aria-label="Follow FAJ on X"><i className="bi bi-twitter"></i></a>
+                      <a href="#" className="cs_center cs_radius_50" aria-label="Follow FAJ on YouTube"><i className="bi bi-youtube"></i></a>
+                      <a href="#" className="cs_center cs_radius_50" aria-label="Follow FAJ on Facebook"><i className="bi bi-facebook"></i></a>
                     </div>
                   </div>
                 </div>

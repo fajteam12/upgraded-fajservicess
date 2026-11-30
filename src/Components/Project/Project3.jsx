@@ -39,7 +39,7 @@ const Project3 = () => {
                     <h3 className="cs_fs_20 cs_semibold cs_white_color mb-0"><Link to="/project/project-details">{item.title}</Link></h3>
                     <p className="cs_white_color mb-0">{item.desc}</p>
                 </div>
-                <Link to="/project/project-details" className="cs_text_btn cs_style_1 cs_bold cs_white_color cs_accent_bg">
+                <Link to="/project/project-details" className="cs_text_btn cs_style_1 cs_bold cs_white_color cs_accent_bg" aria-label={`View details for ${item.title}`}>
                     <img src={`${import.meta.env.BASE_URL}img/icons/arrow_long.svg`} alt="Arrow Icon" />
                 </Link>
                 </div>

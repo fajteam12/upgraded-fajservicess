@@ -77,7 +77,7 @@ const BlogCard = memo(({ item }) => (
             <Link to={`/blog/${item.slug}/`}>{item.title}</Link>
           </h3>
           <p className="cs_mb_15">{item.shortdesc}</p>
-          <Link to={`/blog/${item.slug}/`} className="cs_text_btn cs_style_1 cs_logo_blue cs_white_color">
+          <Link to={`/blog/${item.slug}/`} className="cs_text_btn cs_style_1 cs_logo_blue cs_white_color" aria-label={`Read article: ${item.title}`}>
             {ArrowRight}
           </Link>
         </div>
