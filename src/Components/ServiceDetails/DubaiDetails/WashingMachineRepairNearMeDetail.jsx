@@ -37,8 +37,8 @@ const getImageSrc = (imgPath) => {
 };
 const WashingMachineRepairNearMeDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
   // For SEO
-  const metatitle = String(titleSeo || "WashingMachineRepairNearMe");
-  const metadescription = String(description || "Looking Washing Machine repair near me in Dubai? Call us 043300002 for same-day Bosch, LG, Electrolux, Daewoo washing machine repair");
+  const metatitle = String(titleSeo || "Repair Near Me for Washing Machine & Service Centre");
+  const metadescription = String(description || "Looking for repair near me of washing machine in Dubai? Contact us at 043300002 for same-day washer and dryer maintenance services Sharjah");
   const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
   const metaKeyword = String(Keyword || "Washing machine Repair Near Me, Washing machine Service Near Me");
   const metaURL = String(URL || "https://www.fajservices.ae/dubai/washing-machine-repair-near-me/");

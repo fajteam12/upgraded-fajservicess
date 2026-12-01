@@ -5,7 +5,7 @@
 
 const seoData = {
   title: "Best Gas Cooker Repair | Cooking Range Service Near You, Dubai",
-  description: "Need gas cooker repair in Dubai? Book our top-rated service for electric stove, hood, & chimney. Get quick fixes for cooking ranges and induction repairs",
+  description: "Need gas cooker repair in Dubai? Book your electric stove, hood & chimney, hood service. Get fast fixes for cooking range and induction cookers.",
   keywords: "Gas Cooker Repair, Gas Stove Repair, Cooking Range Service, Induction Repair, Dubai, Sharjah, electric stove repair, gas burner fix",
   author: "FAJ Technical Services L.L.C",
   businessName: "FAJ Technical Services L.L.C",

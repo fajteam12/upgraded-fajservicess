@@ -456,8 +456,8 @@ export const contactData = {
 
 // SEO Metadata
 export const seoData = {
-  title: "Ecovacs Vacuum Cleaner Repair & Deebot Service Dubai",
-  description: "Professional Ecovacs robot vacuum repair in Dubai. Fast same-day service for DEEBOT X2, T30, T20, N20, WINBOT window cleaners, OMNI docks, and battery repairs.",
+  title: "Best Ecovacs Vacuum Cleaner Repair & Deebot Service in Dubai",
+  description: "Get fast Ecovacs robot vacuum repair in Dubai. Affordable prices service for Deebot X2, T30, T20, N20, Winbot window cleaner, OMNI docks & battery fix.",
   keywords: "ecovacs vacuum repair dubai, deebot repair dubai, ecovacs service center dubai, ecovacs winbot repair, deebot battery replacement, robot vacuum repair dubai",
   canonical: "https://www.fajservices.ae/services/home-appliances-repair/ecovacs-vacuum-cleaner-repair-and-service-in-dubai/",
   author: "FAJ Technical Services L.L.C"

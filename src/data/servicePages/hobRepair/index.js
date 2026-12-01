@@ -5,8 +5,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Induction Hob Repair and Cooktop Service Center Near You, Dubai",
-  description: "Having issues with your hob repair in Dubai? Book a service with us for the best gas or electric stove and cooker service nearby, with a parts warranty",
+  title: "Best Gas Hob Repair and Cooktop Service Center in Dubai",
+  description: "Get fast gas hob repair in Dubai. We fix burners, ignition, injectors & flame the same day. Expert technicians provide electric stove services at our center.",
   keywords: "Electric Hob Repair, Gas Hob Repair, Gas Hob Service",
   author: "FAJ Technical Services L.L.C",
   businessName: "Hob Repair & Service | Gas & Electric Stove Repairs in Dubai - FAJ Technical Services L.L.C",

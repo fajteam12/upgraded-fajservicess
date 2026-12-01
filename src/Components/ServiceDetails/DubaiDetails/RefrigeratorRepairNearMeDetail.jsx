@@ -37,7 +37,7 @@ const getImageSrc = (imgPath) => {
 };
 const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
   // For SEO
-  const metatitle = String(titleSeo || "Refrigerator Repair Near Me - Appliance Repair Near Me - FAJ");
+  const metatitle = String(titleSeo || "Repair Near Me for Refrigerator & Service Centre");
   const metadescription = String(description || "Looking for repair near me of refrigerator in Dubai? Contact us at 043300002 for same-day fridge​ or freezer maintenance services Sharjah");
   const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
   const metaKeyword = String(Keyword || "Refrigerator Repair Near Me, Refrigerator Service Near Me, Fridge Repair Near Me, Refrigerator Maintenance Near Me");

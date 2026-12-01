@@ -3,8 +3,8 @@
 // ==========================================================================
 
 const seoData = {
-  "title": "Best Coffee Machine Service Center | Coffee Machine Repair UAE",
-  "description": "Fast Coffee Machine service centre. Call FAJ for home / office espresso repair & top coffee maker maintenance near you Dubai. خدمات صيانة وإصلاح آلات القهو",
+  "title": "Coffee Machine Service Center | Coffee Machine Repair in Dubai",
+  "description": "Best coffee machine repair in Dubai. Get affordable prices for espresso machine service centre & coffee maker maintenance near you. خدمات وإصلاح آلات القهو",
   "keywords": "Coffee Machine Repair, Coffee Machine Service, Coffee Machine Descaling, Coffee Machine Service Center",
   "author": "FAJ Technical Services L.L.C.",
   "businessName": "FAJ Coffee Machine Service Center",

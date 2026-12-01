@@ -456,8 +456,8 @@ export const contactData = {
 
 // SEO Metadata
 export const seoData = {
-  title: "Roborock Vacuum Cleaner Repair & Service Center Dubai",
-  description: "Professional Roborock robot vacuum repair in Dubai. Fast same-day service for S8 MaxV, Qrevo, Q7, Dyad Pro, RockDock stations, LiDAR errors, and battery repairs.",
+  title: "Best Roborock Vacuum Cleaner Repair & Service Center in Dubai",
+  description: "Get fast Roborock robot vacuum repair in Dubai. Affordable price service for S8 MaxV, Qrevo, Q7, Dyad Pro, RockDock station, LiDAR errors, & battery fix",
   keywords: "roborock vacuum repair dubai, roborock service center dubai, roborock s8 repair, roborock battery replacement, roborock lidar repair, robot vacuum service dubai",
   canonical: "https://www.fajservices.ae/services/home-appliances-repair/roborock-vacuum-cleaner-repair-service-in-dubai/",
   author: "FAJ Technical Services L.L.C"

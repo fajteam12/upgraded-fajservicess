@@ -3,9 +3,9 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Coffee Machine Maintenance in UAE | Home, Office & Commercial",
+  title: "Best Coffee Machine Maintenance - Espresso Machine Services",
   description:
-    "We provide the best coffee machine maintenance contract (AMC) in UAE. Regular service of espresso machine & coffee equipment can help save costs",
+    "Fast, reliable coffee machine maintenance contract (AMC) in UAE. Regular service of espresso machines & coffee equipment can help save costs",
   keywords:
     "coffee machine repair Dubai, coffee machine service center, espresso machine repair UAE, coffee machine cleaning, coffee machine descaling, coffee machine AMC",
   author: "FAJ Technical Services L.L.C",
