@@ -64,7 +64,7 @@ const contactData = {
 
 const heroData = {
   title:
-    "BEST MEAT GRINDER REPAIR AND FOOD EQUIPMENT MAINTENANCE SERVICES NEAR YOU, IN DUBAI, UAE",
+    "Best Meat Grinder Repair And Food Equipment Maintenance Services",
   paragraphs: [
     "Experience reliable and fast maintenance services in Dubai with FAJ, a registered company since 2010. If you need effective meat grinder repair, trust the professionals at FAJ to ensure your grinder operates perfectly.",
     "Our skilled technicians can address electrical issues, motor malfunctions, and blade problems, repairing your meat grinder to working order at a fraction of the cost of purchasing a new one. We prioritize customer satisfaction and timely service to help extend the life of your appliance."
@@ -88,7 +88,7 @@ const heroData = {
   image: {
     id: "kitchen-equipment-service-page-new-design-images/meat-grinder-services-top",
     src: "/img/kitchen-equipment-service-page-new-design-images/meat-grinder-services-top.webp",
-    alt: "Best Meat Grinder Repair and Food Equipment Maintenance Services Near You, in Dubai, UAE",
+    alt: "Best Meat Grinder Repair And Food Equipment Maintenance Services",
     width: 1024,
     height: 1024
   },

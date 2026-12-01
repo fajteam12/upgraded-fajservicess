@@ -56,7 +56,7 @@ const contactData = {
 
 const heroData = {
   title:
-    "BEST COMMERCIAL COOKING APPLIANCES REPAIR & MAINTENANCE SERVICING NEAR YOU IN DUBAI, UAE",
+    "Best Commercial Cooking Appliances Repair & Maintenance Services",
   paragraphs: [
     "FAJ, established in 2010, specialises in minimising downtime for the catering industry through repair and annual maintenance contracts. Our catering division supplies, installs, repairs, and maintains commercial catering and warewashing equipment.",
     "We provide services ranging from emergency repairs on electric and gas catering appliances to complete commercial kitchen installations, as well as repair and maintenance services tailored to businesses of all sizes"
@@ -80,7 +80,7 @@ const heroData = {
   image: {
     id: "kitchen-equipment-service-page-new-design-images/commercial-cooking-appliance-services",
     src: "/img/kitchen-equipment-service-page-new-design-images/commercial-cooking-appliance-services.webp",
-    alt: "Best Commercial Cooking Appliances Repair & Maintenance Servicing Near You in Dubai, UAE",
+    alt: "Best Commercial Cooking Appliances Repair & Maintenance Services",
     width: 1024,
     height: 1024
   },

@@ -158,7 +158,7 @@ const contactData = {
 
 // Section 1: Hero
 const heroData = {
-  title: "Trusted Commercial Ice Maker Repair and Maintenance Services Near You, in Dubai, UAE",
+  title: "Best Commercial Ice Maker Repair & Maintenance Services in Dubai",
   hideSubtitle: true,
   paragraphs: [
     "If you need urgent ice maker repair service in Dubai, you've come to the right place! FAJ has been a trusted maintenance provider since 2010. We also specialise in commercial ice machine repairs, ensuring that businesses always have a reliable supply of ice.",

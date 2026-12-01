@@ -118,7 +118,7 @@ const contactData = {
 // Section 1: Hero (Figma Section 1, node 358:4254)
 const heroData = {
   title:
-    "Top-Rated Commercial Refrigeration Maintenance Contract Services - AMC in Dubai, UAE",
+    "Best Commercial Refrigeration Annual Maintenance Contract Services - AMC",
   hideSubtitle: true,
   paragraphs: [
     "Keep your cold room, walk-in cooler, freezer and chiller system running efficiently year-round with an Annual Maintenance Contract (AMC)."

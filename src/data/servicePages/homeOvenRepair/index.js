@@ -237,7 +237,7 @@ const contactData = {
 
 // Section 1: Hero
 const heroData = {
-  title: "Expert Oven Repair and Gas & Electric Oven Service Center Near You",
+  title: "Best Oven Repair & Gas & Electric Oven Service Center in Dubai",
   hideSubtitle: true,
   paragraphs: [
     {
@@ -287,7 +287,7 @@ const heroData = {
   image: {
     id: "home-appliances-repair-new-design-images/oven-repair-top-hero",
     src: "/img/home-appliances-repair-new-design-images/oven-repair-top-hero.webp",
-    alt: "Expert Oven Repair and Gas & Electric Oven Service Center Near You",
+    alt: "Best Oven Repair & Gas & Electric Oven Service Center in Dubai",
     width: 853,
     height: 853,
   },

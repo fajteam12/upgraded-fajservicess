@@ -47,8 +47,8 @@ const ElectricalServiceDetail = ({ subtitle, title, reviewsbg, titleSeo, descrip
 
   // For SEO
   const metaImage = "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/professional-electricians-at-work/public";
-  const metatitle = String(titleSeo || "Electrical Work Services in Dubai | Electrician for Maintenance");
-  const metadescription = String(description || "Professional electrician services in Dubai. We're ready to assist with wiring installation, electrical repair, switchboard upgrades, lighting solutions, & socket ");
+  const metatitle = String(titleSeo || "Electrical Work Repair Services & Maintenance Services in Dubai");
+  const metadescription = String(description || "Best Electrical Work Service in Dubai: Book a qualified electrician for repair, troubleshooting and installations. Fast response and transparent pricing.");
   const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
   const metaKeyword = String(Keyword || "Electrical services in dubai, Electrical work near me, water leak fixing, water pump repair, water pump replacement, Electrical maintenance, emergency Electrical services, affordable Electrical services");
   const metaURL = String(URL || "https://www.fajservices.ae/services/electrical-services-in-dubai/");
@@ -138,7 +138,7 @@ const ElectricalServiceDetail = ({ subtitle, title, reviewsbg, titleSeo, descrip
 
         <section className="section cs_py_30">
           <div className="container">
-            <h1 className="cs_fs_30">Professional Electrical Services in Dubai</h1>
+            <h1 className="cs_fs_30">Fast & Professional Electrical Services | Electrician in Dubai</h1>
             <p>Finding suitable electrician services in Dubai can be hard. Whether you need to replace an electrical socket or install new lighting, it’s important to hire an electrician who is exactly qualified and fully suitable for electrical wiring installation, electrical repair, switchboard, breaker upgrades, lighting solutions, and socket installations.<br />At <a href="https://maps.app.goo.gl/UFTqwSPQkRc58smU8">FAJ Technical Services L.L.C</a>, we take a different approach to electrical work in Dubai. Our experts are available to handle complex diagnoses, enabling us to identify potential issues during the initial phone call. This means our technicians arrive well-prepared for the job at hand.</p>
 
             <div id="get-quote" className=" mt-3">

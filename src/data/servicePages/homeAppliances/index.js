@@ -3,8 +3,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Home Appliances Repair and Service Center Near You in Dubai",
-  description: "Book your home appliance repair today with FAJ Service Center. We will send an expert technician to fix your washing machine, fridge or dishwasher",
+  title: "Best Home Appliances Repair & Service Center Near You in Dubai",
+  description: "Get fast home appliance repair today with FAJ Service Center. We have an expert technician to fix your washing machine, fridge, dishwasher or oven fix",
   keywords: "home appliance repair Dubai, appliance service center near me, washing machine repair, refrigerator repair, oven repair, dishwasher service Dubai",
   author: "FAJ Technical Services L.L.C.",
   businessName: "FAJ Home Appliance Repair and Service Center",
@@ -51,7 +51,7 @@ const contactData = {
 
 // Section 1: Hero Section
 const heroData = {
-  title: "COST-EFFECTIVE HOME APPLIANCE REPAIR AND SERVICE CENTER NEAR YOU",
+  title: "Fast, Reliable Home Appliances Repair And Service Center Near You",
   subtitle: "",
   contentWidth: "50%",
   paragraphs: [
@@ -80,7 +80,7 @@ const heroData = {
   image: {
     id: "home-appliances-repair-new-design-images/appliances-repair-service-top",
     src: "/img/home-appliances-repair-new-design-images/appliances-repair-service-top.webp",
-    alt: "Cost-Effective Home Appliance Repair and Service Center Near You in Dubai",
+    alt: "Fast, Reliable Home Appliances Repair And Service Center Near You in Dubai",
     width: 853,
     height: 853
   }

@@ -62,12 +62,15 @@ const heroData = {
   secondaryAction: "WhatsApp Expert",
   bookingLabel: "La Marzocco Coffee Machine Technical Inspection",
   image: {
-    id: "coffee-machine-service-page-new-design-images/coffee-machine-service-center-top-image",
-    src: "/img/coffee-machine-service-page-new-design-images/coffee-machine-service-center-top-image.webp",
-    alt: "La Marzocco coffee machine service center and espresso machine repair in Dubai",
-    width: 1024,
-    height: 1024
-  }
+    id: "coffeemachineservicebrands/Lamarzocco-Coffee-Machine",
+    alt: "La Marzocco Coffee Machine Repair and Service in Dubai",
+    width: 600,
+    height: 400,
+    fit: "contain",
+    padding: "20px",
+    bg: "#ffffff",
+    hideOverlay: true,
+  },
 };
 
 const overviewData = {

@@ -51,7 +51,17 @@ export const heroData = {
   stats: [
     { value: "2010", label: "SERVING THE UAE SINCE" },
     { value: "7-Day", label: "SUPPORT AVAILABLE" }
-  ]
+  ],
+  image: {
+    id: "brandslogo/Teka",
+    alt: "Teka Home Appliance Repair and Service in Dubai",
+    width: 600,
+    height: 400,
+    fit: "contain",
+    padding: "20px",
+    bg: "#ffffff",
+    hideOverlay: true,
+  },
 };
 
 // Section 1.5: Home Appliances Pricing Cards (Inspection, Cleaning, Installation)

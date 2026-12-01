@@ -50,7 +50,7 @@ const contactData = {
 
 const heroData = {
   title:
-    "BEST COFFEE MACHINE MAINTENANCE SERVICES AND REPAIR ACROSS DUBAI AND ABU DHABI, UAE",
+    "Best Coffee Machine Maintenance & Repair Services in Dubai, UAE",
   subtitle: "",
   paragraphs: [
     "Brewing Quality and Expertise, one cup at a time. FAJ Technical Services L.L.C. provides high-quality coffee and espresso machines maintenance, installation, descaling, and cleaning services and annual maintenance contract (agreement) services in Dubai.",
@@ -86,7 +86,7 @@ const heroData = {
   image: {
     id: "coffee-machine-service-page-new-design-images/coffee-machine-service-top-image",
     src: "/img/coffee-machine-service-page-new-design-images/coffee-machine-service-top-image.webp",
-    alt: "Best Coffee Machine Maintenance Services and Repair Across Dubai and Abu Dhabi, UAE",
+    alt: "Best Coffee Machine Maintenance & Repair Services in Dubai, UAE",
     width: 1024,
     height: 1024,
   },

@@ -51,7 +51,7 @@ const contactData = {
 
 const heroData = {
   title:
-    "TOP-QUALITY ELECTRONIC PCB REPAIR AND AC / DC PCB BOARD SERVICE NEAR YOU, IN DUBAI",
+    "Best Electronic PCB Repair And AC / DC PCB Board Service Near You",
   subtitle: "",
   paragraphs: [
     "We provide expert electronic PCB board repair services for both AC and DC drive boards, Power Devices, Machine controllers, Soft Starters, PLCs & Modules, and Servo & Stepper Drives repairs. Our repair services save you the high cost of replacing your existing PCB board.",
@@ -86,7 +86,7 @@ const heroData = {
   image: {
     id: "pcb-repair-services",
     src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/pcb-repair-services/public",
-    alt: "Top-Quality Electronic PCB Repair and AC / DC PCB Board Service Near You, in Dubai",
+    alt: "Best Electronic PCB Repair And AC / DC PCB Board Service Near You",
     width: 1024,
     height: 1024,
   },

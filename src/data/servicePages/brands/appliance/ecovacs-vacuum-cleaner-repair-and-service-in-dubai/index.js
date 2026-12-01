@@ -2,7 +2,7 @@ import applianceCoverageLocations from "../../../applianceCoverageLocations.js";
 
 // Section 1: Hero Data
 export const heroData = {
-  title: "Premium Quality Ecovacs Vacuum Cleaner Repair and Service Center Near You, in Dubai, UAE",
+  title: "Fast Ecovacs Vacuum Cleaner Repair & Service Center Near You, Dubai",
   intro: {
     parts: [
       {
@@ -19,7 +19,9 @@ export const heroData = {
   stats: [
     { value: "2010", label: "SERVING THE UAE SINCE" },
     { value: "7-Day", label: "SUPPORT AVAILABLE" }
-  ]
+  ],
+  brandName: "ECOVACS",
+  brandTag: "Robot Vacuum Repair & Care Specialists",
 };
 
 // Section 1.5: Home Appliances Pricing Cards (Inspection, Cleaning, Installation)

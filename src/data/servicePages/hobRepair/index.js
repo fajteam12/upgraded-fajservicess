@@ -227,7 +227,7 @@ const contactData = {
 
 // Section 1: Hero
 const heroData = {
-  title: "SAME DAY HOB SERVICE CENTER AND GAS & ELECTRIC STOVE REPAIR NEAR YOU",
+  title: "Fast Hob Service Repair and Gas & Electric Stove Service in Dubai",
   hideSubtitle: true,
   paragraphs: [
     "Since 2010, we have been providing reliable electric hob repair services.",
@@ -277,7 +277,7 @@ const heroData = {
   image: {
     id: "home-appliances-repair-new-design-images/hob-repair-service-top",
     src: "/img/home-appliances-repair-new-design-images/hob-repair-service-top.webp",
-    alt: "Same Day Hob Service Center and Gas & Electric Stove Repair Near You",
+    alt: "Fast Hob Service Repair and Gas & Electric Stove Service in Dubai",
     width: 853,
     height: 853,
   },

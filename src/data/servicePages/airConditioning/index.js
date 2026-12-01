@@ -4,9 +4,9 @@
 // ==========================================================================
 
 const seoData = {
-  title: "AC Repair Service and HVAC Maintenance خدمات صيانة وتصليح المكيفات",
+  title: "Air Conditioning Service and Maintenance خدمات صيانة وتصليح المكيفات",
   description:
-    "FAJ has been providing the best AC repair service in Dubai since 2010. Get fast AC maintenance, servicing & AC cleaning from expert technician near you",
+    "FAJ offering best Air Conditioning repair service in Dubai since 2010. Get fast HVAC maintenance, servicing & cleaning from an expert technician near you",
   keywords:
     "AC repair Dubai, air conditioning maintenance Dubai, AC cleaning Dubai, AC gas refill, HVAC service Dubai, AC maintenance contract UAE",
   author: "FAJ Technical Services L.L.C",
@@ -46,7 +46,7 @@ const contactData = {
 
 const heroData = {
   title:
-    "Top-Rated Air Conditioning Maintenance, Repair, and Services Company in Dubai, UAE",
+    "Top-Rated Air Conditioning Maintenance Company & Repair Services",
   paragraphs: [
     "FAJ Technical Services L.L.C. is a leading provider of air conditioning installation, repair, and maintenance services in Dubai. We offer comprehensive solutions to keep your facility cool in the summer and warm in the winter. With experience since 2010, we ensure your Air Conditioning systems operate at optimum energy efficiency. Our services help reduce the possibility of breakdowns, ultimately saving you money and time.",
   ],

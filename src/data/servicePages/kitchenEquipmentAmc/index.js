@@ -55,7 +55,7 @@ const contactData = {
 
 const heroData = {
   title:
-    "TOP COMMERCIAL KITCHEN EQUIPMENT MAINTENANCE CONTRACT SERVICES - AMC IN DUBAI, UAE",
+    "Commercial Kitchen Equipment Annual Maintenance Contract Services - AMC",
   subtitle: "",
   paragraphs: [
     "FAJ has been providing commercial kitchen equipment and appliance maintenance contract services in Dubai, Sharjah, and Abu Dhabi since 2010. Regular Planned Preventive Maintenance (PPM) is essential for keeping appliances efficient and minimising unexpected failures.",
@@ -91,7 +91,7 @@ const heroData = {
   image: {
     id: "commercial-kitchen-equipment-amc",
     src: "/img/commercial-kitchen-equipment-amc.webp",
-    alt: "Top Commercial Kitchen Equipment Maintenance Contract Services - AMC in Dubai, UAE",
+    alt: "Commercial Kitchen Equipment Annual Maintenance Contract Services - AMC",
     width: 1024,
     height: 1024,
   },

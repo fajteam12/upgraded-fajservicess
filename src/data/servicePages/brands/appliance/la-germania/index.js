@@ -43,7 +43,8 @@ export const heroData = {
   stats: [
     { value: "2010", label: "SERVING THE UAE SINCE" },
     { value: "7-Day", label: "SUPPORT AVAILABLE" }
-  ]
+  ],
+  brandName: "LA GERMANIA",
 };
 
 // Section 1.5: Home Appliances Pricing Cards (Inspection, Cleaning, Installation)

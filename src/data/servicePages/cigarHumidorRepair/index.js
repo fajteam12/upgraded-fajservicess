@@ -211,7 +211,7 @@ const contactData = {
 };
 
 const heroData = {
-  title: "Premium Quality Cigar Humidor Repair and Electric Cigar Humidor Service Center Near You, Dubai UAE",
+  title: "Best Cigar Humidor Repair & Humidor Service Center Near You, UAE",
   subtitle: "Cigar Cabinet Humidifier Repair and Maintenance",
   paragraphs: [
     "Since 2010, FAJ has been providing expert repair and maintenance for top cigar humidors and professional cigar storage. If your cigar cabinet humidor is not working, don't buy a new one!."

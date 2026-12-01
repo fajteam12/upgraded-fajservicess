@@ -145,7 +145,7 @@ const WashingMachineRepairNearMeDetail = ({ subtitle, title, reviewsbg, titleSeo
 
         <section className="section cs_py_30">
           <div className="container text-center">
-            <h1 className="cs_fs_30">Washing Machine Repair Near Me</h1>
+            <h1 className="cs_fs_30">Fast,  Reliable Repair Near Me of Washing Machine & Service Center in Dubai</h1>
             <p>Our expert washing machine repair specialists are ready to fix any malfunctions with your laundry machine!</p>
 
             <div id="get-quote" className=" mt-3">

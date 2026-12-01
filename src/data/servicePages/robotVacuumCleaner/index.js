@@ -248,7 +248,7 @@ const contactData = {
 
 // Section 1: Hero (Figma 248:9210)
 const heroData = {
-  title: "BEST ROBOT VACUUM CLEANER REPAIR AND SERVICE CENTER IN DUBAI, UAE",
+  title: "Fast Robot Vacuum Cleaner Repair And Service Center in Dubai, UAE",
   hideSubtitle: true,
   paragraphs: [
     "At FAJ, we are committed to your right to repair your robotic vacuum cleaner by offering affordable repair and servicing options.",
@@ -291,7 +291,7 @@ const heroData = {
   image: {
     id: "home-appliances-repair-new-design-images/vacuum-cleaner-services-top",
     src: "/img/home-appliances-repair-new-design-images/vacuum-cleaner-services-top.webp",
-    alt: "Best Robot Vacuum Cleaner Repair and Service Center in Dubai, UAE",
+    alt: "Fast Robot Vacuum Cleaner Repair And Service Center in Dubai, UAE",
     width: 853,
     height: 853,
   },

@@ -53,7 +53,7 @@ const contactData = {
 };
 
 const heroData = {
-  "title": "AFFORDABLE COFFEE MACHINE SERVICE CENTER AND REPAIR IN DUBAI, SHARJAH & ABU DHABI, UAE",
+  "title": "Best Coffee Machine Service Center | Coffee Machine Repair UAE",
   "subtitle": "",
   "paragraphs": [
     "Since 2010, FAJ has been providing reliable and trusted expertise in installation, best coffee machine service and maintenance, specialising in coffee machine repair in Dubai, serving home coffee machine service, office coffee machine repair, restaurant coffee machine maintenance, and cafes.",

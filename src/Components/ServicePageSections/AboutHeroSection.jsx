@@ -549,7 +549,7 @@ function AboutHeroSection({
                   {content.brandName || image.brandName}
                 </span>
                 <span className="service-about-hero__brand-tag">
-                  Appliance Care &amp; Repair Specialists
+                  {content.brandTag || image.brandTag || "Appliance Care & Repair Specialists"}
                 </span>
               </div>
             </div>

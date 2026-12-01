@@ -36,8 +36,8 @@ const getImageSrc = (imgPath) => {
 const NearMeDetail = ({ subtitle, title, reviewsbg }) => {
 
   // For SEO
-  const titleSeo = "Repair Near Me in Dubai Appliance Service Center | Fix AC";
-  const description = "Find Home & Commericial Repair Service Near Me of AC, Fridge, Washing Machine, Dishwasher, Oven, Coffee Machine, Vacuum, Freezer, Spare Parts Shop";
+  const titleSeo = "Fast Repair Near Me, Home Appliances Service Center in Dubai";
+  const description = "Best Repair Near Me FAJ Company of AC, Fridge, Washing Machine, Dishwasher, Oven, Coffee Machine, Vacuum, Freezer, Spare Parts Shop";
   const Author = "Faj Technical Servcies";
   const Keyword = "AC repair and Maintenance Service Near me Dubai, Appliances repair Service Dubai";
   const URL = "https://www.fajservices.ae/dubai/near-me/";
@@ -154,7 +154,7 @@ const NearMeDetail = ({ subtitle, title, reviewsbg }) => {
 
         <section className="section cs_py_30">
           <div className="container">
-            <h1 className="cs_fs_24">Repair Near Me </h1>
+            <h1 className="cs_fs_24">Repair Near Me in Dubai</h1>
             <h2 className="cs_fs_20">
               Reliable Home Appliance Repair Services – Quick and Affordable
             </h2>

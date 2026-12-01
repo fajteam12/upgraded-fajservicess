@@ -57,7 +57,6 @@ export const contactData = {
 // Section 1: Hero Data (White Background Brand Placeholder Card, 100% Verbatim Original Copy)
 export const heroData = {
   title: "Reliable and Efficient Blomberg Home Appliances Repair Center and Service",
-  brandName: "BLOMBERG",
   brandBadge: "BLOMBERG APPLIANCE CARE & REPAIR SPECIALISTS",
   brandLogo: "BLOMBERG",
   contentWidth: "50%",
@@ -109,6 +108,16 @@ export const heroData = {
       variant: "outline",
     },
   ],
+  image: {
+    id: "brandslogo/Blomberg",
+    alt: "Blomberg Home Appliance Repair and Service in Dubai",
+    width: 600,
+    height: 400,
+    fit: "contain",
+    padding: "20px",
+    bg: "#ffffff",
+    hideOverlay: true,
+  },
 };
 
 // Section 1.5: Home Appliances Transparent Pricing Cards

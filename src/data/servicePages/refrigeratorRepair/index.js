@@ -6,8 +6,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Refrigerator Repair | Best Fridge Service Center in Dubai",
-  description: "Same day refrigerator repair and service in Dubai. Call FAJ experts for fridge repair & maintenance near you and freezer fixing خدمات صيانة وتصليح ثلاجات في دبي",
+  title: "Best Refrigerator Repair | Fridge Service Center in Dubai",
+  description: "Fast, reliable refrigerator repair & service in Dubai. FAJ experts for fridge repair & maintenance near you and freezer fixing خدمات صيانة وتصليح ثلاجات في دبي",
   keywords: "Refrigerator repair, Fridge repair, Refrigerator service, Freezer repair, Dubai refrigerator repair, Fridge service Dubai, Appliance repair Dubai, Refrigerator repair Dubai, fridge repair near me",
   author: "FAJ Technical Services L.L.C",
   businessName: "Refrigerator Repair & Freezer Service Dubai - FAJ Technical Services L.L.C",
@@ -187,7 +187,7 @@ const contactData = {
 };
 
 const heroData = {
-  title: "Trusted Fridge Repair, Freezer Maintenance and Refrigerator Service in Dubai",
+  title: "Fast Refrigerator & Fridge Repair and Maintenance Service in Dubai",
   hideSubtitle: true,
   paragraphs: [
     {
@@ -241,7 +241,7 @@ const heroData = {
   image: {
     id: "fridgerepair",
     src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/fridgerepair/public",
-    alt: "Trusted Fridge Repair, Freezer Maintenance and Refrigerator Service in Dubai",
+    alt: "Fast Refrigerator & Fridge Repair and Maintenance Service in Dubai",
     width: 853,
     height: 853,
   },

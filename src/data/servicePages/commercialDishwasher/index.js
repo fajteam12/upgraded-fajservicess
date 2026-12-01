@@ -52,7 +52,7 @@ const contactData = {
 
 const heroData = {
   title:
-    "TOP QUALITY COMMERCIAL DISHWASHER REPAIR AND MAINTENANCE SERVICES NEAR YOU, IN DUBAI, UAE",
+    "Fast Commercial Dishwasher Repair & Maintenance Services in Dubai",
   subtitle: "",
   paragraphs: [
     "Since 2010, FAJ has been a trusted name in dishwasher repair and service in Dubai and Sharjah. Our skilled professionals are ready to assist with any brand, using high-quality tools for effective service.",
@@ -88,7 +88,7 @@ const heroData = {
   image: {
     id: "commercial-dishwasher-service",
     src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/commercial-dishwasher-service/public",
-    alt: "Top Quality Commercial Dishwasher Repair and Maintenance Services Near You, in Dubai, UAE",
+    alt: "Fast Commercial Dishwasher Repair & Maintenance Services in Dubai",
     width: 1024,
     height: 1024,
   },

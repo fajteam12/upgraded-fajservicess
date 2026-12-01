@@ -36,7 +36,9 @@ export const heroData = {
   stats: [
     { value: "2010", label: "SERVING THE UAE SINCE" },
     { value: "7-Day", label: "SUPPORT AVAILABLE" }
-  ]
+  ],
+  brandName: "DYSON",
+  brandTag: "Vacuum Cleaner Care & Repair Specialists",
 };
 
 // Section 1.5: Home Appliances Pricing Cards (Inspection, Cleaning, Installation)

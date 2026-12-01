@@ -51,7 +51,7 @@ const contactData = {
 
 const heroData = {
   title:
-    "TOP-RATED COMMERCIAL LAUNDRY EQUIPMENT REPAIR & MAINTENANCE SERVICES NEAR YOU, IN DUBAI, UAE",
+    "Commercial Laundry Equipment Repair & Maintenance Services in Dubai",
   subtitle: "",
   paragraphs: [
     "Since 2010, FAJ Technical Services L.L.C has been a trusted name for commercial washing machine repair and laundry machine maintenance services in Dubai and Sharjah. Our skilled professionals are ready to assist with top-brand laundry equipment, using high-quality tools to ensure effective service.",

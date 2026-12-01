@@ -282,7 +282,7 @@ const contactData = {
 };
 
 const heroData = {
-  title: "Top Gas Cooker Repair, Electric Stove and Cooking Range Service Center Near You",
+  title: "Best Gas Cooker Repair and Cooking Range Service Center in Dubai",
   hideSubtitle: true,
   paragraphs: [
     "Since 2010, F A J has supported you when things go wrong. We understand that your cooking appliances are essential for daily life. The induction cooktop, stove, or range is often key to an enjoyable cooking experience in a modern kitchen. After all, home-cooked meals are an excellent way to bring family and friends together. When your cooker breaks down, it can be both inconvenient and frustrating.",
@@ -314,7 +314,7 @@ const heroData = {
   image: {
     id: "home-appliances-repair-new-design-images/gas-range-repair-top-hero",
     src: "/img/home-appliances-repair-new-design-images/gas-range-repair-top-hero.webp",
-    alt: "Top Gas Cooker Repair, Electric Stove and Cooking Range Service Center Near You",
+    alt: "Best Gas Cooker Repair and Cooking Range Service Center in Dubai",
     width: 853,
     height: 853
   }

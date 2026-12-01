@@ -4,8 +4,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Built in Appliances Repair and Service Center Near You, Dubai",
-  description: "FAJ provide the best built-in appliance repair in Dubai, with expert technicians of the integrated home appliances service center and maintenance contract",
+  title: "Fast Built in Appliances Repair and Service Center in Dubai",
+  description: "FAJ provide the best built-in appliance repair in Dubai, with expert technicians of the integrated appliances service center & maintenance contract (AMC)",
   keywords: "Built-in appliances repair Dubai, Built-in refrigerator service, Built-in washing machine repair, Built-in dishwasher fix, Built-in stove cooktop oven service, Built-in appliance repair near me",
   author: "FAJ Technical Services L.L.C",
   businessName: "FAJ Technical Services L.L.C",
@@ -255,7 +255,7 @@ const contactData = {
 };
 
 const heroData = {
-  title: "Top Built In Home Appliances Repair and Service Center Near You in Dubai",
+  title: "Fast, Reliable Built in Home Appliances Repair and Service Center",
   subtitle: "Installation, Repair and Maintenance for Integrated Appliances",
   paragraphs: [
     "FAJ Technical Services L.L.C has been providing reliable and quality services, including installation, repair, and maintenance of built-in appliances, since 2010. We have completed projects in Dubai, Sharjah, and Abu Dhabi."

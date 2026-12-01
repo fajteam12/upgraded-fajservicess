@@ -53,7 +53,7 @@ const contactData = {
 
 const heroData = {
   title:
-    "TOP COMMERCIAL KITCHEN EQUIPMENT MAINTENANCE AND SERVICING NEAR YOU, DUBAI, SHARJAH, ABU DHABI, UAE",
+    "Best Commercial Kitchen Equipment Maintenance Services in Dubai",
   subtitle: "",
   paragraphs: [
     "FAJ Technical Services L.L.C has been serving the kitchen equipment needs of Dubai since 2010. We provide comprehensive solutions for all types of commercial kitchen equipment.",

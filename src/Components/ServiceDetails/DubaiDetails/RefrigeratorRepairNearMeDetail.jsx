@@ -38,7 +38,7 @@ const getImageSrc = (imgPath) => {
 const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
   // For SEO
   const metatitle = String(titleSeo || "Refrigerator Repair Near Me - Appliance Repair Near Me - FAJ");
-  const metadescription = String(description || "Looking for Refrigerator repair near me in Dubai? Contact us at 043300002 for same-day fridge repair near me​ or freezer maintenance service Sharjah");
+  const metadescription = String(description || "Looking for repair near me of refrigerator in Dubai? Contact us at 043300002 for same-day fridge​ or freezer maintenance services Sharjah");
   const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
   const metaKeyword = String(Keyword || "Refrigerator Repair Near Me, Refrigerator Service Near Me, Fridge Repair Near Me, Refrigerator Maintenance Near Me");
   const metaURL = String(URL || "https://www.fajservices.ae/dubai/refrigerator-repair-near-me/");
@@ -145,7 +145,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg, titleSeo, 
 
         <section className="section cs_py_30">
           <div className="container">
-            <h1 className="cs_fs_30">Refrigerator Repair Near Me </h1>
+            <h1 className="cs_fs_30">Fast, Reliable Repair Near Me of Refrigerator & Fridge Repair & Service Center in Dubai</h1>
             <p>
               Having issues with your fridge, freezer, or cross units can be incredibly frustrating. These problems can lead to spoiled food and unpleasant odors in a matter of hours. Therefore, it’s essential to have your domestic or commercial fridge / freezer repaired as quickly as possible when it malfunctions or stops cooling.
             </p>

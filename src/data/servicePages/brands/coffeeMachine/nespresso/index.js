@@ -61,13 +61,8 @@ const heroData = {
   primaryAction: "Get a Quick Quote",
   secondaryAction: "WhatsApp Expert",
   bookingLabel: "Nespresso Coffee Machine Technical Inspection",
-  image: {
-    id: "coffee-machine-service-page-new-design-images/coffee-machine-service-center-top-image",
-    src: "/img/coffee-machine-service-page-new-design-images/coffee-machine-service-center-top-image.webp",
-    alt: "Nespresso coffee machine service center and espresso machine repair in Dubai",
-    width: 1024,
-    height: 1024
-  }
+  brandName: "NESPRESSO",
+  brandTag: "Coffee Machine Repair & Care Specialists",
 };
 
 const overviewData = {

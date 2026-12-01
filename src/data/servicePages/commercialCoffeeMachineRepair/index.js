@@ -152,7 +152,7 @@ const contactData = {
 
 const heroData = {
   title:
-    "Top Coffee Machine Repair and Maintenance Services in Dubai, Sharjah, and Abu Dhabi, UAE",
+    "Fast Coffee Machine Service - Espresso Machine Repair & Maintenance",
   subtitle: "",
   paragraphs: [
     "FAJ Company, established in 2010, offers international standard services for the installation and repair of commercial appliances and coffee machines. We provide planned maintenance contracts (AMC) for coffee machines, espresso machines, and vending machines used in cafes, restaurants, and catering services.",
@@ -187,7 +187,7 @@ const heroData = {
   image: {
     id: "coffee-machine-service-page-new-design-images/coffee-machine-service-top-image",
     src: "/img/coffee-machine-service-page-new-design-images/coffee-machine-service-top-image.webp",
-    alt: "Top Coffee Machine Repair and Maintenance Services in Dubai, Sharjah, and Abu Dhabi, UAE",
+    alt: "Fast Coffee Machine Service - Espresso Machine Repair & Maintenance",
     width: 1024,
     height: 1024,
   },

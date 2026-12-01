@@ -58,7 +58,7 @@ const WashingMachineRepairServiceDubaiDetails = () => {
             <div className="col-xl-8 col-lg-7">
               <div className="cs_service_details">
               <img src={`${import.meta.env.BASE_URL}img/Washing-Machine-Repair-in-Dubai.avif`} alt="Service Banner" />
-              <h1 className="cs_fs_36">Washing Machine Repair Near Me</h1>
+              <h1 className="cs_fs_36">Fast, Reliable Washing Machine Repair & Service Center Near Me</h1>
                 <p>From noisy spin cycles to water leaks, no washing machine issue is too big or too small for us to handle. Whether you need repairs for a top-loading, front-loading, or compact washing machine, we've got the skills and expertise to fix your washing machine and get it run smoothly again. Looking for professional assistance with your washing machine in Dubai? Our certified experts at <a href="https://maps.app.goo.gl/soNMACLuaHwdCzKx7"><b>FAJ Technical Services L.L.C.</b></a> are specialized in washing machine repair, maintenance, and installation services throughout Dubai. Whether you&apos;re facing issues with a top-loading, front-loading, or compact washer, we are here to help you. From fixing common washing machine problems to handling emergency repairs, trust us to keep your washing machine running smoothly. Contact us now for reliable services at competitive prices!</p>
                 <div id="get-quote" className="mb-5 mt-3">
                   <div className="container d-flex justify-content-center align-items-center">

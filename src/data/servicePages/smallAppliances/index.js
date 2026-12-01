@@ -4,8 +4,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Small Home Appliances Repair & Service Center Near You, Dubai",
-  description: "Best small home appliances service center in Dubai. FAJ expert in mixer fix, microwave, air fryer, iron, grinder, & garment steamers repair shop nearby",
+  title: "Best Small Home Appliances Repair & Service Center in Dubai",
+  description: "Fast small home appliances service centre in Dubai. FAJ expert in mixer fix, microwave, air fryer, iron, grinder, & garment steamer repair shop nearby",
   keywords: "mixer repair, steam iron repair, toaster repair, microwave oven repair, air fryer repair, water dispenser repair, small home appliances service, household appliance repair near me",
   author: "FAJ Technical Services L.L.C",
   businessName: "FAJ Technical Services L.L.C",
@@ -248,7 +248,7 @@ const contactData = {
 };
 
 const heroData = {
-  title: "Best Small Home Appliances Service Center and Household Appliance Repair Near You, Dubai",
+  title: "Best Small Home Appliances Service Center and Repair Near You",
   subtitle: "Fast and Professional Small Appliance Repair",
   paragraphs: [
     "Do you need small appliance repair? If you're looking for a reliable and trusted service, look no further than FAJ Technical Services L.L.C, established in 2010."

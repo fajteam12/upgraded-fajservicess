@@ -182,7 +182,7 @@ const contactData = {
 // Section 1: Hero
 const heroData = {
   title:
-    "Top Quality Commercial Refrigeration Maintenance and Freezer & Chiller Repair Services Near You, in Dubai",
+    "Fast Commercial Refrigeration Repair & Freezer & Chiller Maintenance Service",
   hideSubtitle: true,
   paragraphs: [
     "Commercial refrigeration maintenance and repairs are essential for businesses like biomedical facilities, pharmacies, supermarkets, restaurants, hotels, and food processing plants, ensuring product freshness and safety.",

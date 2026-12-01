@@ -6,8 +6,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Home Appliances AMC Services | Maintenance Contract Dubai",
-  description: "Explore reliable home appliances AMC services in Dubai. FAJ provides expert annual maintenance contracts for both built-in and freestanding appliances",
+  title: "Best Home Appliances AMC Services | Maintenance Contract UAE",
+  description: "Fast, reliable home appliance AMC services in Dubai. FAJ provides expert annual maintenance contracts for both built-in and freestanding appliances",
   keywords: "Home appliances, Appliances AMC, Appliances Maintenance Contract, Kitchen Equipment AMC, Kitchen Appliances AMC, Dubai Appliances Service, Appliance Repair Dubai, Appliance Service Dubai",
   author: "FAJ Technical Services L.L.C",
   businessName: "Home Appliances AMC Services with Best Maintenance Contract in Dubai",
@@ -135,7 +135,7 @@ const contactData = {
 
 // Section 1: Hero
 const heroData = {
-  title: "Best Home Appliances AMC Services - Maintenance Contract in Dubai, UAE",
+  title: "Best Home Appliances AMC Services - Annual Maintenance Contract",
   hideSubtitle: true,
   paragraphs: [
     "FAJ has been providing commercial kitchen equipment and appliance maintenance contract services in Dubai, Sharjah, and Abu Dhabi since 2010.",
@@ -167,7 +167,7 @@ const heroData = {
   image: {
     id: "home-appliances-repair-new-design-images/home-appliance-amc-service-top",
     src: "/img/home-appliances-repair-new-design-images/home-appliance-amc-service-top.webp",
-    alt: "Best Home Appliances AMC Services - Maintenance Contract in Dubai, UAE",
+    alt: "Best Home Appliances AMC Services - Annual Maintenance Contract in Dubai, UAE",
     width: 853,
     height: 853
   }

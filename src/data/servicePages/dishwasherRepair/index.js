@@ -274,7 +274,7 @@ const contactData = {
 
 // Section 1: Hero
 const heroData = {
-  title: "Fast Dishwasher Repair and Dishwasher Service Center Near You",
+  title: "Fast, Reliable Dishwasher Repair and Service Center in Dubai",
   hideSubtitle: true,
   paragraphs: [
     {
@@ -328,7 +328,7 @@ const heroData = {
   image: {
     id: "home-appliances-repair-new-design-images/dishwasher-services-top-hero",
     src: "/img/home-appliances-repair-new-design-images/dishwasher-services-top-hero.webp",
-    alt: "Fast Dishwasher Repair and Dishwasher Service Center Near You",
+    alt: "Fast, Reliable Dishwasher Repair and Service Center in Dubai",
     width: 853,
     height: 853,
   },

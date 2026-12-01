@@ -2,7 +2,7 @@ import applianceCoverageLocations from "../../../applianceCoverageLocations.js";
 
 // Section 1: Hero Data
 export const heroData = {
-  title: "Top-Rated Rational Commercial Kitchen Equipment Repair and Maintenance Services Near You, in Dubai, UAE",
+  title: "Best Rational Commercial Kitchen Equipment Repair & Maintenance Services",
   intro: {
     parts: [
       {
@@ -19,7 +19,9 @@ export const heroData = {
   stats: [
     { value: "2010", label: "SERVING THE UAE SINCE" },
     { value: "7-Day", label: "SUPPORT AVAILABLE" }
-  ]
+  ],
+  brandName: "RATIONAL",
+  brandTag: "Commercial Kitchen Equipment Specialists",
 };
 
 // Section 1.5: Commercial Kitchen Transparent Pricing Cards

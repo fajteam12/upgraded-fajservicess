@@ -36,7 +36,13 @@ export const heroData = {
   stats: [
     { value: "2010", label: "SERVING THE UAE SINCE" },
     { value: "7-Day", label: "SUPPORT AVAILABLE" }
-  ]
+  ],
+  image: {
+    id: "icream-machine-repair",
+    alt: "Commercial Ice Cream Machine Repair and Maintenance Service in Dubai",
+    width: 800,
+    height: 600,
+  },
 };
 
 // Section 1.5: Home Appliances Pricing Cards (Inspection, Cleaning, Installation)

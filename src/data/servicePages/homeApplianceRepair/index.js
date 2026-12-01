@@ -1,6 +1,6 @@
 const seoData = {
-  title: "Home Appliances Repair | Appliances Service Center Near You",
-  description: "Top-rated home appliances repair and service in Dubai, UAE. Get FAJ experts for tumble dryer, stove, dish washer, fridge & oven service center nearby",
+  title: "Best Home Appliances Repair and Service Center Near You",
+  description: "Affordable home appliance repair and service in Dubai, UAE. Get FAJ experts for tumble dryer, stove, dishwasher, fridge & oven service center nearby",
   keywords: "Appliances Repair Dubai, Appliance Service Dubai, Appliance Repair Near Me, Home Appliances Repair Dubai, Washing Machine Repair Dubai, Refrigerator Repair Dubai, Dishwasher Repair Dubai, Oven Repair Dubai, Dryer Repair Dubai",
   author: "FAJ Technical Services L.L.C.",
   businessName: "Best Home Appliances Repair and Maintenance Service in Dubai - FAJ Technical Services L.L.C",
@@ -224,7 +224,7 @@ const contactData = {
 
 const heroData = {
   eyebrow: "EXPERT APPLIANCE SERVICE",
-  title: "Expert Home Appliances Repair and Service Center Near You in Dubai",
+  title: "Best Home Appliance & Household Appliance Service Center & Repair",
   subtitle: "Freestanding Appliance Specialists Since 2010",
   description: "When your daily household appliances fail, FAJ Technical Services provides prompt, reliable same-day repair and diagnostic solutions across Dubai. Our certified technicians service refrigerators, washing machines, dryers, dishwashers, cooking ranges, and ovens with genuine spare parts and up to 3 months warranty.",
   badge: "Since 2010",

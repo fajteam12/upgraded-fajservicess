@@ -57,7 +57,6 @@ export const contactData = {
 // Section 1: Hero Data (White Background Brand Placeholder Card, 100% Verbatim Original Copy)
 export const heroData = {
   title: "Premium Quality Kenmore Home Appliances Repair Center and Service",
-  brandName: "KENMORE",
   hideSubtitle: true,
   paragraphs: [
     {
@@ -106,6 +105,16 @@ export const heroData = {
       variant: "outline",
     },
   ],
+  image: {
+    id: "brandslogo/Kenmore",
+    alt: "Kenmore Home Appliance Repair and Service in Dubai",
+    width: 600,
+    height: 400,
+    fit: "contain",
+    padding: "20px",
+    bg: "#ffffff",
+    hideOverlay: true,
+  },
 };
 
 // Section 1.5: Home Appliances Transparent Pricing Cards

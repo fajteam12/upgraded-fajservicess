@@ -148,7 +148,7 @@ const contactData = {
 };
 
 const heroData = {
-  title: "High Rated Barbeque Repair and Gas & Electric BBQ Grill Cleaning Service Near You",
+  title: "Fast Barbeque Repair and BBQ Grill Cleaning Service in Dubai",
   hideSubtitle: true,
   paragraphs: [
     {
@@ -191,7 +191,7 @@ const heroData = {
   image: {
     id: "Barbeque-Repair",
     src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Barbeque-Repair/public",
-    alt: "High Rated Barbeque Repair and Gas & Electric BBQ Grill Cleaning Service Near You",
+    alt: "Fast Barbeque Repair and BBQ Grill Cleaning Service in Dubai",
     width: 853,
     height: 853,
   },

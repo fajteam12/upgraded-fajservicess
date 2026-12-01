@@ -3,8 +3,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Best AC Annual Maintenance Contract Services in Dubai | AC AMC",
-  description: "FAJ has been offering an AC annual maintenance contract in Dubai. A regular maintenance agreement (AMC) service saves costs in your yearly budget",
+  title: "Best AC Annual Maintenance Services in Dubai | AC AMC Contract",
+  description: "Get residential & commercial AC annual maintenance contract services in Dubai. A regular AMC service agreement saves costs in your yearly budget",
   keywords: "AC annual maintenance contract Dubai, AC AMC Dubai, air conditioning maintenance contract, AC PPM services, annual AC service contract",
   author: "FAJ Technical Services L.L.C.",
   businessName: "FAJ AC Annual Maintenance Services",
@@ -32,7 +32,7 @@ const contactData = {
 };
 
 const heroData = {
-  title: "BEST ANNUAL AC MAINTENANCE CONTRACT SERVICES ( AMC ) IN DUBAI, UAE",
+  title: "Affordable AC Annual  Maintenance Contract Services - AMC Dubai",
   paragraphs: [
     "At FAJ Technical Services L.L.C, customer satisfaction is our top priority. We offer a straightforward and cost-effective annual maintenance contract that covers all essential maintenance for your home and business.",
   ],

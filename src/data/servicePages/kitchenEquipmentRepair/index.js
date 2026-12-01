@@ -56,7 +56,7 @@ const contactData = {
 
 const heroData = {
   title:
-    "EXPERT COMMERCIAL KITCHEN EQUIPMENT MAINTENANCE SERVICES AND REPAIR NEAR YOU, IN DUBAI, UAE",
+    "Fast Commercial Kitchen Equipment Maintenance Services & Repair ",
   paragraphs: [
     "Kitchen Equipment Maintenance Solutions, a division of FAJ Technical Services L.L.C established in 2010, specialises in the repair and maintenance of food service equipment within the commercial kitchen sector in Dubai, UAE.",
     "Our primary objective is to ensure the optimal functioning of our clients' commercial kitchen equipment maintenance services and repair while fully complying with all regulatory requirements in Dubai.",
@@ -81,7 +81,7 @@ const heroData = {
   image: {
     id: "kitchen-equipment-service-page-new-design-images/kitchen-equipment-maintainance-services-top-hero",
     src: "/img/kitchen-equipment-service-page-new-design-images/kitchen-equipment-maintainance-services-top-hero.webp",
-    alt: "Expert Commercial Kitchen Equipment Maintenance Services and Repair Near You, in Dubai, UAE",
+    alt: "Fast Commercial Kitchen Equipment Maintenance Services & Repair",
     width: 1024,
     height: 1024
   },
