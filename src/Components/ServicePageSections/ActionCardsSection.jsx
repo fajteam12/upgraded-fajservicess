@@ -4,6 +4,7 @@ import {
   getCloudflareImageSrcSet,
   getCloudflareImageUrl,
 } from "../../utils/cloudflareImages";
+import { toTitleCase } from "../../utils/titleCase";
 import { ScrollSlide } from "../Animations/ScrollAnimation";
 import SectionHeader from "./SectionHeader";
 import ServiceIcon from "./ServiceIcon";
@@ -330,7 +331,7 @@ function ActionCardsSection({
                   />
                   {item.badge && (
                     <span className="service-landing__action-badge is-overlay">
-                      {item.badge}
+                      {toTitleCase(item.badge)}
                     </span>
                   )}
                 </a>
@@ -362,7 +363,7 @@ function ActionCardsSection({
                   />
                   {item.badge && (
                     <span className="service-landing__action-badge is-overlay">
-                      {item.badge}
+                      {toTitleCase(item.badge)}
                     </span>
                   )}
                 </Link>
@@ -391,7 +392,7 @@ function ActionCardsSection({
                 />
                 {item.badge && (
                   <span className="service-landing__action-badge is-overlay">
-                    {item.badge}
+                    {toTitleCase(item.badge)}
                   </span>
                 )}
               </div>
@@ -408,7 +409,7 @@ function ActionCardsSection({
 
               {item.badge && (
                 <span className="service-landing__action-badge">
-                  {item.badge}
+                  {toTitleCase(item.badge)}
                 </span>
               )}
             </div>

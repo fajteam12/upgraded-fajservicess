@@ -29,8 +29,8 @@ const getImageSrc = (imgPath) => {
 };
 
 const KitchenEquipmentCatg = ({ subtitle, title, reviewsbg, titleSeo, description, Author, URL }) => {
-  const metatitle = String(titleSeo || "Commercial Kitchen Equipment Maintenance & Services Near You");
-  const metadescription = String(description || "Top-rated commercial kitchen equipment maintenance & services! FAJ offers restaurants, hotels & schools kitchen equipment  installation & repair in Dubai");
+  const metatitle = String(titleSeo || "Fast Commercial Kitchen Equipment Maintenance Service in Dubai");
+  const metadescription = String(description || "FAJ expert in commercial kitchen equipment maintenance services of restaurant, hotels & schools kitchen equipment installation HoReCa & repair in Dubai");
   const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
   const metaURL = String(URL || "https://www.fajservices.ae/services/kitchen-equipment-maintenance/");
   const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public");

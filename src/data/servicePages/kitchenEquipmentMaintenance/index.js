@@ -4,9 +4,9 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Commercial Kitchen Equipment Maintenance & Services Near You",
+  title: "Fast Commercial Kitchen Equipment Maintenance Service in Dubai",
   description:
-    "Top-rated commercial kitchen equipment maintenance & services! FAJ offers restaurants, hotels & schools kitchen equipment  installation & repair in Dubai",
+    "FAJ expert in commercial kitchen equipment maintenance services of restaurant, hotels & schools kitchen equipment installation HoReCa & repair in Dubai",
   keywords:
     "commercial kitchen equipment maintenance Dubai, kitchen equipment repair Dubai, catering equipment service, restaurant equipment maintenance, kitchen equipment AMC UAE",
   author: "FAJ Technical Services L.L.C",

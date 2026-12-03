@@ -6,6 +6,7 @@ import {
 import ServiceIcon from "../ServicePageSections/ServiceIcon";
 import CallNowButton from "../Buttons/CallNowButton";
 import WhatsappIconButton from "../Buttons/WhatsappIconButton";
+import { toTitleCase } from "../../utils/titleCase";
 import "./MaintenanceBenefits.css";
 
 function MaintenanceBenefits({
@@ -98,7 +99,7 @@ function MaintenanceBenefits({
             {hasEyebrow && (
               <ScrollSlide direction="left">
                 <span className="maintenance-benefits__eyebrow">
-                  {eyebrow}
+                  {toTitleCase(eyebrow)}
                 </span>
               </ScrollSlide>
             )}

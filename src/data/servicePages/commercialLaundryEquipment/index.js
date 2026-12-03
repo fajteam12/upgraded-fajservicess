@@ -3,9 +3,9 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Commercial Laundry Equipment Repair & Maintenance Services",
+  title: "Commercial Laundry Equipment Repair and Maintenance Services",
   description:
-    "Top-rated Laundry equipment repair and services in Dubai. Book the best professional washing machine maintenance contract for industrial washer dryers",
+    "Get best laundry equipment repair and services in Dubai. Book the best professional washing machine maintenance contract for industrial washer dryers",
   keywords:
     "Commercial Laundry Equipment Service, Commercial Laundry Equipment Repair, Commercial Laundry Equipment Maintenance, Dryer Repair Dubai, Washer Repair Dubai, Ironing Machine Repair Dubai, Commercial Laundry AMC Services",
   author: "FAJ Technical Services L.L.C",

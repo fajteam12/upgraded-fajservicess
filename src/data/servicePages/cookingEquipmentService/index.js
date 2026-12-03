@@ -3,9 +3,9 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Commercial Cooking Appliances Repair & Service Near You | FAJ",
+  title: "Best Commercial Cooking Appliances Repair and Services in Dubai",
   description:
-    "Top-rated in the commercial cooking appliances repair in Dubai, including cooking range, stove, deep fryer, chimney, cooker & hot plate services near you",
+    "Get same day commercial cooking appliances repair in Dubai, including cooking range, stove, deep fryer, hood & hot plate maintenance services near you",
   keywords:
     "Commercial Cooking Equipment Repair, Dubai, professional Kitchen Appliances Service, professional Cooking Range Repair, professional Gas Stove Repair, professional Deep Fryer Service, professional Oven Repair, Restaurant Equipment Maintenance",
   author: "FAJ Technical Services L.L.C.",

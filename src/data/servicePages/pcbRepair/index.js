@@ -3,9 +3,9 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Best Electronic PCB Repair | Printed Circuit Board Services Dubai",
+  title: "Fast Electronic PCB Repair | Printed Circuit Board Services Dubai",
   description:
-    "Get expert electronic PCB repair in Dubai, including for appliances, AC, industrial equipment, AC / DC drives. Call us for PCB board service near you",
+    "Get fast electronic PCB repair in Dubai, including for appliances, industrial equipment, AC / DC drives. Call us for PCB board fix service near you",
   keywords:
     "Electronic PCB Repair, AC PCB Board Repair, DC Drive Board Service, Printed Circuit Board Dubai, Servo Drive Repair",
   author: "FAJ Technical Services L.L.C",

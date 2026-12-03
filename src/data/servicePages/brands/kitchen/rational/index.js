@@ -456,8 +456,8 @@ export const contactData = {
 
 // SEO Metadata
 export const seoData = {
-  title: "Rational Commercial Kitchen Equipment Repair Dubai",
-  description: "Professional Rational commercial combi-oven repair and maintenance in Dubai. Fast same-day service for iCombi Pro, iCombi Classic, iVario, steam boilers, and AMCs.",
+  title: "Rational Commercial Kitchen Equipment Repair and Maintenance",
+  description: "Professional Rational commercial combi oven repair & maintenance in Dubai. Get fast iCombi Pro, steamer, Classic, iVario, steam boiler services & AMCs.",
   keywords: "rational oven repair dubai, rational combi oven service, rational icombi pro repair, rational commercial oven maintenance, rational service center dubai",
   canonical: "https://www.fajservices.ae/services/kitchen-equipment-maintenance/rational-commercial-kitchen-equipment-repair-and-maintenance-service-dubai/",
   author: "FAJ Technical Services L.L.C"

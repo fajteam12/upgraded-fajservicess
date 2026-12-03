@@ -7,8 +7,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Commercial Ice Maker Repair - Ice Machine Services Near You",
-  description: "High-rated ice maker repair in Dubai. FAJ expert in Hoshizaki, Manitowoc, Generaltec, Brema & Scotsman ice cube machine maintenance & servicing",
+  title: "Commercial Ice Maker Repair - Ice Cream Machine Service Dubai",
+  description: "Best ice maker repair in Dubai. FAJ expert in ice cream machine, Hoshizaki, Manitowoc, Generaltec, Brema, Scotsman ice machine maintenance services",
   keywords: "Ice Maker Repair, IceMaker Repair, Commercial Ice Maker Repair Service",
   author: "FAJ Technical Services L.L.C.",
   businessName: "Ice Maker Repair and Commercial Ice Machine Maintenance Service in Dubai",

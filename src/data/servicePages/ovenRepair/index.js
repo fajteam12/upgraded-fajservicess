@@ -3,9 +3,9 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Commercial Oven Repair | Best Pizza Oven Services in Dubai",
+  title: "Best Commercial Oven Service | Pizza Oven Repair in Dubai",
   description:
-    "High-rated commercial oven repair in Dubai. FAJ expert deck, convection, conveyor, bakery, combi gas & electric ovens maintenance services near you",
+    "Top-rated commercial oven repair in Dubai. FAJ expert deck, convection, conveyor, bakery, combi gas & electric oven maintenance services near you UAE",
   keywords:
     "Rational Oven Repair Service, Combi Oven Repair Service, Commercial Oven Repair Service",
   author: "FAJ Technical Services L.L.C",
