@@ -333,7 +333,7 @@ const contactData = {
 
 const heroData = {
   eyebrow: "Super General AC Specialists",
-  title: "Top-Quality Super General AC Repair Center and Home Appliances Service Dubai",
+  title: "Affordable Super General AC Repair Center & Maintenance Service in Dubai",
   paragraphs: [
     "Home appliances play a crucial role in our daily lives and have always been important for domestic comfort and convenience. At FAJ Technical Services L.L.C aim to improve our quality of life through reliable Supper General home appliances repair center.",
   ],

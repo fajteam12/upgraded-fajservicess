@@ -3,7 +3,7 @@ import acCoverageLocations106 from "../../../acCoverageLocations106";
 // --- Inlined from heroData.js ---
 const heroData = {
   eyebrow: "Trane AC Specialists",
-  title: "Top-Quality Trane Air Conditioning Repair and Maintenance Services in Dubai, UAE",
+  title: "Fast, Reliable Trane AC Repair and Maintenance Services in Dubai, UAE",
   paragraphs: [
     "In the active and ever-changing climate of Dubai, a malfunctioning air conditioning system can greatly impact your comfort at home or in the workplace. To maintain a cool environment, trust FAJ Technical Services L.L.C and their team of expert Trane AC system.",
   ],

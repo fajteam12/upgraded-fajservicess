@@ -56,7 +56,7 @@ export const contactData = {
 
 // Section 1: Hero Data (White Background Brand Placeholder Card, 100% Verbatim Original Copy)
 export const heroData = {
-  title: "Panasonic Fridge Repair and Washing Machine Service in Dubai",
+  title: "Best Panasonic Fridge Repair and Washing Machine Service in Dubai",
   hideSubtitle: true,
   paragraphs: [
     {

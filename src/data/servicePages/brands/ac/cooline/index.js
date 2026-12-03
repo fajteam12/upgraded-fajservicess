@@ -3,7 +3,7 @@ import acCoverageLocations106 from "../../../acCoverageLocations106";
 // --- Inlined from heroData.js ---
 const heroData = {
   eyebrow: "Cooline AC Specialists",
-  title: "Cost-Effective Cooline AC Repair and Maintenance Services in Dubai, UAE",
+  title: "Cost-Effective Cooline AC Repair and Maintenance Services in Dubai",
   paragraphs: [
     "Since 2010, FAJ Technical Services L.L.C has been a top provider of repair, maintenance, and installation services for Cooline air conditioning systems in Dubai and Sharjah, focusing on both residential and commercial properties.",
   ],

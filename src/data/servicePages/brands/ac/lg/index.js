@@ -3,7 +3,7 @@ import acCoverageLocations106 from "../../../acCoverageLocations106.js";
 // --- Inlined from heroData.js ---
 const heroData = {
   eyebrow: "LG AC Specialists",
-  title: "Top-Quality LG AC Repair and LG AC Maintenance Services in Dubai, UAE",
+  title: "Fast, Reliable LG AC Repair and Maintenance Service Near You, in Dubai",
   paragraphs: [
     "For year-round comfort, it's essential to address issues such as sticky summer days, stuffy nights, and allergens in the air.",
   ],

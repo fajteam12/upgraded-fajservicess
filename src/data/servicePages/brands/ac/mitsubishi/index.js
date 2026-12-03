@@ -3,7 +3,7 @@ import acCoverageLocations106 from "../../../acCoverageLocations106";
 // --- Inlined from heroData.js ---
 const heroData = {
   eyebrow: "Mitsubishi AC Specialists",
-  title: "Top-Quality Mitsubishi AC Repair and Maintenance Service in Dubai, UAE",
+  title: "Fast, Reliable Mitsubishi AC Repair and Maintenance Services in Dubai",
   paragraphs: [
     "Mitsubishi Air Conditioning repair by FAJ Technical Services L.L.C established in 2010, is your reliable solution for any issues you may encounter with your Mitsubishi air conditioning system. Our AC technicians are always available to assist you in Dubai and its surrounding areas. Contact us today to schedule a visit from one of our expert technicians at a time that is convenient for you.",
   ],

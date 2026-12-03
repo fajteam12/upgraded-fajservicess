@@ -56,7 +56,7 @@ export const contactData = {
 
 // Section 1: Hero Data (White Background Brand Placeholder Card, 100% Verbatim Original Copy)
 export const heroData = {
-  title: "Professional Zanussi Home Appliances Repair Center and Service",
+  title: "Professional Zanussi Home Appliances Repair & Service Center in Dubai",
   hideSubtitle: true,
   paragraphs: [
     {

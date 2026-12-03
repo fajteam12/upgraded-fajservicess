@@ -3,7 +3,7 @@ import acCoverageLocations106 from "../../../acCoverageLocations106";
 // --- Inlined from heroData.js ---
 const heroData = {
   eyebrow: "Coleman AC Specialists",
-  title: "Top-Rated Coleman Air Conditioning Repair and Maintenance Services in Dubai, UAE",
+  title: "Top-Rated Coleman AC Repair and Maintenance Services in Dubai, UAE",
   paragraphs: [
     "FAJ Technical Services L.L.C , established in 2010, boasts an experienced facilities team specializing in Coleman HVAC repair, maintenance, and installation in Dubai and Sharjah for both residential and commercial units.",
   ],

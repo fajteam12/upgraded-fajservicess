@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "High-Quality Franke Home Appliances Repair Center and Service",
+  title: "Fast, Reliable Franke Home Appliances Repair & Service Near You, Dubai",
   intro: {
     parts: [
       "When your appliances break down, it's not only inconvenient, but it can also disrupt your entire day. That's where ",

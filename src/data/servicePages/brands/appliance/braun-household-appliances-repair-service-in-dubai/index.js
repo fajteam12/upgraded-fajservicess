@@ -25,7 +25,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Expert Braun Household Appliance Repair and Service Nearby!",
+  title: "Braun Household Appliance Repair Center & Service Near You, Dubai",
   intro: {
     parts: [
       {

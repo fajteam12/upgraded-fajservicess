@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Reliable and Fast Haier Home Appliance Repair Center and Service",
+  title: "Fast, Reliable Haier Home Appliances Repair & Service Near You, Dubai",
   intro: {
     parts: [
       "If you're looking for an experienced local technician for your Haier appliances, you've come to the right place. Since 2010, ",

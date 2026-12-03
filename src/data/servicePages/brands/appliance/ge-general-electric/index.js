@@ -56,7 +56,7 @@ export const contactData = {
 
 // Section 1: Hero Data (White Background Brand Placeholder Card, 100% Verbatim Original Copy)
 export const heroData = {
-  title: "Trusted General Electric ( GE ) Home Appliances Repair Center and Service",
+  title: "Expert General Electric ( GE ) Home Appliances Repair & Service Center",
   brandName: "GE GENERAL ELECTRIC",
   hideSubtitle: true,
   paragraphs: [

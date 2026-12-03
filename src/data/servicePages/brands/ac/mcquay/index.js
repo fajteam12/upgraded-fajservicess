@@ -3,7 +3,7 @@ import acCoverageLocations106 from "../../../acCoverageLocations106";
 // --- Inlined from heroData.js ---
 const heroData = {
   eyebrow: "McQuay AC Specialists",
-  title: "Cost-Effective Experts for McQuay AC Repair and Mc Quay AC Maintenance Services in Dubai, UAE",
+  title: "Expert McQuay AC Repair and AC Maintenance Services in Dubai, UAE",
   paragraphs: [
     "FAJ Technical Services L.L.C , has been a cornerstone of the community since 2010. Our highly skilled facilities team brings a wealth of experience in McQuay AC repair, maintenance, and installation services for both residential and commercial units in Dubai and Sharjah.",
   ],

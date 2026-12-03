@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Top-Rated Kenwood Stand Mixer Repair Center and Service",
+  title: "Fast Kenwood Stand Mixer Repair Center & Service Near You, in Dubai",
   intro: {
     parts: [
       "If your Kenwood stand mixer is giving you trouble, rely on the experts at ",

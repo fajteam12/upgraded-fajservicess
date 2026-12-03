@@ -18,7 +18,7 @@ export const seoData = {
 };
 
 export const heroData = {
-  title: "Top-Rated Premium JURA Coffee Machine Repair and Service Near You",
+  title: "Premium Jura Coffee Machine Repair & Espresso Service Near You, Dubai",
   intro: {
     parts: [
       "Since 2010, ",

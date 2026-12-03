@@ -25,7 +25,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Premium Quality DeLonghi Coffee Machine Repair Center and Service",
+  title: "Fast DeLonghi Coffee Machine Repair Center and Service Near You, Dubai",
   intro: {
     parts: [
       "At De'Longhi, we take pride in offering services that meet the diverse needs of coffee lovers in Dubai, UAE. Since 2010, ",

@@ -3,7 +3,7 @@ import acCoverageLocations106 from "../../../acCoverageLocations106.js";
 // --- Inlined from heroData.js ---
 const heroData = {
   eyebrow: "Haier AC Specialists",
-  title: "Reliable and Quick Haier AC Repair and Haier AC Maintenance Servicing in Dubai, UAE",
+  title: "Reliable & Fast Haier AC Repair and Maintenance Servicing in Dubai",
   paragraphs: [
     "To complete year-round comfort, we must embrace the challenge of overcoming summer humidity, warm nights, and indoor allergens.",
     "Since our inception in 2010, FAJ Technical Services L.L.C has established itself as a reliable and respected provider of Haier air conditioning solutions across the regions of Dubai and Sharjah.",

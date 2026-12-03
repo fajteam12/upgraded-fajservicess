@@ -302,7 +302,7 @@ const contactData = {
 
 const heroData = {
   eyebrow: "Goodman AC Specialists",
-  title: "Top-Rated Goodman AC Repair and Goodman AC Maintenance Services in Dubai, UAE",
+  title: "Top-Rated Goodman AC Repair & Maintenance Service Near You, in Dubai",
   paragraphs: [
     "Experience year-round comfort by eliminating sticky summer days, stuffy nights, and allergens with clean air.",
   ],

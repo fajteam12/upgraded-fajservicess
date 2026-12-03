@@ -56,7 +56,7 @@ export const contactData = {
 
 // Section 1: Hero Data (White Background Brand Placeholder Card, 100% Verbatim Original Copy)
 export const heroData = {
-  title: "Reliable and Quick Boston Home Appliances Service Center and Repair",
+  title: "Reliable and Quick Boston Home Appliances Service Center & Repair in Dubai",
   brandBadge: "BOSTON APPLIANCE CARE & REPAIR SPECIALISTS",
   brandLogo: "BOSTON",
   contentWidth: "50%",

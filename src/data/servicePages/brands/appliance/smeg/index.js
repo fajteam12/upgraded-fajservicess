@@ -56,7 +56,7 @@ export const contactData = {
 
 // Section 1: Hero Data (White Background Brand Placeholder Card, 100% Verbatim Original Copy)
 export const heroData = {
-  title: "High-Quality Smeg Home Appliance Repair Center and Service",
+  title: "Fast, Reliable Smeg Home Appliance Repair Center and Service in Dubai",
   hideSubtitle: true,
   paragraphs: [
     {

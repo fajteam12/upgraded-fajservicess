@@ -56,7 +56,7 @@ export const contactData = {
 
 // Section 1: Hero Data (White Background Brand Placeholder Card, 100% Verbatim Original Copy)
 export const heroData = {
-  title: "Siemens Home Appliance Repair Service and Installation",
+  title: "Fast, Reliable Siemens Home Appliances Repair & Service Near You, Dubai",
   hideSubtitle: true,
   paragraphs: [
     {

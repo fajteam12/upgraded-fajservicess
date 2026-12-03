@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Highly-Rated Liebherr Refrigerator Repair Center and Freezer Service",
+  title: "Fast, Reliable Liebherr Refrigerator Repair Center and Freezer Service",
   intro: {
     parts: [
       "Liebherr refrigerators are the best among the other brands out there. Still, products of the best brands do not last forever. You can fix minor issues, but mostly, you cannot. So why worry? We are the best Liebherr fridge repair and freezer service provider in Dubai. We are the most experienced drive experts, serving since 2010 in Dubai. With hands-on experience with all Liebherr refrigerator maintenance, you can expect successful and swift repairs from us. Liebherr Fridge repair in Dubai. So, contact us today to get your Liebherr built-in fridge freezer repair appointment. Enjoy superior Liebherr appliance repair with ",

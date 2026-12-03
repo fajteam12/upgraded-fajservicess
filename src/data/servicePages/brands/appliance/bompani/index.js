@@ -56,7 +56,7 @@ export const contactData = {
 
 // Section 1: Hero Data (White Background Brand Placeholder Card, 100% Verbatim Original Copy)
 export const heroData = {
-  title: "Reliable and Quick Bompani Home Appliances Service Center and Repair",
+  title: "Fast, Reliable Bompani Home Appliances Repair & Service Near You, Dubai",
   brandBadge: "BOMPANI APPLIANCE CARE & REPAIR SPECIALISTS",
   brandLogo: "BOMPANI",
   contentWidth: "50%",

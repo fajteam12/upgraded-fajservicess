@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Professional Sears Home Appliances Repair Center and Service",
+  title: "Professional Sears Home Appliances Repair Center and Service in Dubai",
   intro: {
     parts: [
       "Looking for an experienced local technician to repair your Sears appliances? You've come to the right place. Since 2010, ",

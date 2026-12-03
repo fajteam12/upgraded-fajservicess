@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Top-Rated Sanyo Home Appliances Repair Center and Service",
+  title: "Fast, Reliable Sanyo Home Appliances Repair & Service Near You, Dubai",
   intro: {
     parts: [
       "Looking for a reliable local technician for your Sanyo appliances? You're in the right place. Since 2010, ",

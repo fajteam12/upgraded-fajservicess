@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "KitchenAid Stand Mixer Repair Center and Service",
+  title: "Kitchen Aid Stand Mixer Repair and Service Center Near You, in Dubai",
   intro: {
     parts: [
       "If you're facing issues with your KitchenAid Stand Mixer, trust the experts at ",

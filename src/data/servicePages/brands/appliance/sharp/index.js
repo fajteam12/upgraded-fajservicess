@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "High-Quality Sharp Home Appliance Repair Center and Service",
+  title: "High-Quality Sharp Home Appliance Repair Center and Service in Dubai",
   intro: {
     parts: [
       "Struggling to find a local technician who specializes in Sharp kitchen appliances? At ",

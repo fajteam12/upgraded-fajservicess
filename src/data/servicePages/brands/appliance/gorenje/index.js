@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Premium Quality Gorenje Home Appliances Repair Center and Service",
+  title: "Fast Gorenje Home Appliances Repair Center & Service Near You, in Dubai",
   intro: {
     parts: [
       "Having difficulty finding a local technician who specializes in Gorenje kitchen appliances? At ",

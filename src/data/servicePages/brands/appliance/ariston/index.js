@@ -56,7 +56,7 @@ export const contactData = {
 
 // Section 1: Hero Data (White Background Brand Placeholder Card, 100% Verbatim Original Copy)
 export const heroData = {
-  title: "Cost-Effective Ariston Home Appliances Repair Center and Service",
+  title: "Cost-Effective Ariston Home Appliances Repair Center and Service in Dubai",
   hideSubtitle: true,
   paragraphs: [
     {

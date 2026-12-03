@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Cost-Effective Hisense Home Appliances Repair Center and Service",
+  title: "Expert Hisense Home Appliances Repair Center & Service Near You, Dubai",
   intro: {
     parts: [
       "Looking for a reliable local expert to repair your Hisense appliances? You're in the right place. Since 2010, ",

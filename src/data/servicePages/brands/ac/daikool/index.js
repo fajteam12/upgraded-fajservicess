@@ -234,7 +234,7 @@ const contactData = {
 
 const heroData = {
   eyebrow: "Daikool AC Specialists",
-  title: "Reliable and Fast Daikool AC Repair and Daikool AC Maintenance Services in Dubai, UAE",
+  title: "Reliable, Fast Daikool AC Repair & Maintenance Service Near You, in Dubai",
   paragraphs: [
     "FAJ Technical Services L.L.C Since 2010, our company has been committed to serving the Dubai community by specializing in Daikool air conditioning repair, maintenance, and installation for residential and commercial properties in Dubai and Sharjah.",
   ],

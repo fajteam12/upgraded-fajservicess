@@ -26,7 +26,7 @@ const contactData = {
 // Section 1: Hero
 const heroData = {
   eyebrow: "HOME APPLIANCES SERVICE",
-  title: "TRUSTED HOME APPLIANCES SERVICE AND REPAIR IN AL BADAA, DUBAI",
+  title: "Trusted Home Appliances Repair And Repair Near You, in Al Badaa, Dubai",
   hideSubtitle: true,
   paragraphs: [
     "Since 2010, we have been providing reliable appliance repair services. We understand that appliances can break down unexpectedly, which is why we offer quality and affordable solutions. Our trained technicians are available throughout Dubai, Sharjah, and Abu Dhabi to repair large appliances at your location.",
@@ -56,7 +56,7 @@ const heroData = {
   phone: "",
   image: {
     id: "The-Most-Common-Reasons-for-Appliance-Breakdowns",
-    alt: "Trusted Home Appliances Service and Repair in Al Badaa, Dubai",
+    alt: "Trusted Home Appliances Repair And Repair Near You, in Al Badaa, Dubai",
     width: 853,
     height: 853,
   },

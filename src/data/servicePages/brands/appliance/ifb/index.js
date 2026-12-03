@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Reliable IFB Home Appliances Service Center and Repair",
+  title: "Best IFB Home Appliances Service Center and Repair Near You, in Dubai",
   intro: {
     parts: [
       "Struggling to find a local IFB appliance technician who specializes in IFB kitchen appliances? At ",

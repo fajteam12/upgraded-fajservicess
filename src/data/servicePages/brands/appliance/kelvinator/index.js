@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Reliable and Fast Kelvinator Home Appliance Repair Center and Service",
+  title: "Fast, Reliable Kelvinator Home Appliance Repair Center and Service in Dubai",
   intro: {
     parts: [
       "Finding it difficult to locate a local technician who specializes in Kelvinator kitchen appliances? At ",

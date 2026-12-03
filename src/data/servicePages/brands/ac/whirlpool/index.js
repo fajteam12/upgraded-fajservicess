@@ -3,7 +3,7 @@ import acCoverageLocations106 from "../../../acCoverageLocations106";
 // --- Inlined from heroData.js ---
 const heroData = {
   eyebrow: "Whirlpool AC Specialists",
-  title: "Top-Quality Whirlpool AC Repair Center and Home Appliances Service in Dubai",
+  title: "Best Whirlpool AC Repair and Maintenance Services Near You, in Dubai",
   paragraphs: [
     "Whirlpool home appliances play a crucial role in our daily lives by providing comfort and convenience. At FAJ Technical Services L.L.C , our goal is to enhance our quality of life through reliable repairs at our Whirlpool home appliances repair center.",
   ],

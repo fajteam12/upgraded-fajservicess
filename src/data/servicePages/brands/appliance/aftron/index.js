@@ -56,7 +56,7 @@ export const contactData = {
 
 // Section 1: Hero Data (White Background Brand Placeholder Card, 100% Verbatim Original Copy)
 export const heroData = {
-  title: "Affordable Aftron Home Appliances Repair Center and Service",
+  title: "Affordable Aftron Home Appliances Repair Center & Service Near You, Dubai",
   brandBadge: "AFTRON APPLIANCE CARE & REPAIR SPECIALISTS",
   brandLogo: "AFTRON",
   contentWidth: "50%",

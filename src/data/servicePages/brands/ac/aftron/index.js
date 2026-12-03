@@ -3,7 +3,7 @@ import acCoverageLocations106 from "../../../acCoverageLocations106";
 // --- Inlined from heroData.js ---
 const heroData = {
   eyebrow: "Aftron AC Specialists",
-  title: "Choose the leading Aftron AC Repair and Maintenance Services in Dubai",
+  title: "Best Price Aftron AC Repair and Maintenance Service Near You, in Dubai",
   paragraphs: [
     "Year-round indoor comfort helps us overcome challenges like summer humidity, warm nights, and indoor allergens, turning our spaces into havens of serenity and well-being.",
   ],

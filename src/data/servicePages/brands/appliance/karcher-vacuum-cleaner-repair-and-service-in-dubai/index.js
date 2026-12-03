@@ -18,7 +18,7 @@ export const seoData = {
 };
 
 export const heroData = {
-  title: "Best Karcher Vacuum Repair and Maintenance Service Near You!",
+  title: "Best Karcher Vacuum Repair & Maintenance Service Near You, Dubai",
   intro: {
     parts: [
       "If your Karcher vacuum cleaner is making strange noises or losing suction, we understand your frustration. At ",

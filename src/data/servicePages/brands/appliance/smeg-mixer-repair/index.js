@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Smeg Stand Mixer Repair & Service in Dubai and Small Appliance Service Center",
+  title: "Best Smeg Stand Mixer Repair & Smeg Coffee Machine Service in Dubai",
   intro: {
     parts: [
       "If your Smeg stand mixer is giving you trouble, rely on the specialists at ",

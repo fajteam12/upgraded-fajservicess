@@ -56,7 +56,7 @@ export const contactData = {
 
 // Section 1: Hero Data (White Background Brand Placeholder Card, 100% Verbatim Original Copy)
 export const heroData = {
-  title: "Premium Quality SubZero Fridge Repair Center and Freezer Service",
+  title: "Professional Sub Zero Fridge Repair Center & Freezer Service in Dubai",
   hideSubtitle: true,
   paragraphs: [
     {

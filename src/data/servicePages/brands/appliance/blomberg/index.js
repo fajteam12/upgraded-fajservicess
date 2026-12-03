@@ -56,7 +56,7 @@ export const contactData = {
 
 // Section 1: Hero Data (White Background Brand Placeholder Card, 100% Verbatim Original Copy)
 export const heroData = {
-  title: "Reliable and Efficient Blomberg Home Appliances Repair Center and Service",
+  title: "Fast, Reliable Blomberg Home Appliances Repair & Service Near You, Dubai",
   brandBadge: "BLOMBERG APPLIANCE CARE & REPAIR SPECIALISTS",
   brandLogo: "BLOMBERG",
   contentWidth: "50%",

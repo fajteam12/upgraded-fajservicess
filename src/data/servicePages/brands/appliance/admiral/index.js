@@ -56,7 +56,7 @@ export const contactData = {
 
 // Section 1: Hero Data (White Background Brand Placeholder Card, 100% Verbatim Original Copy)
 export const heroData = {
-  title: "Top-Quality Admiral Home Appliances Repair Center and Service",
+  title: "Fast, Reliable Admiral Home Appliances Repair & Service Near You, Dubai",
   brandBadge: "ADMIRAL APPLIANCE CARE & REPAIR SPECIALISTS",
   brandLogo: "ADMIRAL",
   contentWidth: "50%",

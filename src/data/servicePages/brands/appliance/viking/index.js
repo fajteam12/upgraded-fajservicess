@@ -56,7 +56,7 @@ export const contactData = {
 
 // Section 1: Hero Data (White Background Brand Placeholder Card, 100% Verbatim Original Copy)
 export const heroData = {
-  title: "Top-Quality Viking Home Appliances Repair Center and Service",
+  title: "Fast, Expert Viking Home Appliances Repair and Service Center in Dubai",
   hideSubtitle: true,
   paragraphs: [
     {

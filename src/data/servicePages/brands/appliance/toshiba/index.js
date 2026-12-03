@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Cost-Effective Toshiba Home Appliances Repair Center and Service",
+  title: "Affordable Toshiba Home Appliances Repair and Service Center in Dubai",
   intro: {
     parts: [
       "Having trouble finding a reliable local technician who specializes in Toshiba kitchen appliances? At ",

@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Top-Quality De Dietrich Home Appliances Repair Center and Service",
+  title: "Fast, Reliable De Dietrich Home Appliances Repair & Service Near You, Dubai",
   intro: {
     parts: [
       "Are you having problems finding a trustworthy technician for your De Dietrich home appliances? At ",

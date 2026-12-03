@@ -357,7 +357,7 @@ const contactData = {
 
 const heroData = {
   eyebrow: "Supra AC Specialists",
-  title: "Top-Rated Supra AC Repair Center and Home Appliances Service Dubai",
+  title: "Affordable Supra AC Repair and Maintenance Service Near You, in Dubai",
   paragraphs: [
     "Supra Home appliances play a crucial role in our daily lives and have always been important for domestic comfort and convenience. At FAJ Technical Services L.L.C aim to improve our quality of life through reliable Supra home appliances repair center.",
   ],

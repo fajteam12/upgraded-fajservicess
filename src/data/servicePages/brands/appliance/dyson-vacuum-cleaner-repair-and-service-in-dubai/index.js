@@ -18,7 +18,7 @@ export const seoData = {
 };
 
 export const heroData = {
-  title: "Dyson Vacuum Service & Repair Near You!",
+  title: "Fast, Reliable Dyson Vacuum Repair and Service Near You, in Dubai",
   intro: {
     parts: [
       "If your Dyson vacuum cleaner is making strange noises, losing suction, or simply not performing as it used to, we understand how frustrating that can be. At ",

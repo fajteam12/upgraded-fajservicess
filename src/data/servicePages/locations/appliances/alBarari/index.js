@@ -26,7 +26,7 @@ const contactData = {
 // Section 1: Hero
 const heroData = {
   eyebrow: "HOME APPLIANCES SERVICE",
-  title: "HOME APPLIANCE SERVICE IN AL BARARI",
+  title: "Best Home Appliances Repair and Service Near You, in Al Barari, Dubai",
   hideSubtitle: true,
   paragraphs: [
     "Since 2010, we have been providing reliable appliance repair services. We understand that appliances can break down unexpectedly, which is why we offer quality and affordable solutions. Our trained technicians are available throughout Dubai, Sharjah, and Abu Dhabi to repair large appliances at your location.",
@@ -56,7 +56,7 @@ const heroData = {
   phone: "",
   image: {
     id: "The-Most-Common-Reasons-for-Appliance-Breakdowns",
-    alt: "Home Appliance Service in Al Barari",
+    alt: "Best Home Appliances Repair and Service Near You, in Al Barari, Dubai",
     width: 853,
     height: 853,
   },

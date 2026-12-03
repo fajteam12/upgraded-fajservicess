@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Reliable and Efficient Faber Home Appliances Repair Center and Service",
+  title: "Reliable Faber Home Appliances Repair Center and Service in Dubai",
   intro: {
     parts: [
       "Having trouble finding a local technician who specializes in Faber kitchen appliances? At ",

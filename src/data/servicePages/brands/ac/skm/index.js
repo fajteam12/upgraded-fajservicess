@@ -339,7 +339,7 @@ const contactData = {
 
 const heroData = {
   eyebrow: "SKM AC Specialists",
-  title: "Top-Rated SKM Air Conditioner Repair and Maintenance Service in Dubai, UAE",
+  title: "Fast, Reliable SKM AC Repair and Maintenance Services in Dubai, UAE",
   paragraphs: [
     "If you're looking for the fastest and most affordable SKM AC Repair Service in Dubai, you've come to the right place. FAJ Technical Services L.L.C , providing services since 2010, is a major SKM AC repair and service expert in Dubai. We cater to all types of air conditioning systems and every type available. As one of the leading air conditioning companies in Dubai, we excel in offering top-notch repair services for both AC and HVAC systems.",
   ],

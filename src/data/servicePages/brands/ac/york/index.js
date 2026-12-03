@@ -3,7 +3,7 @@ import acCoverageLocations106 from "../../../acCoverageLocations106";
 // --- Inlined from heroData.js ---
 const heroData = {
   eyebrow: "York AC Specialists",
-  title: "Top-Quality York Air Conditioning | York AC Repair and Maintenance Services in Dubai, UAE",
+  title: "Fast York AC Repair and Maintenance Services in Dubai, UAE",
   paragraphs: [
     "Looking for reliable servicing and maintenance for your York air conditioning and refrigeration systems?",
   ],

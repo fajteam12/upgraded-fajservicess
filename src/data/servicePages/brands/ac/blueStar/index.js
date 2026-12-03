@@ -3,7 +3,7 @@ import acCoverageLocations106 from "../../../acCoverageLocations106";
 // --- Inlined from heroData.js ---
 const heroData = {
   eyebrow: "Blue Star AC Specialists",
-  title: "Blue Star AC Repair and Maintenance Service in Dubai",
+  title: "Affordable Blue Star AC Repair and Maintenance Service Near You, in Dubai",
   paragraphs: [
     "Achieving year-round comfort involves effectively addressing challenges like summer humidity, warm nights, and indoor allergens.",
     "Since its inception in 2010, FAJ Technical Services L.L.C , has been a reliable provider of Blue Star air conditioner solutions in Dubai and Sharjah.",

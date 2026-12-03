@@ -56,7 +56,7 @@ export const contactData = {
 
 // Section 1: Hero Data (White Background Brand Placeholder Card, 100% Verbatim Original Copy)
 export const heroData = {
-  title: "Premium Quality Beko Home Appliances Repair Center and Service",
+  title: "Fast, Reliable Beko Home Appliances Repair & Service Near You, Dubai",
   hideSubtitle: true,
   paragraphs: [
     {

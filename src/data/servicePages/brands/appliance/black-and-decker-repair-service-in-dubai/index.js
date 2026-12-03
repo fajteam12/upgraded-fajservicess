@@ -25,7 +25,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Trusted Black & Decker Kitchen Appliances Repair and Service Center",
+  title: "Fast Black Decker Kitchen Appliances Repair & Service Center in Dubai",
   intro: {
     parts: [
       "Black & Decker is a globally recognised leader in power tools, home improvement solutions, and household appliances. Known for innovation and user-friendly design, the company has built a strong reputation among DIY enthusiasts and professionals. Their extensive product range includes Black + Decker vacuum cleaners, mixers, fryers, blenders, juicers, choppers, food processors, coffee and espresso makers, grills, griddles, kettles, mixers, slow cookers, rice cookers, sandwich makers, speciality appliances, steamers, toasters, toaster ovens, and microwaves, all designed to make everyday tasks easier and more efficient. Since 2010, ",

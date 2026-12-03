@@ -56,7 +56,7 @@ export const contactData = {
 
 // Section 1: Hero Data (White Background Brand Placeholder Card, 100% Verbatim Original Copy)
 export const heroData = {
-  title: "Top-Quality LG Home Appliances Repair Center and Service",
+  title: "Fast, Reliable LG Home Appliances Repair and Service Near You in Dubai",
   hideSubtitle: true,
   paragraphs: [
     {

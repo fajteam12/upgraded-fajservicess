@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Top-Rated Hoover Home Appliances Repair Center and Service",
+  title: "Fast, Reliable Hoover Home Appliances Repair & Service Near You, Dubai",
   intro: {
     parts: [
       {

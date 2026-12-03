@@ -3,7 +3,7 @@ import acCoverageLocations106 from "../../../acCoverageLocations106.js";
 // --- Inlined from heroData.js ---
 const heroData = {
   eyebrow: "Panasonic AC Specialists",
-  title: "High-Quality Panasonic AC Repair and Maintenance Services in Dubai",
+  title: "Top-Rated Panasonic AC Repair and Maintenance Services in Dubai",
   paragraphs: [
     "Are you looking for reliable Panasonic AC repair and service in Dubai? FAJ Technical Services L.L.C has been the top choice for Panasonic air conditioning solutions in Dubai and Sharjah since 2010. Our experienced technicians are equipped to repair your air conditioning unit on the same day, ensuring optimal cooling.",
   ],

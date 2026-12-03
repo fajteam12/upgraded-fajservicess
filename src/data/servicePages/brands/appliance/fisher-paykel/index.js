@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "High-Quality Fisher and Paykel Home Appliances Service Center and Repair",
+  title: "Expert Fisher & Paykel Home Appliances Service Center & Repair Near You",
   intro: {
     parts: [
       "At ",

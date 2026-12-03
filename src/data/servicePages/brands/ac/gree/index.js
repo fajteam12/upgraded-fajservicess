@@ -3,7 +3,7 @@ import acCoverageLocations106 from "../../../acCoverageLocations106.js";
 // --- Inlined from heroData.js ---
 const heroData = {
   eyebrow: "Gree AC Specialists",
-  title: "Cost-Effective Gree AC Repair and Gree AC Maintenance Services in Dubai, UAE",
+  title: "Fast, Reliable Gree AC Repair & Maintenance Service Near You, in Dubai",
   paragraphs: [
     "Our company, FAJ Technical Services L.L.C , has been founded since 2010. We have a dedicated facilities team with extensive experience in Gree AC repair, maintenance services, and installation in Dubai and Sharjah for different residential and commercial Gree air conditioning units.",
   ],

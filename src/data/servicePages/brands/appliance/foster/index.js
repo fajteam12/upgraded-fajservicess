@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Cost-Effective Foster Home Appliances Repair Center and Service",
+  title: "Fast, Reliable Foster Home Appliances Repair & Service Near You, Dubai",
   intro: {
     parts: [
       "Since 2010, ",

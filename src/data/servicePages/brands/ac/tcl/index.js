@@ -441,7 +441,7 @@ const contactData = {
 
 const heroData = {
   eyebrow: "TCL AC Specialists",
-  title: "Top-Rated TCL Air Conditioner Repair and Maintenance Service in Dubai",
+  title: "Top-Rated TCL AC Repair and Maintenance Service Near You, in Dubai",
   paragraphs: [
     "Is your TCL air conditioner not working? Is it just sitting there on your wall, and you feel helpless about getting it to work again?",
   ],

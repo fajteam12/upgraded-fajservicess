@@ -18,7 +18,7 @@ export const seoData = {
 };
 
 export const heroData = {
-  title: "Enjoy peace of mind with our Sage Coffee Machine Repair and Sage Appliance Service in Dubai!",
+  title: "Fast Sage Coffee Machine Repair & Sage Appliance Service in Dubai",
   intro: {
     parts: [
       "We are a technical services company based in Dubai, established in 2010, that provides reliable support in a manner not commonly found elsewhere. Our team comprises expert technicians who specialise in the Sage coffee machine repair and the servicing of Sage appliances throughout Dubai. Our complete range of services includes the repair of different Sage kitchen appliances such as coffee machines and espresso machines, drip coffee machines, coffee grinders, ovens, air fryers, microwaves, pizza ovens, bread makers, juicers, blenders, grills, presses, toasters, and ice cream makers. We are experienced at servicing both fully automatic and manual espresso machines, as well as Sage coffee grinders. In addition, we extend in Sage sandwich makers, waffle makers, multi-cookers, tea makers, kettles, soda and sparkling water makers, food preparation, and food processor repair and service in Dubai, UAE. For assistance, our service center is conveniently located in the area.",

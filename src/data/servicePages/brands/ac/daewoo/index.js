@@ -280,7 +280,7 @@ const contactData = {
 
 const heroData = {
   eyebrow: "Daewoo AC Specialists",
-  title: "Cost Effective Daewoo AC Repair and Cleaning Services in Dubai, UAE",
+  title: "Cost Effective Daewoo AC Repair & Cleaning Service Near You, in Dubai",
   paragraphs: [
     "For year-round comfort, it's important to address challenges like summer humidity, warm nights, and indoor allergens effectively.",
     "Since our founding in 2010, FAJ Technical Services L.L.C has established itself as the leading provider of Daewoo air conditioning solutions in Dubai and Sharjah.",

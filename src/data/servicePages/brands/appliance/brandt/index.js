@@ -56,7 +56,7 @@ export const contactData = {
 
 // Section 1: Hero Data (White Background Brand Placeholder Card, 100% Verbatim Original Copy)
 export const heroData = {
-  title: "Highly-Rated Brandt Home Appliances Service Center and Repair",
+  title: "Fast, Reliable Candy Home Appliances Repair & Service Near You, Dubai",
   brandBadge: "BRANDT APPLIANCE CARE & REPAIR SPECIALISTS",
   brandLogo: "BRANDT",
   contentWidth: "50%",

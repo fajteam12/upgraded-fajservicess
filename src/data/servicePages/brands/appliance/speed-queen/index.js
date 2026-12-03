@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Speed Queen Washing Machine Repair and Laundry Machine Maintenance Service",
+  title: "Speed Queen Washing Machine Repair - Laundry Machine Maintenance Service",
   intro: {
     parts: [
       "At ",

@@ -56,7 +56,7 @@ export const contactData = {
 
 // Section 1: Hero Data (White Background Brand Placeholder Card, 100% Verbatim Original Copy)
 export const heroData = {
-  title: "High-Quality AEG Home Appliances Repair Center and Service in Dubai",
+  title: "Fast, Reliable AEG Home Appliances Repair & Service Near You, Dubai",
   hideSubtitle: true,
   paragraphs: [
     {

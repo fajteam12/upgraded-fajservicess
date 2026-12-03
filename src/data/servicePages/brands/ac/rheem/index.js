@@ -3,7 +3,7 @@ import acCoverageLocations106 from "../../../acCoverageLocations106.js";
 // --- Inlined from heroData.js ---
 const heroData = {
   eyebrow: "Rheem AC Specialists",
-  title: "Top-Quality Rheem Air Conditioning Repair and Maintenance Service in Dubai, UAE",
+  title: "Fast, Reliable Rheem AC Repair and Maintenance Services in Dubai, UAE",
   paragraphs: [
     "With over a decade of experience since 2010 in providing Rheem AC repair to make homes comfortable year-round, FAJ Technical Services L.L.C is your premier reference for HVAC systems, central air conditioning, VRF systems, ducted split AC unit maintenance services, and more. Our dedicated team is ready to deliver high-quality, professional service to ensure you and your family remain comfortable in both home and business environments.",
   ],

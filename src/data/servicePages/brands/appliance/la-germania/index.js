@@ -25,7 +25,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "La Germania Cooking Range Repair and La Germania Oven Service in Dubai",
+  title: "La Germania Cooking Range Repair & La Germania Oven Service in Dubai",
   intro: {
     parts: [
       "If you are having issues with your La Germania cooker, oven, or cooking range, it's essential to find a reliable and high-quality repair service. ",

@@ -3,7 +3,7 @@ import acCoverageLocations106 from "../../../acCoverageLocations106.js";
 // --- Inlined from heroData.js ---
 const heroData = {
   eyebrow: "Hitachi AC Specialists",
-  title: "Top-Quality Hitachi AC Repair and Hatchi Maintenance Services in Dubai, UAE",
+  title: "Top-Quality Hitachi AC Repair and Maintenance Services in Dubai, UAE",
   paragraphs: [
     "Our team of expert AC technicians at Efficient specializes in comprehensive Hitachi air conditioning services, including maintenance, repair, and installation for both commercial and residential properties in the Dubai area. We offer next-day bookings and strive to complete any necessary repairs on the same day.",
   ],

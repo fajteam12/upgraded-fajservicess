@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Premium Quality Frigidaire Home Appliances Repair Center and Service",
+  title: "Premium Frigidaire Home Appliances Repair Center and Service Near You.",
   intro: {
     parts: [
       "To maintain the high quality of your Frigidaire home appliances, trust our Repair Service. We provide reliable solutions for a wide range of Frigidaire appliance repair, including Frigidaire refrigerators, dishwashers, washing machines, and ovens. Our skilled team is ready to handle any issue you may experience. With our suitable home visit service, experienced technicians will inspect your Frigidaire appliance at your location and promptly restore it to full working order. Count on us to bring your Frigidaire appliances back to life with ",

@@ -3,7 +3,7 @@ import acCoverageLocations106 from "../../../acCoverageLocations106";
 // --- Inlined from heroData.js ---
 const heroData = {
   eyebrow: "Westpoint AC Specialists",
-  title: "Cost-Effective West Point Air Conditioning Repair and Maintenance Services in Dubai, UAE",
+  title: "Fast Westpoint AC Repair and Maintenance Service Near You, in Dubai",
   paragraphs: [
     "Westpoint home appliances play a crucial role in our daily lives, providing comfort and comfort. At FAJ Technical Services L.L.C , our goal is to improve our quality of life through reliable repairs at our Supra home appliances repair center.",
   ],

@@ -3,7 +3,7 @@ import acCoverageLocations106 from "../../../acCoverageLocations106";
 // --- Inlined from heroData.js ---
 const heroData = {
   eyebrow: "Bryant AC Specialists",
-  title: "Top-Quality Bryant Air Conditioning – Bryant AC Repair and Services Dubai, UAE",
+  title: "Top-Quality Bryant AC Repair and Maintenance Services Dubai, UAE",
   paragraphs: [
     "To ensure optimal comfort throughout the year, it is imperative to address challenges such as elevated humidity levels, warm nights, and indoor allergens.",
     "Established in 2010, FAJ Technical Services L.L.C is a reputable provider of Bryant air conditioning solutions in Dubai and Sharjah.",

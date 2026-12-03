@@ -56,7 +56,7 @@ export const contactData = {
 
 // Section 1: Hero Data (White Background Brand Placeholder Card, 100% Verbatim Original Copy)
 export const heroData = {
-  title: "Highly-Rated Hitachi Home Appliances Repair Center and Service",
+  title: "Fast Hitachi Home Appliances Repair Center & Service Near You, in Dubai",
   hideSubtitle: true,
   paragraphs: [
     {

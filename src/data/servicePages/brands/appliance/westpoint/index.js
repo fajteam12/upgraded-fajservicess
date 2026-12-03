@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Top-Rated Westpoint Home Appliances Repair Center and Service",
+  title: "Affordable Westpoint Home Appliances Repair and Service Center in Dubai",
   intro: {
     parts: [
       "Are you struggling to find a local Westpoint appliance technician who specializes in Westpoint kitchen appliances? At ",

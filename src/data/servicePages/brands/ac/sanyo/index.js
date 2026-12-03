@@ -3,7 +3,7 @@ import acCoverageLocations106 from "../../../acCoverageLocations106.js";
 // --- Inlined from heroData.js ---
 const heroData = {
   eyebrow: "Sanyo AC Specialists",
-  title: "Top-Quality Sanyo Air Conditioning Repair and Maintenance Services in Dubai, UAE",
+  title: "Top-Rated Sanyo AC Repair & Maintenance Services Near You, in Dubai",
   paragraphs: [
     "Sanyo air conditioning units are a great choice for homes and commercial spaces, offering reliable summer cooling. With a universal range of models, they meet diverse needs and are a smart investment for year-round climate control.",
   ],

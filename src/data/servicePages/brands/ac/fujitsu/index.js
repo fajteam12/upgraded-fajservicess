@@ -216,7 +216,7 @@ const contactData = {
 
 const heroData = {
   eyebrow: "Fujitsu AC Specialists",
-  title: "Top-Quality Fujitsu AC Repair and Fujitsu AC Maintenance Services in Dubai, UAE",
+  title: "Affordable Fujitsu AC Repair and Maintenance Services in Dubai",
   paragraphs: [
     "FAJ Technical Services L.L.C has proudly served the Dubai community since 2010, building a reputation for excellence in Fujitsu HVAC services.",
   ],

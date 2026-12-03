@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Premium Quality Wolf Cooking Appliances Repair Center and Wolf Oven Service",
+  title: "Get Fast Wolf Cooking Appliances Repair Center and Wolf Oven Service",
   intro: {
     parts: [
       "If you're experiencing issues with your Wolf cooking appliances, such as ranges, built-in ovens, or cooktops, finding a reliable repair service is crucial. ",

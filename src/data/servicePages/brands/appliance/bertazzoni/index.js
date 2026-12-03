@@ -56,7 +56,7 @@ export const contactData = {
 
 // Section 1: Hero Data (White Background Brand Placeholder Card, 100% Verbatim Original Copy)
 export const heroData = {
-  title: "Top-Rated Bertazzoni Cooking Range Repair and Oven Service Center",
+  title: "Fast Bertazzoni Cooking Range Repair and Oven Service Center Near You",
   brandBadge: "BERTAZZONI APPLIANCE CARE & REPAIR SPECIALISTS",
   brandLogo: "BERTAZZONI",
   contentWidth: "50%",

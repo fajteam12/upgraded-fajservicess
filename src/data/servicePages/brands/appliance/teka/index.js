@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Top-Quality Teka Home Appliances Repair Center and Service",
+  title: "Fast, Reliable Teka Home Appliances Repair Center and Service in Dubai",
   intro: {
     parts: [
       "Since 2010, ",

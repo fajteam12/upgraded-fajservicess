@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Highly-Rated Elica Home Appliances Service Center and Repair",
+  title: "Top-Rated Elica Home Appliances Service Center and Repair Near You, Dubai",
   intro: {
     parts: [
       "If you're facing problems with your Elica built-in ovens, freestanding cooking ranges, or kitchen hoods, it's vital to find a trustworthy and effective repair service. ",

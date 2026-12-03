@@ -3,7 +3,7 @@ import acCoverageLocations106 from "../../../acCoverageLocations106";
 // --- Inlined from heroData.js ---
 const heroData = {
   eyebrow: "Nikai AC Specialists",
-  title: "Top-Quality Nikai AC Repair and Maintenance Service in Dubai",
+  title: "Top-Quality Nikai AC Repair and Maintenance Service Near You, in Dubai",
   paragraphs: [
     "For year-round comfort, tackling issues like summer humidity, warm nights, and indoor allergens is key! Since 2010, FAJ Technical Services L.L.C has proudly provided top-notch Nikai air conditioning solutions in Dubai and Sharjah.",
   ],

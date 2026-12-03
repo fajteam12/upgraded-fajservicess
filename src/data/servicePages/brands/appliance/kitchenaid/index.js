@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Premium Quality KitchenAid Home Appliances Repair Center and Service",
+  title: "Expert Kitchen Aid Home Appliances Repair Center and Service in Dubai",
   intro: {
     parts: [
       "Having trouble finding a reliable local technician for your Kitchenaid kitchen appliances? At ",

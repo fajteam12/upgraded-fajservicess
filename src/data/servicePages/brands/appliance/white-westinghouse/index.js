@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "High-Quality White Westinghouse Appliances Repair Center and Service",
+  title: "Fast, Reliable White Westinghouse Appliances Repair and Service Center",
   intro: {
     parts: [
       "Having trouble finding a local technician who specializes in White Westinghouse kitchen appliances? At ",

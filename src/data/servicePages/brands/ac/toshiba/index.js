@@ -3,7 +3,7 @@ import acCoverageLocations106 from "../../../acCoverageLocations106";
 // --- Inlined from heroData.js ---
 const heroData = {
   eyebrow: "Toshiba AC Specialists",
-  title: "Top-Quality Toshiba AC Repair in Dubai and AC Maintenance Service in Dubai",
+  title: "Best Toshiba AC Repair and Maintenance Service Near You, in Dubai",
   paragraphs: [
     "Are you looking for a Toshiba air conditioning repair service for your business? We can help!",
     "FAJ Technical Services L.L.C offers maintenance for all types of Toshiba air conditioning systems throughout Dubai. Our services include regular AC servicing, repairs, and new installations.",

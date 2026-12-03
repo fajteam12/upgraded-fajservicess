@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Trusted Unimac Washing Machine Repair and Laundry Machine Maintenance Service",
+  title: "Unimac Washing Machine Repair & Laundry Machine Maintenance Service",
   intro: {
     parts: [
       "At ",

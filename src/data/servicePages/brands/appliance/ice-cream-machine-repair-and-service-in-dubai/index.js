@@ -18,7 +18,7 @@ export const seoData = {
 };
 
 export const heroData = {
-  title: "Top-Rated Ice Cream Machine Repair and Maintenance Service in Dubai",
+  title: "Fast, Reliable Ice Cream Machine Repair & Maintenance Service in Dubai",
   intro: {
     parts: [
       "When your ice cream machine breaks down, it usually happens at the worst time, impacting your busiest season and revenue. Since 2010, ",

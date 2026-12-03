@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Same-Day Terim Home Appliance Service Center and Repair",
+  title: "Same-Day Terim Home Appliances Repair and Service Center in Dubai",
   intro: {
     parts: [
       "If you need a qualified technician for Terim appliances, you're in the right place. Since 2010, ",

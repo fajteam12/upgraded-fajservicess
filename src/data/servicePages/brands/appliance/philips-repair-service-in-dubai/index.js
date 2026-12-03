@@ -25,7 +25,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Peace of Mind with your Philips Appliance Repair and Service in Dubai",
+  title: "Fast, Reliable Philips Appliance Repair and Services Near You, Dubai",
   intro: {
     parts: [
       "We are a Dubai-based technical services company established in 2010, providing reliable support that you may not find elsewhere. Our team consists of qualified technicians specialising in Philips kitchen appliance repair in Dubai. Our extensive range of services includes the repair of different Philips products such as coffee makers, kitchen appliances, garment care devices, vacuum cleaners, mops, air fryers, blenders, juicers, pasta makers, grills, toasters, kettles, home draft beer machines, and espresso machines. We service both full-automatic and manual espresso machines, as well as capsule coffee machines. Additionally, we offer repair services for handheld steamers, steam irons, steam generators, garment essentials, electric mops, robot vacuums, air purifiers, and multifunctional humidifiers. If you need assistance, our service center is located nearby.",

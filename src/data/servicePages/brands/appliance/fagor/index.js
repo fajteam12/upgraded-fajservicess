@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Top-Rated Professional Fagor Appliances Repair and Laundry Machine Services",
+  title: "Professional Fagor Appliances Repair & Laundry Machine Service in Dubai",
   intro: {
     parts: [
       "Fagor Home Appliance Repair and Maintenance Service in Dubai. Are you working to find a trustworthy technician for your Fagor appliances? At ",

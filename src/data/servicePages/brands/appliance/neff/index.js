@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Highly-Rated Neff Home Appliances Repair Center and Service",
+  title: "Fast, Reliable Neff Home Appliances Repair and Service Near You Dubai",
   intro: {
     parts: [
       "When your Neff home appliance break down, it can be a real bother and throw off your entire day. This is where ",

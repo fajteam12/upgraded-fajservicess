@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Professional Gibson Home Appliances Repair Center and Service",
+  title: "Expert Gibson Home Appliances Repair & Service Center Near You, Dubai",
   intro: {
     parts: [
       "Since 2010, ",

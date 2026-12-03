@@ -3,7 +3,7 @@ import acCoverageLocations106 from "../../../acCoverageLocations106.js";
 // --- Inlined from heroData.js ---
 const heroData = {
   eyebrow: "Daikin AC Specialists",
-  title: "Reliable Daikin Air Conditioning Repair and Maintenance Service Specialists in Dubai, UAE",
+  title: "Fast, Reliable Daikin AC Repair & Maintenance Service Near You, in Dubai",
   paragraphs: [
     "Are you looking for a Daikin air conditioning maintenance provider for your home or business? We can help!",
     "FAJ Technical Services L.L.C offers complete services for Daikin air conditioning systems throughout Dubai, including regular repair, maintenance, and installation.",

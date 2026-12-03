@@ -56,7 +56,7 @@ export const contactData = {
 
 // Section 1: Hero Data (White Background Brand Placeholder Card, 100% Verbatim Original Copy)
 export const heroData = {
-  title: "Electrolux Home Appliance Repair and Service in Dubai",
+  title: "Fast, Reliable Electrolux Home Appliances Repair & Service Near You, Dubai",
   hideSubtitle: true,
   paragraphs: [
     {
@@ -107,7 +107,7 @@ export const heroData = {
   ],
   image: {
     id: "brandslogo/electrolux",
-    alt: "Electrolux Home Appliance Repair and Service in Dubai",
+    alt: "Fast, Reliable Electrolux Home Appliances Repair & Service Near You, Dubai",
     width: 600,
     height: 400,
     fit: "contain",

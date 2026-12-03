@@ -3,7 +3,7 @@ import acCoverageLocations106 from "../../../acCoverageLocations106";
 // --- Inlined from heroData.js ---
 const heroData = {
   eyebrow: "Midea AC Specialists",
-  title: "Professional Midea Air Conditioning Repair and Maintenance Service Specialists in Dubai, UAE",
+  title: "Professional Midea AC Repair and Maintenance Services Near You, in Dubai",
   paragraphs: [
     "FAJ Technical Services L.L.C Since 2010, we’ve proudly served our community! Our skilled facilities team brings a wealth of experience in Midea AC repair, maintenance, and installation for both homes and businesses across Dubai and Sharjah.",
   ],

@@ -324,7 +324,7 @@ const contactData = {
 
 const heroData = {
   eyebrow: "Crafft AC Specialists",
-  title: "Top-Quality Crafft Air Conditioning Repair and Maintenance Services in Dubai, UAE",
+  title: "Top-Rated Crafft Air Conditioning Repair & Maintenance Services in Dubai, UAE",
   paragraphs: [
     "Achieving comfort throughout the year requires addressing challenges like summer humidity, elevated nighttime temperatures, and indoor allergens.",
   ],

@@ -26,7 +26,7 @@ const contactData = {
 // Section 1: Hero
 const heroData = {
   eyebrow: "HOME APPLIANCES SERVICE",
-  title: "COST-EFFECTIVE HOME APPLIANCES REPAIR AND FIX SERVICE IN AL BADA, DUBAI",
+  title: "Fast Home Appliances Repair & Fix Service Near You, in Al Bada, Dubai",
   hideSubtitle: true,
   paragraphs: [
     "Since 2010, we have been providing reliable appliance repair services. We understand that appliances can break down unexpectedly, which is why we offer quality and affordable solutions. Our trained technicians are available throughout Dubai, Sharjah, and Abu Dhabi to repair large appliances at your location.",
@@ -56,7 +56,7 @@ const heroData = {
   phone: "",
   image: {
     id: "The-Most-Common-Reasons-for-Appliance-Breakdowns",
-    alt: "Cost-Effective Home Appliances Repair and Fix Service in Al Bada, Dubai",
+    alt: "Fast Home Appliances Repair & Fix Service Near You, in Al Bada, Dubai",
     width: 853,
     height: 853,
   },

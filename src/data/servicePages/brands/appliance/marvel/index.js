@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Trusted Marvel Home Appliances Repair Center and Service",
+  title: "Trusted Marvel Home Appliances Repair Center and Service in Dubai",
   intro: {
     parts: [
       "Need expert help with your Marvel appliances? You're in the right place. ",

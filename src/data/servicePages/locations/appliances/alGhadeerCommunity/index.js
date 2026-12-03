@@ -26,7 +26,7 @@ const contactData = {
 // Section 1: Hero
 const heroData = {
   eyebrow: "HOME APPLIANCES SERVICE",
-  title: "TOP-QUALITY HOME APPLIANCES REPAIR AND SERVICE IN AL GHADEER COMMUNITY, DUBAI",
+  title: "Top-Quality Home Appliances Repair & Service in Al Ghadeer Community",
   hideSubtitle: true,
   paragraphs: [
     "Since 2010, we have been providing reliable appliance repair services. We understand that appliances can break down unexpectedly, which is why we offer quality and affordable solutions. Our trained technicians are available throughout Dubai, Sharjah, and Abu Dhabi to repair large appliances at your location.",
@@ -56,7 +56,7 @@ const heroData = {
   phone: "",
   image: {
     id: "The-Most-Common-Reasons-for-Appliance-Breakdowns",
-    alt: "Top-Quality Home Appliances Repair and Service in Al Ghadeer Community, Dubai",
+    alt: "Top-Quality Home Appliances Repair & Service in Al Ghadeer Community",
     width: 853,
     height: 853,
   },

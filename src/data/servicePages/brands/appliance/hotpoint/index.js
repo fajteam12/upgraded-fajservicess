@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Reliable Hotpoint Home Appliances Service Center and Repair",
+  title: "Same-Day Hotpoint Home Appliances Service Center and Repair Near You, in Dubai",
   intro: {
     parts: [
       "Looking for a reliable technician to handle your Hotpoint appliance repairs? You've come to the right place. Since 2010, ",

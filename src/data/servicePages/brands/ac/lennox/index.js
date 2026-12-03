@@ -3,7 +3,7 @@ import acCoverageLocations106 from "../../../acCoverageLocations106.js";
 // --- Inlined from heroData.js ---
 const heroData = {
   eyebrow: "Lennox AC Specialists",
-  title: "Top- Rated Lennox Air Conditioning Repair and Lennox AC Maintenance Services in Dubai, UAE",
+  title: "Top- Rated Lennox AC Repair and HVAC Maintenance Services in Dubai, UAE",
   paragraphs: [
     "Are you in need of reliable and professional Lennox AC repair, service, or maintenance? Whether for routine maintenance or a new system, local Lennox AC experts are available to keep your home comfortable year-round.",
     "Effectively addressing challenges like high humidity, warm nights, and indoor allergens is crucial for ensuring indoor comfort.",

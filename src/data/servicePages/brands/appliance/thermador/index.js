@@ -33,7 +33,7 @@ export const contactData = {
 };
 
 export const heroData = {
-  title: "Thermador Appliances Service and Thermador Repair Center in Dubai",
+  title: "Best Thermador Appliances Service and Thermador Repair Center in Dubai",
   intro: {
     parts: [
       "Having trouble finding a local technician who specializes in Thermador kitchen appliances? At ",

@@ -56,7 +56,7 @@ export const contactData = {
 
 // Section 1: Hero Data (White Background Brand Placeholder Card, 100% Verbatim Original Copy)
 export const heroData = {
-  title: "Same-Day Baumatic Home Appliances Service Center and Repair",
+  title: "Same-Day Baumatic Home Appliances Service Center and Repair in Dubai",
   brandBadge: "BAUMATIC APPLIANCE CARE & REPAIR SPECIALISTS",
   brandLogo: "BAUMATIC",
   contentWidth: "50%",
