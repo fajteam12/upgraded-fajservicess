@@ -232,8 +232,8 @@ const OvenRepairServiceDetail = ({ subtitle, title, reviewsbg, titleSeo, descrip
               "url": "https://www.fajservices.ae/services/home-appliances-repair/oven-repair-service/",
               "aggregateRating": {
                 "@type": "AggregateRating",
-                "ratingValue": "4.9",
-                "reviewCount": "3452",
+                "ratingValue": "4.2",
+                "reviewCount": "607",
                 "bestRating": "5"
               }
             })}

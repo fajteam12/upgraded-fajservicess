@@ -68,8 +68,8 @@ const BekoFridgeRepairDetail = ({ subtitle, title, reviewsbg, titleSeo, descript
       "telephone": "+971 4 330 0002",
       "aggregateRating": {
         "@type": "AggregateRating",
-        "ratingValue": "5",
-        "reviewCount": "3330",
+        "ratingValue": "4.2",
+        "reviewCount": "607",
         "bestRating": "5"
       },
       "areaServed": [

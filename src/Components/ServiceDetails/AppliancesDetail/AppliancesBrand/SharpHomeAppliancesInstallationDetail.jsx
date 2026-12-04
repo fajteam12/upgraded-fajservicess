@@ -64,8 +64,8 @@ const SharpHomeAppliancesInstallationDetail = ({ subtitle, title, reviewsbg, tit
       "telephone": "+971 4 330 0002",
       "aggregateRating": {
         "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "3000",
+        "ratingValue": "4.2",
+        "reviewCount": "607",
         "bestRating": "5"
       },
       "areaServed": [

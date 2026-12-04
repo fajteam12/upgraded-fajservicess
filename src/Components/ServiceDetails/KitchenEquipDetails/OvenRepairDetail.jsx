@@ -169,8 +169,8 @@ const OvenRepairDetail = ({
               "url": "https://www.fajservices.ae/services/kitchen-equipment/oven-repair/",
               "aggregateRating": {
                 "@type": "AggregateRating",
-                "ratingValue": "4.9",
-                "reviewCount": "2952",
+                "ratingValue": "4.2",
+                "reviewCount": "607",
                 "bestRating": "5"
               }
             })}

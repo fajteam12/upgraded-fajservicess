@@ -138,8 +138,8 @@ const MeatGrinderRepairDetail = ({ subtitle, title, reviewsbg, titleSeo, descrip
               "url": "https://www.fajservices.ae/services/kitchen-equipment/meat-grinder-repair/",
               "aggregateRating": {
                 "@type": "AggregateRating",
-                "ratingValue": "4.9",
-                "reviewCount": "3452",
+                "ratingValue": "4.2",
+                "reviewCount": "607",
                 "bestRating": "5"
               }
             })}
