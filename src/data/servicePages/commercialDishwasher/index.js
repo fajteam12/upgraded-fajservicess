@@ -3,9 +3,9 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Commercial Dishwasher Repair & Maintenance Service Near You",
+  title: "Commercial Dishwasher Repair and Maintenance Service in Dubai",
   description:
-    "Top-Quality Commercial dishwasher repair & services in Dubai. FAJ offers maintenance for Fagor, Electrolux, Meiko, Elettrobar, Hobart near you & AMC",
+    "Get fast commercial dishwasher repair & services in Dubai. FAJ offers maintenance of Fagor, Electrolux, Meiko, Elettrobar, Hobart near you - AMC contract",
   keywords:
     "Commercial Dishwasher Repair, Commercial Dishwasher Maintenance Service",
   author: "FAJ Technical Services L.L.C.",

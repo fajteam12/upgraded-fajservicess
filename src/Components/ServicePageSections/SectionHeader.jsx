@@ -3,6 +3,7 @@ import {
   ScrollSlide,
   ScrollZoomText,
 } from "../Animations/ScrollAnimation";
+import { toTitleCase } from "../../utils/titleCase";
 
 function renderSafeText(val) {
   if (val === null || val === undefined) return null;
@@ -27,7 +28,7 @@ function SectionHeader({ content, light = false, headingLevel = 2 }) {
       {content.eyebrow && (
         <ScrollSlide direction="down">
           <span className="service-landing__eyebrow">
-            {renderSafeText(content.eyebrow)}
+            {toTitleCase(renderSafeText(content.eyebrow))}
           </span>
         </ScrollSlide>
       )}

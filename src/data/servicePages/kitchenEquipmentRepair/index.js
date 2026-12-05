@@ -3,9 +3,9 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Commercial Kitchen Equipment Maintenance Services and Repair",
+  title: "Commercial Kitchen Equipment Repair and Maintenance Services",
   description:
-    "Looking for expert commercial kitchen equipment maintenance services in Dubai? We offer the best repair, installation, genuine parts, and deep cleaning",
+    "Looking for expert commercial kitchen equipment maintenance services in Dubai? We offer best repair, installation, genuine spare parts & deep cleaning",
   keywords:
     "Kitchen Equipment Repair, Commercial Cooking Equipment Repair",
   author: "FAJ Technical Services L.L.C.",

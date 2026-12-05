@@ -69,8 +69,8 @@ const NeffFridgeRepairDetail = ({ subtitle, title, reviewsbg, titleSeo, descript
       "telephone": "+971 4 330 0002",
       "aggregateRating": {
         "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "3331",
+        "ratingValue": "4.2",
+        "reviewCount": "607",
         "bestRating": "5"
       },
       "areaServed": [

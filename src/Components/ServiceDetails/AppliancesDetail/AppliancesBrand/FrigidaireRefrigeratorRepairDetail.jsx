@@ -63,8 +63,8 @@ const FrigidaireRefrigeratorRepairDetail = ({ subtitle, title, reviewsbg, titleS
         "telephone": "+971 4 330 0002",
         "aggregateRating": {
           "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "3300",
+          "ratingValue": "4.2",
+          "reviewCount": "607",
           "bestRating": "5"
         },
         "areaServed": [

@@ -4,6 +4,7 @@ import {
   getCloudflareImageSrcSet,
   getCloudflareImageUrl,
 } from "../../utils/cloudflareImages";
+import { toTitleCase } from "../../utils/titleCase";
 import { ScrollSlide, ScrollZoomText } from "../Animations/ScrollAnimation";
 import WhatsAppIcon from "./WhatsAppIcon";
 import CallNowButton from "../Buttons/CallNowButton";
@@ -262,7 +263,7 @@ function EmbeddedVideoSection({ content, tone = "dark", showCta, cta, contact, v
             {content?.eyebrow && (
               <ScrollSlide direction="down">
                 <span className="service-landing__eyebrow">
-                  {content.eyebrow}
+                  {toTitleCase(content.eyebrow)}
                 </span>
               </ScrollSlide>
             )}

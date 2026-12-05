@@ -70,7 +70,7 @@ const SCHEMA = {
       "image": ["https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/FajLogo1/public"],
       "url": "https://www.fajservices.ae/services/air-conditioning-repair/ac-service/",
       "telephone": "+971 4 330 0002",
-      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "3500", "bestRating": "5" },
+      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.2", "reviewCount": "607", "bestRating": "5" },
       "areaServed": [
         { "@type": "City", "name": "Dubai" },
         { "@type": "City", "name": "Sharjah" },

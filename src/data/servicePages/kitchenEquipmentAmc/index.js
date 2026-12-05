@@ -4,9 +4,9 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Commercial Kitchen Equipment AMC | Maintenance Contract Dubai",
+  title: "Commercial Kitchen Equipment Maintenance Contract Services",
   description:
-    "Get FAJ trusted commercial kitchen equipment AMC services in Dubai, including refrigeration, AC system & MEP installation & preventative maintenance",
+    "Get FAJ best commercial kitchen equipment AMC contract in Dubai, including refrigeration, AC system & MEP installation & annual maintenance services",
   keywords:
     "Kitchen Equipment amc, kitchen equipment maintenance contract, commercial kitchen equipment service, kitchen appliance repair, kitchen equipment repair Dubai, kitchen equipment AMC Dubai, kitchen equipment AMC Abu Dhabi, kitchen equipment AMC Sharjah, gas stove maintenance Dubai, oven maintenance Dubai, cooker maintenance Dubai",
   author: "FAJ Technical Services L.L.C",

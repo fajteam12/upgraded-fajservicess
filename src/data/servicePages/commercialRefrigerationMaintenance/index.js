@@ -8,9 +8,9 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Commercial Refrigeration Maintenance Services & Repair in Dubai",
+  title: "Commercial Refrigeration Repair & Maintenance Service in Dubai",
   description:
-    "Top-Rated Commercial refrigeration maintenance services in Dubai. Call now FAJ expert for walk in cooler, biomedical freezer & chiller repair near you",
+    "Get fast commercial refrigeration maintenance services in Dubai. Call now FAJ expert for walk in cooler, bio medical freezer & chiller repair near you",
   keywords:
     "Commercial Refrigeration service, walk in cooler repair, chiller repair, cold room repair, commercial refrigeration maintenance",
   author: "FAJ Technical Services L.L.C.",

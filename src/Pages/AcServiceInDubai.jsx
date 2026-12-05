@@ -56,30 +56,30 @@ export default function AcServiceInDubai() {
           tone="white"
         />
         <BreadCumb />
-        <TwoColumnInfoSection content={pageData.overview} tone="soft" />
-        <PricingCardsSection content={pageData.pricing} onAction={openBooking} tone="white" />
-        <SplitMediaSection
+        {/* <TwoColumnInfoSection content={pageData.overview} tone="soft" /> */}
+        <PricingCardsSection content={pageData.pricing} onAction={openBooking} tone="soft" />
+        {/* <SplitMediaSection
           content={pageData.serviceOverview}
           contact={pageData.contact}
           tone="soft"
-        />
-        <ChecklistSection content={pageData.commonSigns} tone="white" />
-        <EmbeddedVideoSection content={pageData.video} tone="soft" />
+        /> */}
+        {/* <ChecklistSection content={pageData.commonSigns} tone="white" /> */}
+        <EmbeddedVideoSection content={pageData.video} tone="white" />
         <ResourceCTASection
           content={pageData.repairPrice}
           tone="dark"
         />
-        <SplitMediaSection
+        {/* <SplitMediaSection
           content={pageData.maintenanceImportance}
           showCta={true}
           cta={whatsappCta}
           tone="white"
-        />
-        <ActionCardsSection
+        /> */}
+        {/* <ActionCardsSection
           content={pageData.maintenanceImportanceCards}
           tone="soft"
           columns="three"
-        />
+        /> */}
         <NumberedGridSection
           content={pageData.commonProblems}
           contact={pageData.contact}
@@ -99,16 +99,16 @@ export default function AcServiceInDubai() {
           columns="three"
           onAction={openBooking}
         />
-        <SplitMediaSection
+        {/* <SplitMediaSection
           content={pageData.cleaningService}
           showCta={true}
           cta={whatsappCta}
           tone="soft"
-        />
-        <TwoColumnInfoSection
+        /> */}
+        {/* <TwoColumnInfoSection
           content={pageData.cleaningServiceCards}
           tone="white"
-        />
+        /> */}
         <MaintenanceBenefits {...pageData.benefits} />
         <ActionCardsSection content={pageData.whyChooseUs} tone="white" columns="three" />
         <BeforeAfterSection content={pageData.beforeAfter} tone="soft" />
@@ -125,17 +125,18 @@ export default function AcServiceInDubai() {
           onAction={openBooking}
           tone="dark"
         />
-        <TestimonialsSection content={pageData.testimonials} tone="white" />
-        <ActionCardsSection
-          content={pageData.news}
-          tone="soft"
-          columns="three"
-        />
-
         <AccordionSection
           content={pageData.faqs}
           tone="white"
         />
+        <TestimonialsSection content={pageData.testimonials} tone="soft" />  
+        <ActionCardsSection
+          content={pageData.news}
+          tone="white"
+          columns="three"
+        />
+
+        
         <ModernBookingSection content={pageData.booking} bookingState={bookingState} tone="soft" />
       </main>
       <BookingModal content={pageData.booking} open={modalOpen} onClose={closeBooking} selectedItem={selectedItem} bookingState={bookingState} />

@@ -3,9 +3,9 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Meat Grinder Repair | Commercial Food Prep Equipment Service",
+  title: "Meat Grinder Repair | Commercial Food Prep Equipment Services",
   description:
-    "Book an expert meat grinder repair in Dubai. FAJ offers commercial food prep equipment, vacuum sealers & food processor maintenance service near you",
+    "Book the best meat grinder repair in Dubai. FAJ offers commercial food prep equipment, vacuum sealers & food processor maintenance services near you",
   keywords:
     "Meat Grinder Repair, Meat Grinder Service, Meat Grinder Maintenance",
   author: "FAJ Technical Services L.L.C.",

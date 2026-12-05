@@ -140,8 +140,8 @@ const RefrigerationAMCServicesDetail = ({ subtitle, title, reviewsbg, titleSeo, 
               "url": "https://www.fajservices.ae/services/refrigeration-equipment/commercial-refrigeration-maintenance-contract-services/",
               "aggregateRating": {
                 "@type": "AggregateRating",
-                "ratingValue": "4.9",
-                "reviewCount": "3452",
+                "ratingValue": "4.2",
+                "reviewCount": "607",
                 "bestRating": "5"
               }
             })}

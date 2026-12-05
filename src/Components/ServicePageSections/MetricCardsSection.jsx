@@ -1,6 +1,7 @@
 import { memo } from "react";
 import { ScrollSlide } from "../Animations/ScrollAnimation";
 import ServiceIcon from "./ServiceIcon";
+import { toTitleCase } from "../../utils/titleCase";
 
 function MetricCardsSection({ content, tone = "dark" }) {
   if (!content?.items?.length) return null;
@@ -10,7 +11,9 @@ function MetricCardsSection({ content, tone = "dark" }) {
       <div className="service-landing__container service-landing__metric-layout">
         <ScrollSlide direction="left">
           <aside className="service-landing__metric-intro">
-            <span className="service-landing__eyebrow">{content.eyebrow}</span>
+            <span className="service-landing__eyebrow">
+              {toTitleCase(content.eyebrow)}
+            </span>
             <h2>{content.title}</h2>
             <p>{content.description}</p>
             {content.metric && (

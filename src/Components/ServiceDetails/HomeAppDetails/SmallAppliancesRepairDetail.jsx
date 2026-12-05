@@ -55,8 +55,8 @@ const SmallAppliancesRepairDetail = ({ subtitle, title, reviewsbg, titleSeo, des
       "priceRange": "$$",
       "aggregateRating": {
         "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "3420",
+        "ratingValue": "4.2",
+        "reviewCount": "607",
         "bestRating": "5"
       },
       "areaServed": [

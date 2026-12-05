@@ -53,8 +53,8 @@ const CommercialRefrigerationMaintenceDetail = ({ subtitle, title, reviewsbg, ti
       "telephone": "+971 4 330 0002",
       "aggregateRating": {
         "@type": "AggregateRating",
-        "ratingValue": "5",
-        "reviewCount": "2",
+        "ratingValue": "4.2",
+        "reviewCount": "607",
         "bestRating": "5"
       },
       "areaServed": [

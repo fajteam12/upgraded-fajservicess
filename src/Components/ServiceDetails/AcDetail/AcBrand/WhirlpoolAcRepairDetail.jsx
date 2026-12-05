@@ -69,8 +69,8 @@ const WhirpoolAcRepair = ({ subtitle, title, reviewsbg, titleSeo, description, A
       "telephone": "+971 4 330 0002",
       "aggregateRating": {
         "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "3500",
+        "ratingValue": "4.2",
+        "reviewCount": "607",
         "bestRating": "5"
       },
       "areaServed": [

@@ -456,8 +456,8 @@ export const contactData = {
 
 // SEO Metadata
 export const seoData = {
-  title: "Unox Commercial Oven Repair & Service Dubai",
-  description: "Professional Unox commercial oven repair and maintenance in Dubai. Fast same-day service for CHEFTOP, BAKERTOP, SPEED-X, steam systems, and bakery AMCs.",
+  title: "Unox Commercial Oven Repair and Maintenance Service in Dubai",
+  description: "Professional Unox commercial oven repair & maintenance in Dubai. Get fast CHEFTOP, BAKERTOP, SPEED-X, steam systems services & bakery AMCs.",
   keywords: "unox oven repair dubai, unox commercial oven service, unox cheftop repair, unox bakertop maintenance, unox bakery oven service dubai",
   canonical: "https://www.fajservices.ae/services/kitchen-equipment-maintenance/unox-commercial-oven-repair-and-maintenance-service-dubai/",
   author: "FAJ Technical Services L.L.C"
