@@ -32,7 +32,7 @@ const contactData = {
 };
 
 const heroData = {
-  title: "Affordable AC Annual  Maintenance Contract Services - AMC Dubai",
+  title: "Affordable AC Annual Maintenance Contract Services - AMC Dubai",
   paragraphs: [
     "At FAJ Technical Services L.L.C, customer satisfaction is our top priority. We offer a straightforward and cost-effective annual maintenance contract that covers all essential maintenance for your home and business.",
   ],
@@ -59,8 +59,8 @@ const heroData = {
   secondaryAction: "CHAT NOW",
   bookingLabel: "Yearly AC Maintenance Contract",
   image: {
-    id: "What-is-covered-in-an-AC-Maintenance-Contract",
-    src: "/img/ac-repair-new-design-images/air-conditioning-amc-services-top-hero.webp",
+    id: "ac-service-page/air-conditioning-amc/air-conditioning-amc",
+    src: "/img/ac-service-page/air-conditioning-amc/air-conditioning-amc.webp",
     alt: "Air-conditioning annual maintenance contract service in Dubai",
     width: 1024,
     height: 1024,
@@ -118,8 +118,8 @@ const peaceOfMindData = {
     "Maintenance contracts offer peace of mind by covering routine check-ups, cleaning, and any necessary repairs.",
   ],
   image: {
-    id: "Peace-of-Mind-with-Annual-Maintenance-Contracts",
-    src: "/img/ac-repair-new-design-images/Peace-of-Mind-with-Annual-Maintenance-Contracts.webp",
+    id: "ac-service-page/air-conditioning-amc/air-conditioning-amc-2",
+    src: "/img/ac-service-page/air-conditioning-amc/air-conditioning-amc-2.webp",
     alt: "Peace of Mind with AC Annual Maintenance Contracts"
   },
   imageSide: "right",
@@ -278,8 +278,8 @@ const amcImportanceData = {
     "Over time, the AC components can wear down, resulting in reduced airflow, insufficient cooling, and even complete system failure. This situation can be particularly challenging during the summer months, when requests for cooling are at their highest."
   ],
   image: {
-    id: "ac-repair-2",
-    src: "/img/ac-repair-new-design-images/ac-repair-2.webp",
+    id: "ac-service-page/air-conditioning-amc/air-conditioning-amc-3",
+    src: "/img/ac-service-page/air-conditioning-amc/air-conditioning-amc-3.webp",
     alt: "The Importance of AC Maintenance Contract Service in Dubai"
   },
   imageSide: "right"
@@ -304,8 +304,8 @@ const amcIncludedData = {
     "A guarantee is provided from the date of repair for all customer-ordered repairs"
   ],
   image: {
-    id: "The-Importance-of-AC-Maintenance-Contract-Service",
-    src: "/img/ac-repair-new-design-images/The-Importance-of-AC-Maintenance-Contract-Service.webp",
+    id: "ac-service-page/air-conditioning-amc/air-conditioning-amc-4",
+    src: "/img/ac-service-page/air-conditioning-amc/air-conditioning-amc-4.webp",
     alt: "What is included in an AC Maintenance Contract in Dubai"
   },
   imageSide: "left"

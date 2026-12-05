@@ -54,8 +54,8 @@ const heroData = {
   secondaryAction: "WhatsApp Now",
   bookingLabel: "AC Technical Assessment",
   image: {
-    id: "ac-service-page/ac-repair-and-service",
-    src: "/img/ac-service-page/ac-repair-and-service.webp",
+    id: "ac-service-page/ac-maintenance/ac-maintenance",
+    src: "/img/ac-service-page/ac-maintenance/ac-maintenance.webp",
     alt: "FAJ technician servicing a commercial cassette air conditioner in Dubai",
     width: 853,
     height: 853,
