@@ -37,8 +37,8 @@ const getImageSrc = (imgPath) => {
 };
 const WashingMachineRepairNearMeDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
   // For SEO
-  const metatitle = String(titleSeo || "Repair Near Me for Washing Machine & Service Centre");
-  const metadescription = String(description || "Looking for repair near me of washing machine in Dubai? Contact us at 043300002 for same-day washer and dryer maintenance services Sharjah");
+  const metatitle = String(titleSeo || "Get Repair Near Me for Washing Machine & Service Centre Dubai ");
+  const metadescription = String(description || "Are you looking for washing machine repair service near you in Dubai? Call us at 043300002 for same-day washer dryer fixing services an affordable cost");
   const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
   const metaKeyword = String(Keyword || "Washing machine Repair Near Me, Washing machine Service Near Me");
   const metaURL = String(URL || "https://www.fajservices.ae/dubai/washing-machine-repair-near-me/");
@@ -145,8 +145,10 @@ const WashingMachineRepairNearMeDetail = ({ subtitle, title, reviewsbg, titleSeo
 
         <section className="section cs_py_30">
           <div className="container text-center">
-            <h1 className="cs_fs_30">Fast,  Reliable Repair Near Me of Washing Machine & Service Center in Dubai</h1>
-            <p>Our expert washing machine repair specialists are ready to fix any malfunctions with your laundry machine!</p>
+            <h1 className="cs_fs_30">Same-Day and Repair Near Me Washing Machine & Dryer Service Center in Dubai</h1>
+            <p>Do you have any problem with your washing machine not spinning, door locks, motor faults, drain pump, drainage, door seal leaks, or PCB errors? A broken washing machine can be a major inconvenience. <br />
+            Our qualified technicians are available in your area for washing machine repair near me. We service most brands and provide a straightforward booking process. <br />
+            Enjoy flexible time slots that fit your schedule, along with a guarantee on parts and labor for your peace of mind.</p>
 
             <div id="get-quote" className=" mt-3">
               <div className="container d-flex justify-content-center align-items-center gap-3 flex-wrap">

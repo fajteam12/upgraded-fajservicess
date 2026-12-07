@@ -6,8 +6,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Oven Repair & Service | Gas - Electric Oven Maintenance in Dubai",
-  description: "Trusted oven repair and service in Dubai. FAJ provides top-quality maintenance for all brands/types of gas and electric ovens, along with a fixed warranty",
+  title: "Oven Repair in Dubai - Gas & Electric Oven Maintenance Service",
+  description: "Same-day oven repair and service in Dubai. FAJ provides affordable maintenance for all types of gas oven & electric ovens, along with a fixed warranty.",
   keywords: "Gas Oven Repair Dubai, Electric Oven Service Near Me, Oven Repair Service Dubai, Oven Maintenance Dubai, Steam Oven Repair Dubai, Conventional Oven Repair Dubai, Oven Service Near Me, Best Oven Repair Dubai",
   author: "FAJ Technical Services L.L.C",
   businessName: "Oven Repair & Service | Gas - Electric Oven Maintenance in Dubai - FAJ Technical Services L.L.C",
@@ -237,7 +237,7 @@ const contactData = {
 
 // Section 1: Hero
 const heroData = {
-  title: "Best Oven Repair & Gas & Electric Oven Service Center in Dubai",
+  title: "Gas and Electric Oven Repair & Service Center in Dubai - Fast & Reliable",
   hideSubtitle: true,
   paragraphs: [
     {
@@ -287,7 +287,7 @@ const heroData = {
   image: {
     id: "home-appliances-repair-new-design-images/oven-repair-top-hero",
     src: "/img/home-appliances-repair-new-design-images/oven-repair-top-hero.webp",
-    alt: "Best Oven Repair & Gas & Electric Oven Service Center in Dubai",
+    alt: "Gas and Electric Oven Repair & Service Center in Dubai - Fast & Reliable in Dubai",
     width: 853,
     height: 853,
   },

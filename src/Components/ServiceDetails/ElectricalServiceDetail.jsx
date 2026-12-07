@@ -139,7 +139,7 @@ const ElectricalServiceDetail = ({ subtitle, title, reviewsbg, titleSeo, descrip
         <section className="section cs_py_30">
           <div className="container">
             <h1 className="cs_fs_30">Fast & Professional Electrical Services | Electrician in Dubai</h1>
-            <p>Finding suitable electrician services in Dubai can be hard. Whether you need to replace an electrical socket or install new lighting, it’s important to hire an electrician who is exactly qualified and fully suitable for electrical wiring installation, electrical repair, switchboard, breaker upgrades, lighting solutions, and socket installations.<br />At <a href="https://maps.app.goo.gl/UFTqwSPQkRc58smU8">FAJ Technical Services L.L.C</a>, we take a different approach to electrical work in Dubai. Our experts are available to handle complex diagnoses, enabling us to identify potential issues during the initial phone call. This means our technicians arrive well-prepared for the job at hand.</p>
+            <p>Finding suitable electrical services in Dubai can be challenging. Whether installation or electrical repair work it's important to book a qualified electrician for wiring, switchboard electrical wiring, electrical, switchboard, breaker upgrades, lighting solutions, and socket replace.<br />At <a href="https://maps.app.goo.gl/UFTqwSPQkRc58smU8">FAJ Technical Services L.L.C</a>, we use a exceptional process to electrical work in Dubai. Our experts diagnose issues during the initial call, ensuring our technicians arrive fully prepared for the job.</p>
 
             <div id="get-quote" className=" mt-3">
               <div className="container d-flex justify-content-center align-items-center gap-3 flex-wrap">

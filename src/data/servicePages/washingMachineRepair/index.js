@@ -3,8 +3,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Best Washing Machine Repair and Maintenance Services in Dubai",
-  description: "Fast washing machine repair and service in Dubai. FAJ is an expert in automatic washer dryer service center & laundry maintenance تصليح غسالات في دبي",
+  title: "Washing Machine Repair and Maintenance Services in Dubai",
+  description: "Get the best washing machine repair in Dubai. FAJ is an expert in automatic washer dryer service center & laundry machine maintenance تصليح غسالات في دبي",
   keywords: "Washing Machine Repair, Washing Machine Maintenance, Washing Machine Service, washer repair, dryer repair, washing machine service Dubai, washer dryer maintenance",
   author: "FAJ Technical Services L.L.C",
   businessName: "FAJ Technical Services L.L.C",
@@ -127,7 +127,7 @@ const contactData = {
 };
 
 const heroData = {
-  title: "Fast, Reliable Washing Machine Repair and Service Center in Dubai",
+  title: "Same-Day Washing Machine Repair and Service Center in Dubai",
   hideSubtitle: true,
   paragraphs: [
     {
@@ -160,7 +160,7 @@ const heroData = {
   bookingLabel: "Washing Machine Diagnostics",
   image: {
     id: "washing-machine-repair",
-    alt: "Fast, Reliable Washing Machine Repair and Service Center in Dubai",
+    alt: "Same-Day Washing Machine Repair and Service Center in Dubai",
     width: 600,
     height: 400,
   },

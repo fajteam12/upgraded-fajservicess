@@ -3,8 +3,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Best AC Repair | HVAC Maintenance and AC Service in Dubai",
-  description: "Fast AC repair and HVAC service in Dubai - FAJ offers affordable prices for AC maintenance & AC cleaning from expert technicians near you in Dubai. ",
+  title: "AC Repair Dubai | Fast AC Maintenance & Servicing in Dubai",
+  description: "Best AC repair in Dubai. Reliable AC maintenance services to keep your AC system running efficiently. Get affordable prices for AC cleaning with expert",
   keywords: "AC service Dubai, AC repair Dubai, air conditioning maintenance, AC cleaning Dubai, emergency AC repair, AC repair near me",
   author: "FAJ Technical Services L.L.C.", businessName: "FAJ Air Conditioning Services",
   url: "https://www.fajservices.ae/services/air-conditioning-repair/ac-service/",
@@ -22,10 +22,10 @@ const seoData = {
 const contactData = { phone: "971507464712", phoneDisplay: "+971 50 746 4712", whatsapp: "971507464712", email: "info@fajservices.ae" };
 
 const heroData = {
-  title: "Fast, Reliable AC Repair and Maintenance Services in Dubai, UAE",
+  title: "AC Repair and Maintenance Services in Dubai, UAE - Fast & Reliable",
   subtitle: "",
   paragraphs: [
-    "Improve the comfort of your home and business premises with air conditioning cooling system. Maintain a perfect temperature year-round with our expert AC technicians.",
+    "If your AC unit is not cooling properly, leaking water, tripping the electric, bad smell, or making unusual noises, Don't worry—We are here to help! We are the leading AC service in Dubai, providing real solutions instead of just empty promises", "AJ Technical Services L.L.C. offers expert AC repair and maintenance services near you. Our certified technicians will assess your system and provide same-day service to fix its efficiency."
   ],
   highlights: [
     {

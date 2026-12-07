@@ -47,7 +47,7 @@ const MEPServiceDetail = ({ subtitle, title, reviewsbg, titleSeo, description, A
 
   // For SEO
   const metaImage = "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/technicians-adjusting-water-pressure-pump/public";
-  const metatitle = String(titleSeo || "Best MEP Services Mechanical, Electrical, and Plumbing in Dubai");
+  const metatitle = String(titleSeo || "MEP Services Mechanical, Electrical, and Plumbing in Dubai");
   const metadescription = String(description || "FAJ is offering fast, reliable MEP services in Dubai. Get electrical, plumbing, installation & maintenance that provide best & cost effective MEP solutions");
   const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
   const metaKeyword = String(Keyword || "MEP services in dubai, MEP work near me, water leak fixing, water pump repair, water pump replacement, MEP maintenance, emergency MEP services, affordable MEP services");

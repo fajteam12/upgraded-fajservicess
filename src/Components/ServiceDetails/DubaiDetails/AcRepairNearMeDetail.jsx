@@ -32,8 +32,8 @@ const getImageSrc = (imgPath) => {
 };
 const AcRepairNearMeDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
   // For SEO
-  const metatitle = String(titleSeo || "Best, Dubai Central AC Repair Near Me & Split AC Cleaning Service");
-  const metadescription = String(description || "FAJ technicians specialise in central AC for repair near me in Dubai. Also, we offer ducted split and central cleaning services for all maintenance in Dubai");
+  const metatitle = String(titleSeo || "Same Day Central and Split Air Conditioner Repair Near Me, Dubai");
+  const metadescription = String(description || "Are you in need of a professional technician for central air conditioner repair services for homes, villas, and offices in Dubai? Call us for same-day fix");
   const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
   const metaKeyword = String(Keyword || "AC Repair Near Me, AC Service Near Me, Air Conditioner Repair Near Me, Air Conditioner Service Near Me, AC Maintenance Near Me, Split AC Repair Near Me, Split AC Service Near Me, Central AC Repair Near Me, Central AC Service Near Me");
   const metaURL = String(URL || "https://www.fajservices.ae/dubai/ac-repair-near-me/");
@@ -135,10 +135,12 @@ const AcRepairNearMeDetail = ({ subtitle, title, reviewsbg, titleSeo, descriptio
 
         <section className="section cs_py_30">
           <div className="container">
-            <h1 className="cs_fs_30">Fast, Reliable Repair Service Near Me of Air Conditioning System</h1>
-            <p>As one of Dubai's leading air conditioning companies, we possess the skills and experience necessary to support your air conditioning system. Our team of AC technicians provides comprehensive coverage across Dubai for AC installation, AC servicing, and AC repair.
+            <h1 className="cs_fs_30">Fast, Reliable Repair Service Near Me of Air Conditioner Systems in Dubai</h1>
+            <p>Is your air conditioner blowing warm air, making strange noises, or just not working at all? Don’t worry—FAJ Technical Services L.L.C is here to help! 
               <br />
-              We provide services for all types of air conditioning systems in Dubai and Sharjah, ensuring high quality.
+              We are Dubai’s trusted choice for AC repair near me, providing real solutions that go beyond just promises.
+              <br />
+              Our certified HVAC technicians are ready to visit your home or office and get your cooling system back on track—same day, every day.
             </p>
 
             <div id="get-quote" className=" mt-3">

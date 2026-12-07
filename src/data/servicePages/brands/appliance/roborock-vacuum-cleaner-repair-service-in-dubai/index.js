@@ -2,7 +2,7 @@ import applianceCoverageLocations from "../../../applianceCoverageLocations.js";
 
 // Section 1: Hero Data
 export const heroData = {
-  title: "Fast Roborock Vacuum Cleaner Repair & Service Center in Dubai, UAE",
+  title: "Roborock Vacuum Cleaner Repair & Service Center in Dubai, UAE - Fast & Reliable",
   intro: {
     parts: [
       {
@@ -456,7 +456,7 @@ export const contactData = {
 
 // SEO Metadata
 export const seoData = {
-  title: "Best Roborock Vacuum Cleaner Repair & Service Center in Dubai",
+  title: "Roborock Vacuum Cleaner Repair & Service Center in Dubai ",
   description: "Get fast Roborock robot vacuum repair in Dubai. Affordable price service for S8 MaxV, Qrevo, Q7, Dyad Pro, RockDock station, LiDAR errors, & battery fix",
   keywords: "roborock vacuum repair dubai, roborock service center dubai, roborock s8 repair, roborock battery replacement, roborock lidar repair, robot vacuum service dubai",
   canonical: "https://www.fajservices.ae/services/home-appliances-repair/roborock-vacuum-cleaner-repair-service-in-dubai/",

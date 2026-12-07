@@ -36,8 +36,8 @@ const getImageSrc = (imgPath) => {
 const NearMeDetail = ({ subtitle, title, reviewsbg }) => {
 
   // For SEO
-  const titleSeo = "Fast Repair Near Me, Home Appliances Service Center in Dubai";
-  const description = "Best Repair Near Me FAJ Company of AC, Fridge, Washing Machine, Dishwasher, Oven, Coffee Machine, Vacuum, Freezer, Spare Parts Shop";
+  const titleSeo = "Repair Near Me, Fast Home Appliances Service Center in Dubai";
+  const description = "FAJ Company offers repair services near me of fridges, washing machines, dishwashers, ovens, coffee machines, vacuums, freezers, aircon & spare parts";
   const Author = "Faj Technical Servcies";
   const Keyword = "AC repair and Maintenance Service Near me Dubai, Appliances repair Service Dubai";
   const URL = "https://www.fajservices.ae/dubai/near-me/";
@@ -160,8 +160,7 @@ const NearMeDetail = ({ subtitle, title, reviewsbg }) => {
             </h2>
 
             <p className="description">
-              Are you searching for a trustworthy home appliance repair service center nearby? We offer expert repair and support for all types of commercial and residential appliances, including air conditioners, laundry machines, washing machines, dryers, refrigerators, ovens, dishwashers, and more. Our skilled technicians provide fast and efficient repair services, ensuring your appliances are fixed affordably and effectively.
-            </p>
+              Are you looking for a reliable home appliance repair service near me? <br />We provide expert repair and support for a wide range of commercial and residential appliances, including air conditioners, laundry machines, washing machines, dryers, refrigerators, ovens, dishwashers, and more. <br />Our experienced technicians deliver fast and efficient repair services, ensuring your appliances are fixed effectively and affordably.</p>
 
             <div id="get-quote" className=" mt-3">
               <div className="container d-flex justify-content-center align-items-center gap-3 flex-wrap">

@@ -5,8 +5,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Best Robot Vacuum Cleaner Repair and Service Center in Dubai",
-  description: "Fast, reliable robot vacuum cleaner repair in Dubai. Call FAJ for upright, canister & wet / dry vacuum fix & service center near you تصليح وخدمات مكنسة كهربائية",
+  title: "Robot Vacuum Cleaner Repair - Vacuum Cleaner Service Center",
+  description: "Fast, reliable robot vacuum cleaner repair in Dubai. FAJ expert in upright, canister, wet / dry vacuum fix & best services near you تصليح وخدمات مكنسة كهربائية",
   keywords: "Robot vacuum cleaner repair, vacuum cleaner service, Xiaomi vacuum repair, Roomba vacuum service, TP-Link vacuum cleaner repair, Eufy vacuum cleaner service, Anker vacuum repair",
   author: "FAJ Technical Services L.L.C",
   businessName: "Robot Vacuum Cleaner Repair & Vacuum Cleaner Service Center Dubai - FAJ Technical Services L.L.C",
@@ -248,7 +248,7 @@ const contactData = {
 
 // Section 1: Hero (Figma 248:9210)
 const heroData = {
-  title: "Fast Robot Vacuum Cleaner Repair And Service Center in Dubai, UAE",
+  title: "Robot Vacuum Cleaner Repair And Service Center Near You, in Dubai - UAE",
   hideSubtitle: true,
   paragraphs: [
     "At FAJ, we are committed to your right to repair your robotic vacuum cleaner by offering affordable repair and servicing options.",
@@ -291,7 +291,7 @@ const heroData = {
   image: {
     id: "home-appliances-repair-new-design-images/vacuum-cleaner-services-top",
     src: "/img/home-appliances-repair-new-design-images/vacuum-cleaner-services-top.webp",
-    alt: "Fast Robot Vacuum Cleaner Repair And Service Center in Dubai, UAE",
+    alt: "Robot Vacuum Cleaner Repair And Service Center Near You, in Dubai - UAE",
     width: 853,
     height: 853,
   },

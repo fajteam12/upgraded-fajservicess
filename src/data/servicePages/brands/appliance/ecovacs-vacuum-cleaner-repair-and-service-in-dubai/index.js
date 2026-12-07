@@ -2,7 +2,7 @@ import applianceCoverageLocations from "../../../applianceCoverageLocations.js";
 
 // Section 1: Hero Data
 export const heroData = {
-  title: "Fast Ecovacs Vacuum Cleaner Repair & Service Center Near You, Dubai",
+  title: "Same-Day Ecovacs Vacuum Cleaner Repair & Service Center Near You, Dubai",
   intro: {
     parts: [
       {
@@ -456,7 +456,7 @@ export const contactData = {
 
 // SEO Metadata
 export const seoData = {
-  title: "Best Ecovacs Vacuum Cleaner Repair & Deebot Service in Dubai",
+  title: "Ecovacs Vacuum Cleaner Repair & Deebot Service in Dubai",
   description: "Get fast Ecovacs robot vacuum repair in Dubai. Affordable prices service for Deebot X2, T30, T20, N20, Winbot window cleaner, OMNI docks & battery fix.",
   keywords: "ecovacs vacuum repair dubai, deebot repair dubai, ecovacs service center dubai, ecovacs winbot repair, deebot battery replacement, robot vacuum repair dubai",
   canonical: "https://www.fajservices.ae/services/home-appliances-repair/ecovacs-vacuum-cleaner-repair-and-service-in-dubai/",

@@ -4,8 +4,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Best Cigar Humidor Repair - Cigar Cabinet Service Center in Dubai",
-  description: "FAJ experts in cigar humidor repair. Get fast for built-in cabinet humidor, cigar fridge cooler & electric cigar cabinet maintenance and service in UAE",
+  title: "Cigar Humidor Repair - Fast Cigar Cabinet Service Center in Dubai",
+  description: "FAJ experts in cigar humidor repair. Get best for built-in cabinet humidor, cigar fridge cooler & electric cigar cabinet maintenance and service in UAE",
   keywords: "Cigar Cabinet Humidifier Repair, Dehumidifier Service, Cigar Fridge Repair, Cigar Cooler Service, Electric Humidor Maintenance Dubai, cigar cabinet repair near me",
   author: "FAJ Technical Services L.L.C",
   businessName: "FAJ Technical Services L.L.C",
@@ -211,7 +211,7 @@ const contactData = {
 };
 
 const heroData = {
-  title: "Best Cigar Humidor Repair & Humidor Service Center Near You, UAE",
+  title: "Cigar Humidor Repair - Humidor Service Center Near You, Dubai",
   subtitle: "Cigar Cabinet Humidifier Repair and Maintenance",
   paragraphs: [
     "Since 2010, FAJ has been providing expert repair and maintenance for top cigar humidors and professional cigar storage. If your cigar cabinet humidor is not working, don't buy a new one!."

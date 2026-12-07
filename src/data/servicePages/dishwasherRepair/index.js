@@ -6,8 +6,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Oven Repair in Dubai | Gas - Electric Oven Maintenance Service",
-  description: "Fast, reliable oven repair and service in Dubai. FAJ provides top-quality maintenance for all types of gas and electric ovens, along with a fixed warranty",
+  title: "Dishwasher Repair and Service Center Near You in Dubai",
+  description: "Same-day dishwasher repair and service in Dubai. Book with us for affordable built-in dishwasher fixes, error, and top-rated glass washer maintenance.",
   keywords: "Dishwasher Repair Service, Dishwasher Repair Dubai, Dishwasher Service Dubai, Dishwasher Fix Dubai, Dishwasher Maintenance Dubai, Dishwasher Machine Repair Dubai, Dishwasher Machine Service Dubai, Dishwasher Machine Fix Dubai, Dishwasher Machine Maintenance Dubai",
   author: "FAJ Technical Services L.L.C",
   businessName: "Dishwasher Repair | Dishwasher Maintenance Service in Dubai - FAJ Technical Services L.L.C",

@@ -37,8 +37,8 @@ const getImageSrc = (imgPath) => {
 };
 const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
   // For SEO
-  const metatitle = String(titleSeo || "Repair Near Me for Refrigerator & Service Centre");
-  const metadescription = String(description || "Looking for repair near me of refrigerator in Dubai? Contact us at 043300002 for same-day fridge​ or freezer maintenance services Sharjah");
+  const metatitle = String(titleSeo || "Get Repair Near Me Refrigerator & Fridge Service Centre in Dubai ");
+  const metadescription = String(description || "Are you looking for refrigerator repair near me in Dubai? Call us at 043300002 for same-day fridge / freezer maintenance services at an affordable price");
   const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
   const metaKeyword = String(Keyword || "Refrigerator Repair Near Me, Refrigerator Service Near Me, Fridge Repair Near Me, Refrigerator Maintenance Near Me");
   const metaURL = String(URL || "https://www.fajservices.ae/dubai/refrigerator-repair-near-me/");
@@ -145,22 +145,16 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg, titleSeo, 
 
         <section className="section cs_py_30">
           <div className="container">
-            <h1 className="cs_fs_30">Fast, Reliable Repair Near Me of Refrigerator & Fridge Repair & Service Center in Dubai</h1>
+            <h1 className="cs_fs_30">Same-Day and Repair Near Me Refrigerator and Fridge Service Center in Duba</h1>
             <p>
-              Having issues with your fridge, freezer, or cross units can be incredibly frustrating. These problems can lead to spoiled food and unpleasant odors in a matter of hours. Therefore, it’s essential to have your domestic or commercial fridge / freezer repaired as quickly as possible when it malfunctions or stops cooling.
+              Are you having problems with your refrigerator losing its cool? Don't worry! Get affordable refrigerator repair near me with our expert team.
             </p>
             <p>
-              Our specially trained and insured fridge technicians are equipped to handle repairs for all models from leading brands, including Beko, Samsung fridge, Gaggenau refrigerator, Electrolux fridge, Bosch fridge, LG fridge, Daewoo fridge, Siemens fridge and many more. They can address any of the following types of refrigerators with guaranteed results:
-            </p><ul>
-              <li>  Freestanding and integrated (built-in) refrigerators </li>
-              <li>  American-style fridge freezers </li>
-              <li>  Compact and counter-depth machines </li>
-              <li>  Top or bottom freezer refrigerators </li>
-              <li>  Side-by-side or French door refrigerators </li>
-              <li>  Mini fridges, ice machines, and wine coolers </li>
-              <li>  Traditional and Wi-Fi-enabled models
-                <br />And many more.</li>
-            </ul>
+              Whether you need a fridge freezer repair, have a leaking freezer, or a freezing fridge, our specialists are ready to help you get everything back on track. 
+            </p>
+            <p>
+              We service most refrigerator brands and offer easy booking with flexible slots. Enjoy peace of mind with our parts and labor guarantee.
+            </p>
 
             <div id="get-quote" className=" mt-3">
               <div className="container d-flex justify-content-center align-items-center gap-3 flex-wrap">

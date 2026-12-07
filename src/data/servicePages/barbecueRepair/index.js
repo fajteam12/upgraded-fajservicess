@@ -5,8 +5,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Best Barbeque Repair - BBQ Grill Cleaning Service in Dubai",
-  description: "Fast, reliable barbecue repair in Dubai. Book now for BBQ grill cleaning service, built-in gas grill burner & electric BBQ deep cleaning  maintenance service",
+  title: "Barbeque Repair - Best BBQ Grill Cleaning Service in Dubai",
+  description: "Fast, reliable BBQ grill repair in Dubai. Book now for electric & gas BBQ grill cleaning, built-in grill burner & barbecue maintenance services near you.",
   keywords: "BBQ repair, BBQ grill cleaning service, barbeque repair Dubai, Weber repair, electric BBQ grill repair Dubai",
   author: "FAJ Technical Services L.L.C",
   businessName: "Barbeque Repair | Gas & Electric BBQ Grill Cleaning Service Dubai - FAJ Technical Services L.L.C",
@@ -148,7 +148,7 @@ const contactData = {
 };
 
 const heroData = {
-  title: "Fast Barbeque Repair and BBQ Grill Cleaning Service in Dubai",
+  title: "Barbeque Repair - BBQ Grill Cleaning Service in Dubai. Fast & Reliabe",
   hideSubtitle: true,
   paragraphs: [
     {
@@ -191,7 +191,7 @@ const heroData = {
   image: {
     id: "Barbeque-Repair",
     src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Barbeque-Repair/public",
-    alt: "Fast Barbeque Repair and BBQ Grill Cleaning Service in Dubai",
+    alt: "Barbeque Repair - BBQ Grill Cleaning Service in Dubai. Fast & Reliabe",
     width: 853,
     height: 853,
   },
