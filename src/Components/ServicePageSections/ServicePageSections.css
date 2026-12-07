@@ -3476,7 +3476,7 @@
 .service-about-hero__media {
   position: relative;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: var(--hero-media-aspect-ratio, 4 / 3);
   overflow: hidden;
   border-radius: 16px;
   background: #dfe9ed;
@@ -3513,7 +3513,7 @@
   align-items: center;
   justify-content: center;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: var(--hero-media-aspect-ratio, 4 / 3);
   border-radius: 16px;
   background: #ffffff;
   border: 1px solid #e2e8f0;
@@ -3688,7 +3688,7 @@
 
   .service-about-hero__media {
     border-radius: 12px;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: var(--hero-media-aspect-ratio, 4 / 3);
   }
 }
 
