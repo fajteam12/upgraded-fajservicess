@@ -3,17 +3,22 @@ import applianceCoverageLocations from "../../../applianceCoverageLocations.js";
 // Section 1: Hero Data
 export const heroData = {
   title: "Roborock Vacuum Cleaner Repair & Service Center in Dubai, UAE - Fast & Reliable",
-  intro: {
-    parts: [
-      {
-        text: "FAJ Technical Services L.L.C",
-        strong: true,
-        href: "https://maps.app.goo.gl/soNMACLuaHwdCzKx7",
-        external: true
-      },
-      ", founded in 2010, has established itself as a trusted authority in robotic vacuum maintenance. We specialize in Roborock robot vacuum cleaner repair, Roborock wet dry vacuum maintenance, and Roborock cordless vacuum cleaner deep cleaning service & repair center near you in Dubai, Sharjah, and Abu Dhabi. Our comprehensive services include error diagnosis, repairs, and necessary parts for robot vacuum cleaning service, all conveniently available near your location in Dubai. Dealing with a Roborock vacuum cleaner breakdown can be challenging, but we’re here to help! Our skilled technicians offer prompt service for Roborock, including the Roborock Saros Series, Saros Z70, Saros 10R, and Qrevo models. Visit our vacuum cleaner service center in Dubai for quick solutions to get your Roborock vacuum back in working order."
-    ]
-  },
+  paragraphs: [
+    "Are you facing issues with your Roborock vacuum cleaner, like docking, mopping difficulties, weak suction, tangled brushes, or navigation problems? Let us support you fix them!",
+    {
+      parts: [
+        "Book an appointment with ",
+        {
+          text: "FAJ Technical Services L.L.C.",
+          strong: true,
+          href: "https://maps.app.goo.gl/1Rnp9qVVimmUSLv79",
+          external: true,
+        },
+        " Our certified technicians are fully trained and will ensure that your Roborock vacuum cleaner repair and services are done correctly the first time, right here at our center",
+      ],
+    },
+    "Bring your Roborock vacuum cleaner to our service center, and we will take care of everything. We also offer a 6-month warranty on spare parts and labor.",
+  ],
   badge: "AUTHORIZED APPLIANCE CARE",
   contentWidth: "50%",
   stats: [

@@ -132,26 +132,19 @@ const heroData = {
   paragraphs: [
     {
       parts: [
-        "Since 2010, FAJ Technical Services L.L.C has offered reliable installation, maintenance, and repair for all brands of washing machines, dryers, and laundry systems in Dubai and Sharjah. Our experts are here to assist with any issues, from top-loading and front-loading ",
-        {
-          text: "washing machine repair",
-          strong: true,
-          href: "https://www.facebook.com/reel/1330933318889112",
-          external: true,
-        },
-        " and service near you. You can trust us to keep your washing machine running smoothly.",
+        "Are you facing problems with your washing machine not draining, door seal issues, not spinning, or error messages? We're here to save you time and money with fast washing machine repair in Dubai for any fault!",
       ],
     },
     {
       parts: [
-        "You can rely on us for both routine repairs and ",
+        "Get expert technicians from ",
         {
-          text: "emergency washing machine service",
+          text: "FAJ Technical Services L.L.C",
           strong: true,
-          href: "https://pin.it/4El6wXacY",
+          href: "https://maps.app.goo.gl/1Rnp9qVVimmUSLv79",
           external: true,
         },
-        ". Contact us now for reliable services at competitive prices!",
+        " for affordable same-day washing machine repair or dryer service. Enjoy easy booking by selecting a suitable time slot and help from a guarantee on both parts and labor.",
       ],
     },
   ],

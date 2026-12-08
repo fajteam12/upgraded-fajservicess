@@ -151,19 +151,20 @@ const heroData = {
   title: "Barbeque Repair - BBQ Grill Cleaning Service in Dubai. Fast & Reliabe",
   hideSubtitle: true,
   paragraphs: [
+    "Is your BBQ grill heating unevenly? Is it not lighting, producing a low flame, showing yellow or orange flames, creating black smoke, or showing rust or mold?",
     {
       parts: [
         "FAJ has been providing reliable ",
         {
           text: "barbecue grill repair",
           strong: true,
-          href: "https://www.facebook.com/reel/2718093635243121",
+          href: "https://maps.app.goo.gl/1Rnp9qVVimmUSLv79",
           external: true,
         },
-        ", maintenance, and cleaning services in Dubai and Sharjah since 2010. Our quick barbeque grill repair service near you helps you get your BBQ grill back in working order so you can enjoy cooking your favourite meals.",
+        "maintenance, and cleaning services in Dubai. Our fast, same-day barbeque grill repair service near you helps you get your BBQ grill back in working order so you can enjoy cooking your favourite meals.",
       ],
     },
-    "If your barbecue is malfunctioning, please contact our customer service. The gas or electric barbecue grill may require repairs due to performance issues that affect cooking quality or pose safety risks.",
+    "If your BBQ grill is not functioning properly, please contact customer service for health and safety repairs.",
   ],
   highlights: [
     {

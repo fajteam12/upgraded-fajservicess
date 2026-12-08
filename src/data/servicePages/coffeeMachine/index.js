@@ -53,8 +53,19 @@ const heroData = {
     "Annual Espresso Machine & Coffee Machine Maintenance Contract - AMC Services",
   subtitle: "",
   paragraphs: [
-    "Brewing Quality and Expertise, one cup at a time. FAJ Technical Services L.L.C. provides high-quality coffee and espresso machines maintenance, installation, descaling, and cleaning services and annual maintenance contract (agreement) services in Dubai.",
-    "Keep your coffee flowing with our professional repair and maintenance services. We specialise in servicing all types of coffee equipment and tools, including vending machines, espresso machines, grinders, brewers, steamers, and café accessories, with genuine coffee machine spare parts in Dubai.",
+    "Are you looking for a coffee machine maintenance services contract in Dubai, UAE?",
+    {
+      parts: [
+        {
+          text: "FAJ Technical Services L.L.C.",
+          strong: true,
+          href: "https://maps.app.goo.gl/1Rnp9qVVimmUSLv79",
+          external: true,
+        },
+        " provides fast, reliable espresso machine maintenance, installation, descaling, and coffee machine cleaning services in Dubai, UAE.",
+      ],
+    },
+    "Our certified technicians are experienced in servicing all types of coffee equipment, including vending machines, grinders, brewers, steamers, and café accessories. We use genuine spare parts to ensure optimal performance of your coffee machines. Additionally, we offer annual maintenance contracts (AMC) to keep your equipment in top condition.",
   ],
   highlights: [
     {

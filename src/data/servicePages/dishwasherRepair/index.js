@@ -279,26 +279,19 @@ const heroData = {
   paragraphs: [
     {
       parts: [
-        "Since 2010, FAJ has been a trusted name in ",
+        "Are you struggling with a dishwasher that isn't cleaning properly, looks cloudy, or is leaking water? Don't let it get you down! Call ",
         {
-          text: "dishwasher repair",
+          text: "FAJ Technical Services L.L.C",
           strong: true,
-          href: "https://www.instagram.com/reels/DVpoMM0jM_a/",
+          href: "https://maps.app.goo.gl/1Rnp9qVVimmUSLv79",
           external: true,
         },
-        " and service in Dubai and Sharjah. Our skilled professionals are ready to assist with any brand, using high-quality tools for effective service.",
+        " for certified technicians who can quickly fix any issues, allowing you to step away from the sink.",
       ],
     },
     {
       parts: [
-        "We prioritise repairs over replacements, helping you save money and avoid the hassle of buying a new dishwasher. Rely on our experienced experts for fast and reliable ",
-        {
-          text: "dishwasher maintenance",
-          strong: true,
-          href: "https://www.facebook.com/reel/2183885782433718",
-          external: true,
-        },
-        " in Dubai!",
+        "We offer fast and reliable dishwasher repair in Dubai for most major brands. You’ll receive an affordable price, same-day service if needed, and a guarantee on every maintenance service we complete.",
       ],
     },
   ],

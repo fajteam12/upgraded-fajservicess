@@ -240,26 +240,9 @@ const heroData = {
   title: "Gas and Electric Oven Repair & Service Center in Dubai - Fast & Reliable",
   hideSubtitle: true,
   paragraphs: [
-    {
-      parts: [
-        "If you're having issues with your oven, it's important to locate a trustworthy and high-quality ",
-        {
-          text: "oven repair",
-          strong: true,
-          href: "https://www.facebook.com/reel/2001762090551322",
-          external: true,
-        },
-        " service. Our company in Dubai is focused on providing quick, effective, and affordable repairs for all your ",
-        {
-          text: "oven repair",
-          strong: true,
-          href: "https://pin.it/47lcfpY4x",
-          external: true,
-        },
-        " requirements.",
-      ],
-    },
-    "With over a decade of experience since 2010 in maintenance of ovens of various types and brands, our skilled team employs the latest tools and techniques to diagnose and fix problems efficiently. This ensures you can return to your busy life in Dubai and Sharjah without much delay.",
+    "If your oven won’t heat, heats unevenly, or won’t turn on at all, it is likely due to a faulty heating element, thermostat, or control board.",
+    "Whether you require oven repair in Dubai, our certified technicians can quickly fix most issues, often on the same day. We offer suitable booking options for our oven servicing to fit your schedule.",
+    "Our certified technicians built-in, freestanding, gas, and electric oven repair near you."
   ],
   highlights: [
     {

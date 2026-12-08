@@ -190,30 +190,9 @@ const heroData = {
   title: "Same-Day Refrigerator & Fridge Repair & Maintenance Service in Dubai ",
   hideSubtitle: true,
   paragraphs: [
-    {
-      parts: [
-        "Since 2010, FAJ has established itself as the go-to reference for refrigerator repair, freezer maintenance and fridge repair near me in Dubai and Sharjah. We prioritise ",
-        {
-          text: "refrigerator repair",
-          strong: true,
-          href: "https://www.facebook.com/reel/754451204389736",
-          external: true,
-        },
-        " near you over replacements, helping you save money and avoid the bother of buying a new fridge or freezer.",
-      ],
-    },
-    {
-      parts: [
-        "Rely on our experienced experts for fast and reliable ",
-        {
-          text: "refrigerator maintenance",
-          strong: true,
-          href: "https://www.instagram.com/reels/DW8Nd38AotP/",
-          external: true,
-        },
-        " in Dubai!",
-      ],
-    },
+    "Fridge not cooling or not working at all? We consider this an urgent issue because it truly is!",
+    "Every hour that your refrigerator is warm can cost you food. Our experienced technicians are to fix cooling for all brands and types of refrigerator repair in Dubai.",
+    "Get affordable and same-day fridge repair and freezer service with us. Enjoy easy booking by choosing a time slot that suits you, and benefit from a guarantee on parts and labor."
   ],
   highlights: [
     {

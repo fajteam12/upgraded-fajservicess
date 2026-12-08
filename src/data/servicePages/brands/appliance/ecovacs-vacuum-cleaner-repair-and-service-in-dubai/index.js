@@ -3,17 +3,22 @@ import applianceCoverageLocations from "../../../applianceCoverageLocations.js";
 // Section 1: Hero Data
 export const heroData = {
   title: "Same-Day Ecovacs Vacuum Cleaner Repair & Service Center Near You, Dubai",
-  intro: {
-    parts: [
-      {
-        text: "FAJ Technical Services L.L.C",
-        strong: true,
-        href: "https://maps.app.goo.gl/soNMACLuaHwdCzKx7",
-        external: true
-      },
-      ", established in 2010, is a trusted service provider for DEEBOT Robotic vacuum cleaner repair and WINBOT Robotic Window Cleaner service center near you in Dubai, Sharjah, and Abu Dhabi. We focus on offering affordable vacuum cleaner repair and vacuum servicing options to help you avoid costly replacements and reduce waste. Our comprehensive services include error diagnosis, repairs, and necessary parts for robot vacuum cleaners, all conveniently available near your location. A vacuum cleaner breakdown can be frustrating. Our skilled technicians offer fast and efficient repair service for a variety of models, including Ecovacs WINBOT, Deebot robot vacuums, and mopping combos. Visit our vacuum cleaner service center in Dubai for reliable assistance and quick solutions."
-    ]
-  },
+  paragraphs: [
+    "Are you having issues with your Ecovas robot or DEEBOT vacuum cleaner, like navigation glitches, stopping mid-clean, or problems with charging or Wi-Fi? Let us assist you fix it!",
+    {
+      parts: [
+        "Book with ",
+        {
+          text: "FAJ Technical Services L.L.C.",
+          strong: true,
+          href: "https://maps.app.goo.gl/1Rnp9qVVimmUSLv79",
+          external: true,
+        },
+        " Our certified technicians are fully trained and know how to ensure that Your Ecovas robot vacuum repair and DEEBOT vacuum services are done correctly the first time, right here.",
+      ],
+    },
+    "Bring your Ecovas vacuum to our service center, and we'll handle the rest. We also provide a six-month warranty on spare parts and labor.",
+  ],
   badge: "AUTHORIZED APPLIANCE CARE",
   contentWidth: "50%",
   stats: [
