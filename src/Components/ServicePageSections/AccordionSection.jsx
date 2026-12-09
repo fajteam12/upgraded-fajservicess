@@ -250,7 +250,7 @@ function AccordionSection({ content, contact, tone = "soft" }) {
 						{faqList.map((item, index) => {
 							const isOpen = activeIndex === index;
 							const question = item.question || item.title;
-							const answer = item.answer || item.desc;
+							const answer = item.answer || item.desc || item.description;
 
 							return (
 								<article
