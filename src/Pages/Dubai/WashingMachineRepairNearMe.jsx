@@ -1,17 +1,141 @@
-import BreadCumb from "../../Components/Common/BreadCumb.jsx";
-import WashingMachineRepairNearMeDetail from "../../Components/ServiceDetails/DubaiDetails/WashingMachineRepairNearMeDetail.jsx";
+import BreadCumb from "../../Components/Common/BreadCumb";
+import {
+  AboutHeroSection,
+  AccordionSection,
+  ActionCardsSection,
+  BookingModal,
+  ContentCardSection,
+  EmbeddedVideoSection,
+  ModernBookingSection,
+  PageMetadata,
+  PlanCardsSection,
+  SearchableDirectorySection,
+  SplitMediaSection,
+  TestimonialsSection,
+  useBookingRequest,
+} from "../../Components/ServicePageSections";
+import "../../Components/ServicePageSections/ServicePageSections.css";
+import pageData from "../../data/servicePages/dubai/washingMachineRepairNearMe";
 
-const WashingMachineRepairNearMe = () => {
-    return (
-        <div className="serviceDetails">
-            <BreadCumb
-                bgImg="img/banners/washing-machine.avif"
-                mobileBgImg="img/banners/washing-machine.avif"
-                Title="Washing Machine Repair Near Me - Dryer Service Dubai - FAJ"
-            ></BreadCumb>
-            <WashingMachineRepairNearMeDetail></WashingMachineRepairNearMeDetail>
-        </div>
-    );
-};
+export default function WashingMachineRepairNearMe() {
+  const {
+    modalOpen,
+    selectedItem,
+    openBooking,
+    closeBooking,
+    bookingState,
+  } = useBookingRequest({
+    content: pageData.booking,
+    contact: pageData.contact,
+  });
 
-export default WashingMachineRepairNearMe;
+  const whatsappCta = {
+    whatsapp: `https://api.whatsapp.com/send?phone=+${pageData.contact.whatsapp}&text=Hello`,
+  };
+
+  return (
+    <>
+      <PageMetadata
+        seo={pageData.seo}
+        contact={pageData.contact}
+        faqItems={pageData.faqs.items}
+      />
+
+      <main className="service-landing">
+        <AboutHeroSection
+          content={pageData.hero}
+          contact={pageData.contact}
+          onPrimaryAction={openBooking}
+          contentWidth={pageData.hero.contentWidth || "52%"}
+          tone="white"
+        />
+
+        <BreadCumb />
+
+        <SplitMediaSection
+          content={pageData.serviceOverview}
+          contact={pageData.contact}
+          showCta={true}
+          imageSide="right"
+          tone="soft"
+        />
+
+        <SearchableDirectorySection
+          content={pageData.commonProblems}
+          variant="compact"
+          columns="three"
+          tone="white"
+        />
+
+        <SplitMediaSection
+          content={pageData.fiveReasons}
+          contact={pageData.contact}
+          showCta={true}
+          cta={whatsappCta}
+          imageSide="left"
+          tone="soft"
+        />
+
+        <EmbeddedVideoSection
+          content={pageData.videoServices}
+          tone="white"
+        />
+
+        <ActionCardsSection
+          content={pageData.benefits}
+          columns="three"
+          tone="soft"
+        />
+
+        <ActionCardsSection
+          content={pageData.whyChooseUs}
+          columns="three"
+          tone="white"
+        />
+
+        <ContentCardSection
+          content={pageData.emergencyTerms}
+          contact={pageData.contact}
+          showCta={true}
+          tone="soft"
+        />
+
+        <ActionCardsSection
+          content={pageData.brands}
+          columns="two"
+          tone="white"
+        />
+
+        <PlanCardsSection
+          content={pageData.contracts}
+          onAction={openBooking}
+          tone="dark"
+        />
+
+        <TestimonialsSection
+          content={pageData.testimonials}
+          tone="white"
+        />
+
+        <AccordionSection
+          content={pageData.faqs}
+          tone="soft"
+        />
+
+        <ModernBookingSection
+          content={pageData.booking}
+          bookingState={bookingState}
+          tone="white"
+        />
+      </main>
+
+      <BookingModal
+        content={pageData.booking}
+        open={modalOpen}
+        onClose={closeBooking}
+        selectedItem={selectedItem}
+        bookingState={bookingState}
+      />
+    </>
+  );
+}

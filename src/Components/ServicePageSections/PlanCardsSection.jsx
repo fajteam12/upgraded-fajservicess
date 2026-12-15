@@ -54,7 +54,7 @@ function PlanCardsSection({ content, onAction, tone = "soft", dark }) {
                 <h3>{formatPlanTitle(plan.title)}</h3>
                 <p>{plan.tagline}</p>
                 <ul>
-                  {(plan.features || []).map((feature) => (
+                  {(plan.features || plan.items || []).map((feature) => (
                     <li key={feature}>
                       <span aria-hidden="true">{"\u2713"}</span>
                       {feature}

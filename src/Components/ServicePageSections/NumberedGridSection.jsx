@@ -146,7 +146,11 @@ function NumberedGridSection({
 							delay={(index % 4) * 0.05}
 							key={`${item.title}-${index}`}
 						>
-							<article className="service-landing__number-card">
+							<article
+								className={`service-landing__number-card${
+									!item.description ? " is-compact" : ""
+								}`}
+							>
 								<span aria-hidden="true">
 									{String(index + 1).padStart(2, "0")}
 								</span>

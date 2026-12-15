@@ -1780,6 +1780,34 @@
   transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
+@media (min-width: 992px) {
+  .service-landing__media-split:not(.is-sticky-image) {
+    align-items: stretch;
+  }
+
+  .service-landing__media-split:not(.is-sticky-image) .service-landing__media-animation {
+    align-self: stretch;
+    display: flex;
+  }
+
+  .service-landing__media-split:not(.is-sticky-image) .service-landing__media-image {
+    height: 100%;
+    min-height: 320px;
+    max-height: none;
+    aspect-ratio: auto;
+  }
+
+  .service-landing__media-split:not(.is-sticky-image) .service-landing__media-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    max-height: none;
+    aspect-ratio: auto;
+  }
+}
+
 .service-landing__media-split:hover .service-landing__media-image img {
   transform: scale(1.025);
 }
@@ -3491,6 +3519,35 @@
   object-fit: cover;
   border-radius: 16px;
   transition: transform 600ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@media (min-width: 992px) {
+  .service-about-hero__container {
+    align-items: stretch;
+  }
+
+  .service-about-hero__content {
+    align-self: center;
+  }
+
+  .service-about-hero__media-wrapper {
+    display: flex;
+    align-items: stretch;
+    height: 100%;
+  }
+
+  .service-about-hero__media {
+    height: 100%;
+    min-height: 340px;
+    aspect-ratio: auto;
+  }
+
+  .service-about-hero__image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
 }
 
 .service-about-hero__media:hover .service-about-hero__image {
@@ -6122,9 +6179,13 @@
 .service-landing__section.is-soft .service-landing__brand-grid.is-three-columns .service-landing__directory-link > span:first-child {
   color: var(--secondary-color, #0a84a6) !important;
   font-weight: 600 !important;
+  min-width: 0 !important;
+  flex: 1 1 auto !important;
+  white-space: normal !important;
+  overflow-wrap: break-word !important;
 }
 
-.service-landing__section.is-soft .service-landing__brand-grid.is-three-columns .service-landing__directory-link > span:last-child {
+.service-landing__section.is-soft .service-landing__brand-grid.is-three-columns .service-landing__directory-link > span:last-child:not(:first-child) {
   color: var(--secondary-color, #0a84a6) !important;
   font-size: 20px !important;
   transition: transform 0.2s ease !important;
