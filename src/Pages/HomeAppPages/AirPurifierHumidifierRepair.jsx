@@ -67,21 +67,22 @@ export default function AirPurifierHumidifierRepair() {
           onAction={openBooking}
           tone="soft"
         />
+        
+        {/* 4. Why Choose Us / Process */}
+        <ActionCardsSection
+          content={pageData.whyChooseUs}
+          columns="three"
+          tone="white"
+        />
 
-        {/* 4. Common Problems */}
+        {/* 5. Common Problems */}
         <NumberedGridSection
           content={pageData.commonProblems}
           contact={pageData.contact}
           columns="four"
-          tone="white"
-        />
-
-        {/* 5. Why Choose Us / Process */}
-        <ActionCardsSection
-          content={pageData.whyChooseUs}
-          columns="three"
           tone="soft"
         />
+
 
         <NumberedGridSection
           content={pageData.process}

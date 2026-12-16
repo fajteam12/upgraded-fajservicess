@@ -75,7 +75,7 @@ const pricingData = {
     {
       badge: "Technical Diagnosis",
       title: "Air Purifier and Humidifier Inspection",
-      price: "AED 70",
+      price: "AED 187",
       description:
         "Is your air purifier or humidifier having a problem with the pre-filter, vent, sensor, control, or bad smell? Call us now for a diagnosis!",
       popup: {
@@ -96,7 +96,7 @@ const pricingData = {
           },
           {
             label: "Terms & Conditions",
-            text: "*Starting from AED 70 workshop technical inspection fee applies based on model and capacity.",
+            text: "*Starting from AED 18 workshop technical inspection fee applies based on model and capacity.",
           },
         ],
       },
@@ -104,7 +104,7 @@ const pricingData = {
     {
       badge: "50-Day Warranty",
       title: "Air Purifier and Humidifier Repair Price",
-      price: "AED 230",
+      price: "AED 315",
       description:
         "If you notice a burning smell, no power, an electronic issue, or that your air purifier or humidifier is not working, call now for repair.",
       popup: {
@@ -125,7 +125,7 @@ const pricingData = {
           },
           {
             label: "Terms & Conditions",
-            text: "*Starting from AED 230 depending on unit size, model, and electronic/motor fault.",
+            text: "*Starting from AED 315 depending on unit size, model, and electronic/motor fault.",
           },
         ],
       },
@@ -133,7 +133,7 @@ const pricingData = {
     {
       badge: "Deep Sanitization",
       title: "Air Purifier and Humidifier Maintenance Price",
-      price: "AED 280",
+      price: "AED 380",
       description:
         "Maintain your air purifier or humidifier regularly with our expert technicians to stop unnecessary breakdowns and save money.",
       popup: {
@@ -154,7 +154,7 @@ const pricingData = {
           },
           {
             label: "Terms & Conditions",
-            text: "*Starting from AED 280; includes preventive cleaning and full performance check.",
+            text: "*Starting from AED 380; includes preventive cleaning and full performance check.",
           },
         ],
       },
