@@ -63,6 +63,11 @@ function ServiceCard({ item }) {
 }
 
 function ServicesGrid({ intro, services }) {
+  const descriptionItems = Array.isArray(intro?.description)
+    ? intro.description
+    : [intro?.description].filter(Boolean);
+  const lastDescriptionIndex = descriptionItems.length - 1;
+
   return (
     <section className="services-main-section">
       {intro && (
@@ -79,8 +84,39 @@ function ServicesGrid({ intro, services }) {
             <h2 className="services-intro-title">{intro.title}</h2>
           )}
 
-          {intro.description && (
-            <p className="services-intro-desc">{intro.description}</p>
+          {descriptionItems.length > 0 && (
+            <p className="services-intro-desc">
+              {descriptionItems.map((text, index) => {
+                const isLast = index === lastDescriptionIndex;
+                const lastFullStopIndex = isLast && intro.descriptionLink
+                  ? text.lastIndexOf(".")
+                  : -1;
+
+                if (lastFullStopIndex >= 0) {
+                  return (
+                    <span key={`description-${index}`}>
+                      {text.slice(0, lastFullStopIndex)}
+                      <a
+                        href={intro.descriptionLink}
+                        className="services-intro-desc__link"
+                        aria-label="Open orphan page"
+                      >
+                        .
+                      </a>
+                      {text.slice(lastFullStopIndex + 1)}
+                      {index < lastDescriptionIndex ? " " : ""}
+                    </span>
+                  );
+                }
+
+                return (
+                  <span key={`description-${index}`}>
+                    {text}
+                    {index < lastDescriptionIndex ? " " : ""}
+                  </span>
+                );
+              })}
+            </p>
           )}
 
           <div className="services-intro-divider" />

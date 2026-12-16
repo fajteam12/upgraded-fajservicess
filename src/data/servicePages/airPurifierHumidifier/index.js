@@ -215,7 +215,7 @@ const commonProblemsData = {
 const whyChooseUsData = {
   id: "air-purifier-why-choose-us",
   eyebrow: "WHY CHOOSE FAJ",
-  title: "CHOOSE US FOR RELIABLE, EXCEPTIONAL SERVICE TAILORED TO YOUR NEEDS!",
+  title: "Choose the Best Air Purifier and Humidifier Repair Service",
   items: [
     {
       icon: "clock",
