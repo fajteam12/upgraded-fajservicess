@@ -27,6 +27,7 @@ export const ovenIcon = lazy(() => import('./components/ovenIcon.jsx').then(m =>
 export const PcbBoardIcon = lazy(() => import('./components/PcbBoardIcon.jsx').then(m => ({ default: m.PcbBoardIcon })));
 export const RefrigerationIcon = lazy(() => import('./components/RefrigerationIcon.jsx').then(m => ({ default: m.RefrigerationIcon })));
 export const SmallApplianceIcon = lazy(() => import('./components/SmallApplianceIcon.jsx').then(m => ({ default: m.SmallApplianceIcon })));
+export const AirPurifierIcon = lazy(() => import('./components/AirPurifierIcon.jsx').then(m => ({ default: m.AirPurifierIcon })));
 export const VacuumIcon = lazy(() => import('./components/VacuumIcon.jsx').then(m => ({ default: m.VacuumIcon })));
 export const WashingMachineIcon = lazy(() => import('./components/WashingMachineIcon.jsx').then(m => ({ default: m.WashingMachineIcon })));
 export const CommercialRefrigerationIco = lazy(() => import('./components/CommercialRefrigerationIco.jsx').then(m => ({ default: m.CommercialRefrigerationIco })));

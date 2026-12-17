@@ -129,7 +129,9 @@ function SplitMediaSection({
 
   const rawImage = content.image;
   const image = typeof rawImage === "string" ? { id: rawImage } : (rawImage || {});
-  const imageId = image.id || image.src || "";
+  const imageId =
+    image.id ||
+    (image.src && !image.src.startsWith("/") ? image.src : "");
   const cloudflareSrc = imageId
     ? getCloudflareImageUrl(imageId, "public")
     : "";

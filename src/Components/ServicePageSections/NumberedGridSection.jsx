@@ -2,6 +2,7 @@ import { memo } from "react";
 import { Link } from "react-router-dom";
 import { ScrollSlide } from "../Animations/ScrollAnimation";
 import SectionHeader from "./SectionHeader";
+import ServiceIcon from "./ServiceIcon";
 import CallNowButton from "../Buttons/CallNowButton";
 import WhatsappIconButton from "../Buttons/WhatsappIconButton";
 
@@ -60,6 +61,8 @@ function NumberedGridSection({
 	content,
 	tone = "white",
 	columns = "four",
+	variant = "default",
+	onAction,
 	showCta,
 	cta,
 	contact,
@@ -133,6 +136,61 @@ function NumberedGridSection({
 	const hasPhone = Boolean(phoneUrl);
 	const hasWhatsapp = Boolean(whatsappUrl);
 	const showAnyCta = isCtaEnabled && (hasPhone || hasWhatsapp);
+	const effectiveVariant = variant || content?.variant || "default";
+
+	if (effectiveVariant === "timeline") {
+		return (
+			<section
+				className={`service-landing__section service-landing__timeline-section is-${tone}`}
+				id={content?.id}
+			>
+				<div className="service-landing__container">
+					<header className="service-landing__timeline-header">
+						{content.eyebrow && (
+							<span className="service-landing__timeline-eyebrow">
+								{content.eyebrow}
+							</span>
+						)}
+						{content.title && <h2>{content.title}</h2>}
+						{content.description && <p>{content.description}</p>}
+					</header>
+
+					<div className="service-landing__timeline-grid">
+						{content.items.map((item, index) => (
+							<ScrollSlide
+								direction="up"
+								delay={(index % 3) * 0.08}
+								key={`${item.title}-${index}`}
+							>
+								<article className="service-landing__timeline-step">
+									<div className="service-landing__timeline-icon" aria-hidden="true">
+										<ServiceIcon name={item.icon || "check"} />
+									</div>
+									<h3>
+										{index + 1}. {item.title}
+									</h3>
+									<Description value={item.description} />
+								</article>
+							</ScrollSlide>
+						))}
+					</div>
+
+					{content.actionLabel && onAction && (
+						<div className="service-landing__timeline-cta-wrap">
+							<button
+								type="button"
+								className="service-landing__timeline-cta"
+								onClick={() => onAction(content.actionLabel)}
+							>
+								<ServiceIcon name={content.actionIcon || "wrench"} />
+								<span>{content.actionLabel}</span>
+							</button>
+						</div>
+					)}
+				</div>
+			</section>
+		);
+	}
 
 	return (
 		<section className={`service-landing__section is-${tone}`} id={content?.id}>

@@ -8,7 +8,9 @@ import SectionHeader from "./SectionHeader";
 
 function GalleryImage({ image }) {
   const [cloudflareFailed, setCloudflareFailed] = useState(false);
-  const imageKey = image.id || image.src;
+  const imageKey =
+    image.id ||
+    (image.src && !image.src.startsWith("/") ? image.src : "");
   const cloudflareSrc = imageKey
     ? getCloudflareImageUrl(imageKey, "public")
     : "";
@@ -38,7 +40,12 @@ function GalleryImage({ image }) {
   );
 }
 
-function MediaGallerySection({ content, tone = "white", showCaptions = true }) {
+function MediaGallerySection({
+  content,
+  tone = "white",
+  showCaptions = true,
+  variant,
+}) {
   const items =
     content?.items && content.items.length > 0
       ? content.items
@@ -59,12 +66,20 @@ function MediaGallerySection({ content, tone = "white", showCaptions = true }) {
   if (!items.length) return null;
 
   const shouldShowCaptions = showCaptions && content?.showCaptions !== false;
+  const isPortrait =
+    variant === "portrait" ||
+    content?.variant === "portrait" ||
+    content?.aspectRatio === "portrait";
 
   return (
     <section className={`service-landing__section is-${tone}`} id={content.id}>
       <div className="service-landing__container">
         <SectionHeader content={content} light={tone === "dark"} />
-        <div className="service-landing__media-gallery">
+        <div
+          className={`service-landing__media-gallery${
+            isPortrait ? " is-portrait" : ""
+          }`}
+        >
           {items.map((item, index) => (
             <ScrollSlide
               direction="up"

@@ -6,10 +6,13 @@ import {
   ActionCardsSection,
   BookingModal,
   ContentCardSection,
+  MediaGallerySection,
   ModernBookingSection,
   NumberedGridSection,
   PageMetadata,
   PricingCardsSection,
+  SearchableDirectorySection,
+  SplitMediaSection,
   TestimonialsSection,
   useBookingRequest,
 } from "../../Components/ServicePageSections";
@@ -77,17 +80,20 @@ export default function AirPurifierHumidifierRepair() {
         />
 
         {/* 5. Why Choose Us / Process */}
-        <ActionCardsSection
+        <SplitMediaSection
           content={pageData.whyChooseUs}
-          columns="three"
+          contact={pageData.contact}
+          showCta={true}
+          imageSide="right"
           tone="soft"
         />
 
         <NumberedGridSection
           content={pageData.process}
           contact={pageData.contact}
-          columns="three"
-          tone="white"
+          variant="timeline"
+          onAction={openBooking}
+          tone="dark"
         />
 
         {/* 6. Benefits */}
@@ -95,6 +101,14 @@ export default function AirPurifierHumidifierRepair() {
           {...pageData.benefits}
           showCta={true}
           contact={pageData.contact}
+          tone="white"
+        />
+
+        {/* Brands We Deal With */}
+        <SearchableDirectorySection
+          content={pageData.brands}
+          variant="compact"
+          columns="three"
           tone="soft"
         />
 
@@ -116,18 +130,24 @@ export default function AirPurifierHumidifierRepair() {
           tone="white"
         />
 
+        {/* Gallery */}
+        <MediaGallerySection
+          content={pageData.gallery}
+          tone="soft"
+        />
+
         {/* 10. Blogs */}
         <ActionCardsSection
           content={pageData.blogs}
           columns="three"
-          tone="soft"
+          tone="white"
         />
 
         {/* 11. Booking Form (Last) */}
         <ModernBookingSection
           content={pageData.booking}
           bookingState={bookingState}
-          tone="white"
+          tone="soft"
         />
       </main>
 

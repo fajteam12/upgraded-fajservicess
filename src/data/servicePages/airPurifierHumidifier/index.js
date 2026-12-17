@@ -214,69 +214,48 @@ const commonProblemsData = {
 
 const whyChooseUsData = {
   id: "air-purifier-why-choose-us",
-  eyebrow: "WHY CHOOSE FAJ",
-  title: "CHOOSE US FOR RELIABLE, EXCEPTIONAL SERVICE TAILORED TO YOUR NEEDS!",
-  items: [
-    {
-      icon: "clock",
-      title: "Fast Turnaround & Same-Day Support",
-      description:
-        "Quick workshop diagnostics and doorstep pickup/delivery across Dubai so your indoor air stays clean without long downtime.",
-    },
-    {
-      icon: "wrench",
-      title: "Certified Appliance Technicians",
-      description:
-        "Experienced specialists trained on Dyson, Philips, Blueair, Coway, Levoit, Xiaomi, Honeywell, and commercial purifiers.",
-    },
-    {
-      icon: "shield",
-      title: "2-Month Service & 3-Month Parts Warranty",
-      description:
-        "Every repair is backed by our standard service and parts warranty for complete peace of mind.",
-    },
-    {
-      icon: "check",
-      title: "Deep Sanitization & Descaling",
-      description:
-        "We eliminate trapped allergens, bacteria, and mineral scale inside air ducts and humidifier water chambers.",
-    },
-    {
-      icon: "award",
-      title: "Genuine & High-Grade Filters",
-      description:
-        "Properly fitted HEPA H13/H14 and activated carbon filters to restore original filtration efficiency.",
-    },
-    {
-      icon: "verified",
-      title: "24/7 Online Booking & AMC Plans",
-      description:
-        "Schedule a one-time service anytime or protect multiple home and office units with an annual maintenance contract.",
-    },
+  eyebrow: "Why Choose Us",
+  title: "Choose the Best Air Purifier and Humidifier Repair Service",
+  paragraphs: [
+    "Are you looking for reliable and fast air purifier repair and humidifier maintenance services in Dubai? Our certified technicians offer the best air purifier, humidifier, and dehumidifier repair solutions throughout the UAE.",
+    "Whether it's an air purifier, humidifier, or dehumidifier, we specialise in quickly and affordably fixing all kinds of issues.",
+    "Our air purifier maintenance and humidifier service center is trusted by thousands of customers for its efficiency.",
+    "We manage errors, from minor issues to major breakdowns, including false air quality spikes, clogged filters, weak airflow, unpleasant odours, and noisy devices.",
+    "Our goal is to effectively maintain your routine for good indoor air quality, which is important for health and well-being, especially as we spend more time indoors than ever.",
   ],
+  image: {
+    src: "/img/air-purifier-and-humidifier/air-purifier-humidifier-repair-dubai.webp",
+    alt: "Choose the Best Air Purifier and Humidifier Repair Service",
+  },
 };
 
 const processData = {
   id: "air-purifier-process",
-  eyebrow: "HOW IT WORKS",
-  title: "Simple 3-Step Air Purifier & Humidifier Service Process",
+  eyebrow: "Easy Process",
+  title:
+    "How It Works — Easy and Hassle-Free Repair for Air Purifiers and Humidifiers",
   description:
-    "From booking to clean indoor air, our service workflow is fast, transparent, and hassle-free.",
+    "At FAJ Technical Services L.L.C, we guarantee a smooth and efficient repair process to get your air purifier and humidifier back to working condition as quickly as possible — across Dubai, Abu Dhabi, and Sharjah.",
+  actionLabel: "Book Air Purifier Repair Now",
+  actionIcon: "wrench",
   items: [
     {
-      title: "Book Your Service Online or via WhatsApp",
+      icon: "calendar",
+      title: "Schedule Your Repair Appointment",
       description:
-        "Share your air purifier or humidifier brand, model, and issue to confirm your appointment slot.",
+        "Book your air purifier repair and humidifier service online anytime. Just select your device type, describe the issue, and choose a convenient date and time. It’s fast and hassle-free!",
     },
     {
-      title: "Workshop Drop-Off or Doorstep Pickup",
+      icon: "phone",
+      title: "Receive Booking Confirmation",
       description:
-        "Drop off your unit at our Al Quoz workshop or request convenient doorstep collection anywhere in Dubai.",
+        "Our team will contact you to confirm the booking details, schedule and provide additional guidance, ensuring everything is set for a smooth repair experience.",
     },
     {
-      title: "Cleaning, Repair & Air Quality Testing",
+      icon: "wrench",
+      title: "Problem Detection and Repair",
       description:
-        "Our technicians clean internal chambers, replace/repair faulty parts, and verify airflow and sensor accuracy before return.",
+        "Our certified technicians will visit to diagnose and repair your air purifier and humidifier. Most repairs are completed within 48 hours and are guaranteed, depending on the faults.",
     },
   ],
 };
@@ -346,34 +325,89 @@ const faqsData = {
     "Answers to common questions about air purifier repair, filter replacement, and humidifier servicing in Dubai.",
   items: [
     {
-      question: "How often should air purifier filters be cleaned or replaced in Dubai?",
+      question: "What maintenance service does an air purifier require?",
       answer:
-        "Due to fine desert dust in Dubai, washable pre-filters should be cleaned every 2 to 4 weeks, while HEPA and activated carbon filters typically need replacement every 6 to 12 months depending on usage and indoor air quality.",
+        "To keep an air purifier functioning optimally, spend about 15 minutes every few weeks cleaning the exterior and pre-filter and replacing the main filters as scheduled. Regular maintenance improves airflow, reduces energy consumption, and minimises motor strain.",
     },
     {
-      question: "Why is my air purifier blowing a bad or musty smell?",
+      question: "How can I tell if an air purifier is functioning properly?",
       answer:
-        "Lingering odors usually mean the activated carbon filter is saturated, moisture or mold has built up inside the housing, or dust has accumulated on internal fan blades. A deep internal cleaning and carbon filter replacement resolves this.",
+        "You can tell if your air purifier is effective by checking the airflow, inspecting the filter for trapped dust, and observing a decrease in air quality readings or lingering odors after a brief operation.",
     },
     {
-      question: "Why did my humidifier stop producing mist?",
+      question: "Is it advisable to leave an air purifier running overnight?",
       answer:
-        "In Dubai, mineral deposits from tap water frequently coat the ultrasonic transducer disc or clog the mist nozzle. Other causes include a stuck float switch, faulty power board, or worn fan. Descaling and component testing usually restore mist output.",
+        "Leaving an air purifier on all night is generally safe and recommended for maintaining clean indoor air while you sleep, as long as it uses standard mechanical filtration, such as HEPA, instead of generating ozone.",
     },
     {
-      question: "Which air purifier and humidifier brands do you repair?",
+      question: "Why is my room still dusty even though I have an air purifier?",
       answer:
-        "We service major domestic and commercial brands including Dyson, Philips, Blueair, Coway, Levoit, Xiaomi, Honeywell, Sharp, Daikin, Winix, Boneco, and Stadler Form.",
+        "An air purifier only captures dust that enters it; heavier particles fall to the floor and furniture before reaching the filter.",
     },
     {
-      question: "Do you offer pickup and drop-off or workshop service?",
+      question: "How long does it take for an air purifier to clean the air in a room?",
       answer:
-        "Yes. You can drop off your unit at our Al Quoz Industrial Area 4 workshop in Dubai for a lower inspection fee, or book our doorstep pickup and delivery service anywhere in Dubai.",
+        "A properly sized air purifier typically makes a noticeable difference in 20 to 60 minutes, while thoroughly cleaning the room's air may take 1 to 3 hours, or longer if dealing with heavy smoke, odors, or mold.",
     },
     {
-      question: "Is there a warranty on air purifier and humidifier repairs?",
+      question: "Do air purifiers clean the entire house?",
       answer:
-        "Yes, FAJ Technical Services provides a standard 2-month service warranty and 3-month warranty on replaced parts.",
+        "A standalone air purifier is effective for small homes or open floor plans, but true whole-house coverage usually requires multiple units or an integrated system within your HVAC ductwork.",
+    },
+    {
+      question: "Is it healthy to sleep with an air purifier running?",
+      answer:
+        "Yes, it is generally healthy and safe to sleep with an air purifier on, especially if it uses a HEPA filter and does not produce ozone. Running one overnight helps to keep indoor pollutants low while you spend hours in the same room.",
+    },
+    {
+      question: "What are common issues associated with humidifiers?",
+      answer:
+        "Common humidifier issues include health risks like mold and \"white dust,\" as well as mechanical problems such as leaks, odors, and insufficient mist output.",
+    },
+    {
+      question: "What repair does a humidifier require?",
+      answer:
+        "A humidifier requires regular cleaning to prevent the growth of mold and bacteria. It's important to develop good habits for using fresh water, as well as to replace filters or pads and perform seasonal repair. The specific cleaning routine will vary based on whether you have a portable room unit or a whole-house system connected to your HVAC.",
+    },
+    {
+      question: "What should I do if my humidifier is not functioning properly?",
+      answer:
+        "First, check the power, water flow, and control settings. Most humidifier issues are caused by a tank that isn't seated properly, mineral scale blocking parts, or a humidistat that is set too low.",
+    },
+    {
+      question: "How can you tell if your humidifier is functioning properly?",
+      answer:
+        "You can tell if a humidifier is functioning properly by checking three key indicators: indoor humidity levels, operational sounds and power, and water usage or tank levels.",
+    },
+    {
+      question: "How can you tell if a humidifier needs to be cleaned?",
+      answer:
+        "You can choose if a humidifier needs cleaning by looking for signs such as musty or sour odors, visible slime or mold, white mineral dust, reduced mist output, or standing water that has been left for a day or two. Even if there are no clear indications, FAJ Technical Services L.L.C recommends cleaning portable humidifiers every three days to prevent microbial buildup.",
+    },
+    {
+      question: "How do I reset my humidifier?",
+      answer:
+        "To reset most humidifiers, turn it off and unplug it from the wall. Wait 5 to 20 minutes for the sensors or thermal switches to reset. Then, refill or reseat the tank and plug it back in.",
+    },
+    {
+      question: "What are the most common problems that a humidifier can experience?",
+      answer:
+        "The most common problems with humidifiers include low or no mist output, water leaks, mineral buildup (often called \"white dust\"), odors or mold growth, and unusual noises. Most of these issues can be traced back to dirty filters, hard water scale, improper tank seating, or excessive humidity levels.",
+    },
+    {
+      question: "How do you change the settings on a humidifier?",
+      answer:
+        "To change the settings on your humidifier, locate its control. This could be a dial or button on a portable unit, a humidistat on your ductwork or wall, or a menu on a smart thermostat. Adjust the mark humidity level up or down as needed. Keep in mind that it may take 24 to 48 hours for changes in humidity levels to fully note in the air, whether for a whole-house system or a room unit.",
+    },
+    {
+      question: "What is the ideal setting for a humidifier?",
+      answer:
+        "A normal humidifier setting is generally between 30% and 50% relative humidity, with 40% to 45% being the optimal range for everyday comfort.",
+    },
+    {
+      question: "Will a humidifier work when the air conditioning is on?",
+      answer:
+        "Yes, you can use a humidifier with an air conditioner, but it works best when you carefully manage the humidity levels to prevent the two appliances from conflicting.",
     },
   ],
   cta: {
@@ -505,6 +539,68 @@ const bookingData = {
   },
 };
 
+const brandsData = {
+  id: "air-purifier-brands",
+  eyebrow: "BRANDS WE SERVICE",
+  title:
+    "What Brands Do We Deal With for Air Purifier Repair & Humidifier Service?",
+  description:
+    "We specialise in repairing all major international and local brands of air purifiers, humidifiers, and dehumidifiers.",
+  searchLabel: "Search brand",
+  searchPlaceholder: "Search air purifier or humidifier brand",
+  initialCount: 15,
+  items: [
+    { name: "Brune B 500" },
+    { name: "Dyson" },
+    { name: "Gree" },
+    { name: "Levoit" },
+    { name: "Honeywell" },
+    { name: "BROK" },
+    { name: "Dreame" },
+    { name: "Renon" },
+    { name: "Aura Air" },
+    { name: "Airmega" },
+    { name: "Daikin" },
+    { name: "Kalopsia" },
+    { name: "Ecor Pro" },
+    { name: "Blueair" },
+    { name: "Ultrasonic" },
+  ],
+};
+
+const galleryData = {
+  id: "air-purifier-gallery",
+  eyebrow: "OUR GALLERY",
+  title: "Air Purifier & Humidifier Service Gallery",
+  description:
+    "A glimpse into our professional air purifier, humidifier, and dehumidifier maintenance, deep cleaning, and repair services in Dubai.",
+  showCaptions: false,
+  variant: "portrait",
+  items: [
+    {
+      src: "/img/air-purifier-and-humidifier/air-purifier-service-gallery-1.webp",
+      title: "Air Purifier Inspection & Cleaning",
+      alt: "Air purifier inspection and deep cleaning service in Dubai",
+      width: 960,
+      height: 1280,
+    },
+    {
+      src: "/img/air-purifier-and-humidifier/air-purifier-service-gallery-2.webp",
+      title: "Filter & Sensor Maintenance",
+      alt: "Air purifier filter and sensor maintenance in FAJ workshop",
+      width: 960,
+      height: 1280,
+    },
+    {
+      src: "/img/air-purifier-and-humidifier/air-purifier-service-gallery-3.webp",
+      title: "Humidifier Repair & Testing",
+      alt: "Humidifier repair and performance testing in Dubai",
+      width: 960,
+      height: 1280,
+    },
+  ],
+};
+
 export {
   seoData,
   contactData,
@@ -514,6 +610,8 @@ export {
   whyChooseUsData,
   processData,
   benefitsData,
+  brandsData,
+  galleryData,
   termsData,
   faqsData,
   testimonialsData,
@@ -530,6 +628,8 @@ const airPurifierHumidifierData = {
   whyChooseUs: whyChooseUsData,
   process: processData,
   benefits: benefitsData,
+  brands: brandsData,
+  gallery: galleryData,
   terms: termsData,
   faqs: faqsData,
   testimonials: testimonialsData,
