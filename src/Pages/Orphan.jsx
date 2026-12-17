@@ -431,6 +431,7 @@ const Orphan = ({ titleSeo, description, Author, Keyword, URL, Image }) => {
                             <li><a href="https://www.fajservices.ae/blog/portable-air-conditioners-guide-2024/">The Ultimate Guide to Portable Air Conditioners</a></li>
                             <li><a href="https://www.fajservices.ae/blog/ac-maintenance-cost-guide-dubai/">AC Maintenance Cost Guide in Dubai: Everything You Need to Know</a></li>
                             <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/discovery-gardens/">Best AC Repair & AC Maintenance Servicing in Discovery Gardens</a></li>
+                            <li><a href="https://www.fajservices.ae/services/home-appliances-repair/air-purifier-and-humidifier/">Air Purifier and Humidifier Repair in Dubai</a></li>
                         </ul>
                     </div>
                 </div>

@@ -70,12 +70,20 @@ export default function AirPurifierHumidifierRepair() {
           onAction={openBooking}
           tone="soft"
         />
+        
+        {/* 4. Why Choose Us / Process */}
+        <ActionCardsSection
+          content={pageData.whyChooseUs}
+          columns="three"
+          tone="white"
+        />
 
-        {/* 4. Common Problems */}
+        {/* 5. Common Problems */}
         <NumberedGridSection
           content={pageData.commonProblems}
           contact={pageData.contact}
           columns="four"
+<<<<<<< HEAD
           tone="white"
         />
 
@@ -85,8 +93,11 @@ export default function AirPurifierHumidifierRepair() {
           contact={pageData.contact}
           showCta={true}
           imageSide="right"
+=======
+>>>>>>> 2a5a3af9f6887bb49e806cd854f386fff73ea03e
           tone="soft"
         />
+
 
         <NumberedGridSection
           content={pageData.process}

@@ -75,7 +75,7 @@ const pricingData = {
     {
       badge: "Technical Diagnosis",
       title: "Air Purifier and Humidifier Inspection",
-      price: "AED 70",
+      price: "AED 187",
       description:
         "Is your air purifier or humidifier having a problem with the pre-filter, vent, sensor, control, or bad smell? Call us now for a diagnosis!",
       popup: {
@@ -96,7 +96,7 @@ const pricingData = {
           },
           {
             label: "Terms & Conditions",
-            text: "*Starting from AED 70 workshop technical inspection fee applies based on model and capacity.",
+            text: "*Starting from AED 18 workshop technical inspection fee applies based on model and capacity.",
           },
         ],
       },
@@ -104,7 +104,7 @@ const pricingData = {
     {
       badge: "50-Day Warranty",
       title: "Air Purifier and Humidifier Repair Price",
-      price: "AED 230",
+      price: "AED 315",
       description:
         "If you notice a burning smell, no power, an electronic issue, or that your air purifier or humidifier is not working, call now for repair.",
       popup: {
@@ -125,7 +125,7 @@ const pricingData = {
           },
           {
             label: "Terms & Conditions",
-            text: "*Starting from AED 230 depending on unit size, model, and electronic/motor fault.",
+            text: "*Starting from AED 315 depending on unit size, model, and electronic/motor fault.",
           },
         ],
       },
@@ -133,7 +133,7 @@ const pricingData = {
     {
       badge: "Deep Sanitization",
       title: "Air Purifier and Humidifier Maintenance Price",
-      price: "AED 280",
+      price: "AED 380",
       description:
         "Maintain your air purifier or humidifier regularly with our expert technicians to stop unnecessary breakdowns and save money.",
       popup: {
@@ -154,7 +154,7 @@ const pricingData = {
           },
           {
             label: "Terms & Conditions",
-            text: "*Starting from AED 280; includes preventive cleaning and full performance check.",
+            text: "*Starting from AED 380; includes preventive cleaning and full performance check.",
           },
         ],
       },
@@ -214,6 +214,7 @@ const commonProblemsData = {
 
 const whyChooseUsData = {
   id: "air-purifier-why-choose-us",
+<<<<<<< HEAD
   eyebrow: "Why Choose Us",
   title: "Choose the Best Air Purifier and Humidifier Repair Service",
   paragraphs: [
@@ -222,6 +223,47 @@ const whyChooseUsData = {
     "Our air purifier maintenance and humidifier service center is trusted by thousands of customers for its efficiency.",
     "We manage errors, from minor issues to major breakdowns, including false air quality spikes, clogged filters, weak airflow, unpleasant odours, and noisy devices.",
     "Our goal is to effectively maintain your routine for good indoor air quality, which is important for health and well-being, especially as we spend more time indoors than ever.",
+=======
+  eyebrow: "WHY CHOOSE FAJ",
+  title: "Choose the Best Air Purifier and Humidifier Repair Service",
+  items: [
+    {
+      icon: "clock",
+      title: "Fast Turnaround & Same-Day Support",
+      description:
+        "Quick workshop diagnostics and doorstep pickup/delivery across Dubai so your indoor air stays clean without long downtime.",
+    },
+    {
+      icon: "wrench",
+      title: "Certified Appliance Technicians",
+      description:
+        "Experienced specialists trained on Dyson, Philips, Blueair, Coway, Levoit, Xiaomi, Honeywell, and commercial purifiers.",
+    },
+    {
+      icon: "shield",
+      title: "2-Month Service & 3-Month Parts Warranty",
+      description:
+        "Every repair is backed by our standard service and parts warranty for complete peace of mind.",
+    },
+    {
+      icon: "check",
+      title: "Deep Sanitization & Descaling",
+      description:
+        "We eliminate trapped allergens, bacteria, and mineral scale inside air ducts and humidifier water chambers.",
+    },
+    {
+      icon: "award",
+      title: "Genuine & High-Grade Filters",
+      description:
+        "Properly fitted HEPA H13/H14 and activated carbon filters to restore original filtration efficiency.",
+    },
+    {
+      icon: "verified",
+      title: "24/7 Online Booking & AMC Plans",
+      description:
+        "Schedule a one-time service anytime or protect multiple home and office units with an annual maintenance contract.",
+    },
+>>>>>>> 2a5a3af9f6887bb49e806cd854f386fff73ea03e
   ],
   image: {
     src: "/img/air-purifier-and-humidifier/air-purifier-humidifier-repair-dubai.webp",

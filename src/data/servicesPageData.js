@@ -29,7 +29,8 @@ export const heroData = {
 export const introData = {
   eyebrow: "BEST SERVICES",
   title: "FAJ: The Leading and Top-Rated Maintenance Services Company in Dubai, UAE.",
-  description:["Since 2010, we have been providing high-quality, reliable, and guaranteed repair and maintenance services for HVAC systems, appliances, refrigeration units, coffee machines equipments, commercial kitchen equipment, and more.","We also have official service center agreements with certified engineers and technicians. ","Our services cater to homes, businesses, and industries, and we offer annual maintenance contracts in Dubai, Sharjah, and Abu Dhabi."],
+  description: ["Since 2010, we have been providing high-quality, reliable, and guaranteed repair and maintenance services for HVAC systems, appliances, refrigeration units, coffee machines equipments, commercial kitchen equipment, and more.", "We also have official service center agreements with certified engineers and technicians. ", "Our services cater to homes, businesses, and industries, and we offer annual maintenance contracts in Dubai, Sharjah, and Abu Dhabi."],
+  descriptionLink: "https://www.fajservices.ae/orphan/",
 };
 
 export const servicesList = [
