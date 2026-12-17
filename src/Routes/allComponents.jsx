@@ -31,6 +31,7 @@ export const DishwasherRepair = withSuspense(React.lazy(() => import("../Pages/H
 export const VacuumCleanerRepair = withSuspense(React.lazy(() => import("../Pages/HomeAppPages/VacuumCleanerRepair")));
 export const SmallAppliancesRepair = withSuspense(React.lazy(() => import("../Pages/HomeAppPages/SmallAppliancesRepair")));
 export const AirPurifierHumidifierRepair = withSuspense(React.lazy(() => import("../Pages/HomeAppPages/AirPurifierHumidifierRepair")));
+export const GarmentSteamerRepair = withSuspense(React.lazy(() => import("../Pages/HomeAppPages/GarmentSteamerRepair")));
 export const IntegratedApplianceRepair = withSuspense(React.lazy(() => import("../Pages/HomeAppPages/IntegratedApplianceRepair")));
 export const AppliancesMaintenanceContract = withSuspense(React.lazy(() => import("../Pages/HomeAppPages/AppliancesMaintenanceContract")));
 export const ServicesPage = withSuspense(React.lazy(() => import("../Pages/ServicesPage")));

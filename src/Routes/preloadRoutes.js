@@ -28,6 +28,7 @@ const routePreloaders = {
   "/services/home-appliances-repair/robot-vacuum-cleaner-repair/": () => import("../Pages/HomeAppPages/VacuumCleanerRepair"),
   "/services/home-appliances-repair/small-home-appliances-service-center-in-dubai/": () => import("../Pages/HomeAppPages/SmallAppliancesRepair"),
   "/services/home-appliances-repair/air-purifier-and-humidifier/": () => import("../Pages/HomeAppPages/AirPurifierHumidifierRepair"),
+  "/services/home-appliances-repair/garment-steamer/": () => import("../Pages/HomeAppPages/GarmentSteamerRepair"),
   "/services/home-appliances-repair/washing-machine-repair-service-dubai/": () => import("../Pages/HomeAppPages/WashingMachineRepairServiceDubai"),
   "/services/home-appliances-repair/built-in-appliances-repair-service/": () => import("../Pages/HomeAppPages/IntegratedApplianceRepair"),
   "/services/home-appliances-repair/appliances-repair-service/": () => import("../Pages/HomeAppPages/FreestandingHomeAppliancesRepairService"),

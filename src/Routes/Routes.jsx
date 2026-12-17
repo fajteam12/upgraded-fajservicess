@@ -284,6 +284,10 @@ export const routes = [
         element: <Components.SmallAppliancesRepair />,
       },
       {
+        path: "/services/home-appliances-repair/garment-steamer/",
+        element: <Components.GarmentSteamerRepair />,
+      },
+      {
         path: "/services/home-appliances-repair/air-purifier-and-humidifier/",
         element: <Components.AirPurifierHumidifierRepair />,
       },
