@@ -71,10 +71,12 @@ export default function AirPurifierHumidifierRepair() {
           tone="soft"
         />
         
-        {/* 4. Why Choose Us / Process */}
-        <ActionCardsSection
+        {/* 4. Why Choose Us */}
+        <SplitMediaSection
           content={pageData.whyChooseUs}
-          columns="three"
+          contact={pageData.contact}
+          showCta={true}
+          imageSide="right"
           tone="white"
         />
 
@@ -83,18 +85,6 @@ export default function AirPurifierHumidifierRepair() {
           content={pageData.commonProblems}
           contact={pageData.contact}
           columns="four"
-<<<<<<< HEAD
-          tone="white"
-        />
-
-        {/* 5. Why Choose Us / Process */}
-        <SplitMediaSection
-          content={pageData.whyChooseUs}
-          contact={pageData.contact}
-          showCta={true}
-          imageSide="right"
-=======
->>>>>>> 2a5a3af9f6887bb49e806cd854f386fff73ea03e
           tone="soft"
         />
 
