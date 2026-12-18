@@ -2,6 +2,7 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { visualizer } from 'rollup-plugin-visualizer';
 import viteCompression from 'vite-plugin-compression';
+import { injectRouteSchemas } from './scripts/injectRouteSchemas.js';
 
 export default defineConfig(({ mode }) => {
   const isProd = mode === 'production';
@@ -35,6 +36,12 @@ export default defineConfig(({ mode }) => {
           threshold: 1024,
           deleteOriginFile: false,
         }),
+      isProd && {
+        name: 'inject-route-schemas',
+        closeBundle() {
+          injectRouteSchemas();
+        },
+      },
     ].filter(Boolean),
 
     build: {

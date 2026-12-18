@@ -46,6 +46,7 @@ export default function GarmentSteamerRepair() {
         seo={pageData.seo}
         contact={pageData.contact}
         faqItems={pageData.faqs.items}
+        pricingItems={pageData.pricing.items}
       />
 
       <main className="service-landing">

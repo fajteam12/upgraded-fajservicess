@@ -4,6 +4,7 @@ import { Helmet, HelmetProvider } from "react-helmet-async";
 import { createClient } from "@supabase/supabase-js";
 import TonnageCalculator from "../TonnageCalculator";
 import BlogArticleSidebar from "./BlogArticleSidebar";
+import { buildBlogPostSchema, resolveBlogIsoDate } from "../../utils/schemaBuilders";
 import "./BlogDetails.css";
 const CDN = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA';
 
@@ -614,6 +615,41 @@ const BlogDetails = ({
   const metaKeyword = String(Keyword || "");
   const metaURL = String(URL || `https://www.fajservices.ae/blog/${blogPost.slug}/`);
   const metaImage = blogPost.img ? getImageSrc(blogPost.img) : '';
+  const blogFaqs = [];
+  for (let i = 1; i <= 15; i += 1) {
+    const q = blogPost[`sec_faq_h3_${i}`];
+    const a = blogPost[`sec_faq_h3_p_${i}`];
+    if (q && a) {
+      blogFaqs.push({ question: String(q), answer: String(a).replace(/<[^>]*>/g, "").trim() });
+    }
+  }
+  const routePath = `/blog/${blogPost.slug}/`;
+  const hasStaticRouteSchema =
+    typeof document !== "undefined" &&
+    Boolean(document.querySelector(`script[data-route-schema="${routePath}"]`));
+  const isoDate = resolveBlogIsoDate(blogPost, allPostsData);
+  const blogSchema = buildBlogPostSchema({
+    seo: {
+      title: metatitle,
+      description: metadescription,
+      url: metaURL,
+      image: metaImage,
+      breadcrumbs: [
+        { name: "Home", url: "https://www.fajservices.ae/" },
+        { name: "Blog", url: "https://www.fajservices.ae/blogs/" },
+        { name: blogPost.title || metatitle, url: metaURL },
+      ],
+    },
+    post: {
+      title: blogPost.title || metatitle,
+      description: metadescription,
+      url: metaURL,
+      image: metaImage,
+      datePublished: isoDate,
+      dateModified: isoDate,
+    },
+    faqs: blogFaqs,
+  });
   const articleTags = Array.isArray(blogPost.sec_tag_content)
     ? blogPost.sec_tag_content.filter(Boolean)
     : blogPost.sec_tag_content
@@ -629,7 +665,8 @@ const BlogDetails = ({
           <meta name="keywords" content={metaKeyword} />
           <meta name="author" content={metaAuthor} />
           <meta name="robots" content="index, follow" />
-          <meta property="og:type" content="website" />
+          <link rel="canonical" href={metaURL} />
+          <meta property="og:type" content="article" />
           <meta property="og:locale" content="en_US" />
           <meta property="og:title" content={metatitle} />
           <meta property="og:description" content={metadescription} />
@@ -639,6 +676,11 @@ const BlogDetails = ({
           <meta name="twitter:title" content={metatitle} />
           <meta name="twitter:description" content={metadescription} />
           <meta name="twitter:image" content={metaImage} />
+          {!hasStaticRouteSchema && (
+            <script type="application/ld+json" data-route-schema={routePath}>
+              {JSON.stringify(blogSchema)}
+            </script>
+          )}
         </Helmet>
       </HelmetProvider>
 

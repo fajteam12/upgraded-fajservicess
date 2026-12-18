@@ -7,6 +7,7 @@ import ServicesGrid from "../Components/ServicesGrid/ServicesGrid";
 import servicesPageData from "../data/servicesPageData";
 import CalloutSection from "../Components/CalloutSection/CalloutSection";
 import { calloutSectionData } from "../Components/CalloutSection/calloutSectionData";
+import { buildServicesHubSchema } from "../utils/schemaBuilders";
 
 function ServicesPage({
   titleSeo = servicesPageData.seo.title,
@@ -23,25 +24,19 @@ function ServicesPage({
   const metaUrl = String(URL);
   const metaImage = String(Image);
 
-  const schema = {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "FAJ Technical Services L.L.C",
-    "image": metaImage,
-    "url": metaUrl,
-    "telephone": "+971 50 746 4712",
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": servicesPageData.seo.rating.ratingValue,
-      "reviewCount": servicesPageData.seo.rating.reviewCount,
-      "bestRating": "5",
+  const schema = buildServicesHubSchema({
+    seo: {
+      ...servicesPageData.seo,
+      title: metaTitle,
+      description: metaDescription,
+      url: metaUrl,
     },
-    "areaServed": [
-      { "@type": "City", "name": "Dubai" },
-      { "@type": "City", "name": "Sharjah" },
-      { "@type": "City", "name": "Abu Dhabi" },
-    ],
-  };
+    services: servicesPageData.services,
+  });
+
+  const hasStaticRouteSchema =
+    typeof document !== "undefined" &&
+    Boolean(document.querySelector('script[data-route-schema="/services/"]'));
 
   return (
     <>
@@ -62,7 +57,11 @@ function ServicesPage({
         <meta name="twitter:title" content={metaTitle} />
         <meta name="twitter:description" content={metaDescription} />
         <meta name="twitter:image" content={metaImage} />
-        <script type="application/ld+json">{JSON.stringify(schema)}</script>
+        {!hasStaticRouteSchema && (
+          <script type="application/ld+json" data-route-schema="/services/">
+            {JSON.stringify(schema)}
+          </script>
+        )}
       </Helmet>
 
       <main className="services-hub-page">

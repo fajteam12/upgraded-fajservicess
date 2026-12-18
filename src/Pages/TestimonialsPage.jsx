@@ -2,15 +2,31 @@ import BreadCumb from "../Components/Common/BreadCumb";
 import { Helmet, HelmetProvider } from "react-helmet-async";
 import Testimonial1 from "../Components/Testimonial/Testimonial1";
 import data from "../../public/data/testimonial1.json";
+import { buildSimplePageSchema } from "../utils/schemaBuilders";
 
 const TestimonialsPage = ({ titleSeo, description, Author, Keyword, URL }) => {
     // For SEO
     const metatitle = String(titleSeo || "Testimonials: Our Client's Experiences | FAJ Technical Dubai");
     const metadescription = String(description || "Find out what our customers are expressing regarding their experiences with FAJ. Read testimonial to see how we exceed expectations with our services.");
     const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-    const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/page_heading_1/public");
+    const metaImage = "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/page_heading_1/public";
     const metaKeyword = String(Keyword || "FAJ");
     const metaURL = String(URL || "https://www.fajservices.ae/testimonials/");
+    const hasStaticRouteSchema =
+        typeof document !== "undefined" &&
+        Boolean(document.querySelector('script[data-route-schema="/testimonials/"]'));
+    const testimonialsSchema = buildSimplePageSchema({
+        seo: {
+            title: metatitle,
+            description: metadescription,
+            url: metaURL,
+            breadcrumbs: [
+                { name: "Home", url: "https://www.fajservices.ae/" },
+                { name: "Testimonials", url: metaURL },
+            ],
+        },
+        pageType: "WebPage",
+    });
 
     return (
         <>
@@ -35,6 +51,11 @@ const TestimonialsPage = ({ titleSeo, description, Author, Keyword, URL }) => {
                     <meta name="twitter:title" content={metatitle} />
                     <meta name="twitter:description" content={metadescription} />
                     <meta name="twitter:image" content={metaImage} />
+                    {!hasStaticRouteSchema && (
+                        <script type="application/ld+json" data-route-schema="/testimonials/">
+                            {JSON.stringify(testimonialsSchema)}
+                        </script>
+                    )}
                     
                 </Helmet>
             </HelmetProvider>

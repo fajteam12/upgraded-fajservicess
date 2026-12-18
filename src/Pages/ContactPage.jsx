@@ -6,6 +6,8 @@ import FaqAccordion from "../Components/FaqAccordion/FaqAccordion";
 import ContactMap from "../Components/ContactMap/ContactMap";
 import CalloutSection from "../Components/CalloutSection/CalloutSection";
 import { calloutContactSectionData } from "../Components/CalloutSection/calloutSectionData";
+import contactFaqData from "../data/contactFaqData";
+import { buildContactPageSchema } from "../utils/schemaBuilders";
 
 const ContactPage = ({ titleSeo, description, Author, Keyword, URL }) => {
 	// For SEO
@@ -17,12 +19,24 @@ const ContactPage = ({ titleSeo, description, Author, Keyword, URL }) => {
 			"Reach out to FAJ Technical Service for any inquiries or to schedule maintenance services, & discover how we can help you with your home / office needs.",
 	);
 	const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-	const metaImage = String(
-		Image ||
-			"https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/page_heading_1/public",
-	);
+	const metaImage = "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/page_heading_1/public";
 	const metaKeyword = String(Keyword || "FAJ");
 	const metaURL = String(URL || "https://www.fajservices.ae/contact-us/");
+	const hasStaticRouteSchema =
+		typeof document !== "undefined" &&
+		Boolean(document.querySelector('script[data-route-schema="/contact-us/"]'));
+	const contactSchema = buildContactPageSchema({
+		seo: {
+			title: metatitle,
+			description: metadescription,
+			url: metaURL,
+			breadcrumbs: [
+				{ name: "Home", url: "https://www.fajservices.ae/" },
+				{ name: "Contact Us", url: metaURL },
+			],
+		},
+		faqs: contactFaqData?.questions || [],
+	});
 
 	return (
 		<>
@@ -46,6 +60,11 @@ const ContactPage = ({ titleSeo, description, Author, Keyword, URL }) => {
 				<meta name="twitter:title" content={metatitle} />
 				<meta name="twitter:description" content={metadescription} />
 				<meta name="twitter:image" content={metaImage} />
+				{!hasStaticRouteSchema && (
+					<script type="application/ld+json" data-route-schema="/contact-us/">
+						{JSON.stringify(contactSchema)}
+					</script>
+				)}
 			</Helmet>
 			<div>
 				<PageHero

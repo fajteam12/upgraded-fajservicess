@@ -5,6 +5,7 @@ import { Link } from "react-router-dom";
 import {Helmet, HelmetProvider } from "react-helmet-async";
 import TimelineSection from "../Components/About/Timelines";
 import Services3 from "../Components/Services/Services3";
+import { buildAboutPageSchema } from "../utils/schemaBuilders";
 const CDN = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA';
 
 const getImageSrc = (imgPath) => {
@@ -33,6 +34,20 @@ const PhoneCallIcon = ({ size = 24, color = "currentColor" }) => (
   </svg>
 );
 const AboutPage = () => {
+    const hasStaticRouteSchema =
+        typeof document !== "undefined" &&
+        Boolean(document.querySelector('script[data-route-schema="/about-us/"]'));
+    const aboutSchema = buildAboutPageSchema({
+        seo: {
+            title: "Our Story: About us | Who We Are | FAJ Technical Services L.L.C",
+            description: "Discover the story behind FAJ Tech and learn about our commitment to quality repair services. Find out who we are and what drives us to serve you better.",
+            url: "https://www.fajservices.ae/about-us/",
+            breadcrumbs: [
+                { name: "Home", url: "https://www.fajservices.ae/" },
+                { name: "About Us", url: "https://www.fajservices.ae/about-us/" },
+            ],
+        },
+    });
 
 
     return (
@@ -50,6 +65,11 @@ const AboutPage = () => {
           <meta property="og:title" content="Our Story: Learn About Who We Are | FAJ Technical Services L.L.C" />
           <meta property="og:description" content="Discover the story behind FAJ Tech and learn about our commitment to quality repair services. Find out who we are and what drives us to serve you better." />
           <meta property="og:url" content="https://www.fajservices.ae/about-us/" />
+          {!hasStaticRouteSchema && (
+            <script type="application/ld+json" data-route-schema="/about-us/">
+              {JSON.stringify(aboutSchema)}
+            </script>
+          )}
         </Helmet>
       </HelmetProvider>
 

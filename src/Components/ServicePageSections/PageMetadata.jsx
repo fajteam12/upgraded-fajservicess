@@ -6,6 +6,8 @@ function PageMetadata({
   seo,
   contact,
   faqItems = [],
+  pricingItems = [],
+  video,
   structuredData,
   preloadImage,
 }) {
@@ -15,8 +17,10 @@ function PageMetadata({
         seo,
         contact,
         faqItems,
+        pricingItems,
+        video,
       }),
-    [contact, faqItems, seo]
+    [contact, faqItems, pricingItems, seo, video]
   );
 
   const finalStructuredData = useMemo(() => {
@@ -48,6 +52,16 @@ function PageMetadata({
   }, [generatedStructuredData, structuredData]);
 
   if (!seo) return null;
+
+  let routePath = "/";
+  try {
+    routePath = new URL(seo.url || seo.canonical || "/", "https://www.fajservices.ae").pathname;
+  } catch {
+    routePath = "/";
+  }
+  const hasStaticRouteSchema =
+    typeof document !== "undefined" &&
+    Boolean(document.querySelector(`script[data-route-schema="${routePath}"]`));
 
   return (
     <Helmet>
@@ -140,8 +154,8 @@ function PageMetadata({
         />
       )}
 
-      {finalStructuredData && (
-        <script type="application/ld+json">
+      {finalStructuredData && !hasStaticRouteSchema && (
+        <script type="application/ld+json" data-route-schema={routePath}>
           {JSON.stringify(finalStructuredData)}
         </script>
       )}

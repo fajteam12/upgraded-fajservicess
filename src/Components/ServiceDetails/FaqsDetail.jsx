@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { HelmetProvider } from "react-helmet-async";
+import { Helmet, HelmetProvider } from "react-helmet-async";
+import { buildStandaloneFaqPageSchema } from "../../utils/schemaBuilders";
 import Serviceappointemnt from '../../Components/Contact/Serviceappointemnt';
 import MaintenanceContract from "../../Components/MaintenanceContract/MaintenanceContract";
 import loadBackgroudImages from "../../Components/Common/loadBackgroudImages";
@@ -149,19 +150,48 @@ const FaqsDetail = ({ subtitle, title, bgImg }) => {
   return (
     <>
       <HelmetProvider>
-        <title>{titleSeo}</title>
-        <meta name="description" content={description}></meta>
-        <meta name="keywords" content={Keyword} />
-        <meta name="author" content={Author} />
-        <meta name="robots" content="index, follow" />
-        <Link rel="canonical" href={titleSeo} />
-        <meta property="og:type" content="website" />
-        <meta property="og:locale" content="en_US" />
-        <meta property="og:title" content={titleSeo} />
-        <meta property="og:description" content={description} />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={URL} />
-
+        <Helmet>
+          <title>{titleSeo}</title>
+          <meta name="description" content={description} />
+          <meta name="keywords" content={Keyword} />
+          <meta name="author" content={Author} />
+          <meta name="robots" content="index, follow" />
+          <link rel="canonical" href={URL} />
+          <meta property="og:type" content="website" />
+          <meta property="og:locale" content="en_US" />
+          <meta property="og:title" content={titleSeo} />
+          <meta property="og:description" content={description} />
+          <meta property="og:url" content={URL} />
+          {!isLoading &&
+            !(
+              typeof document !== "undefined" &&
+              document.querySelector('script[data-route-schema="/faqs/"]')
+            ) && (
+              <script type="application/ld+json" data-route-schema="/faqs/">
+                {JSON.stringify(
+                  buildStandaloneFaqPageSchema({
+                    seo: {
+                      title: titleSeo.trim(),
+                      description,
+                      url: URL,
+                      breadcrumbs: [
+                        { name: "Home", url: "https://www.fajservices.ae/" },
+                        { name: "FAQs", url: URL },
+                      ],
+                    },
+                    faqs: [
+                      ...acdata,
+                      ...washingdata,
+                      ...refrigeratordata,
+                      ...dishwasherdata,
+                      ...robotvacuumdata,
+                      ...coffeemachinefaqdata,
+                    ],
+                  })
+                )}
+              </script>
+            )}
+        </Helmet>
       </HelmetProvider>
       <HeaderForm />
       <div className="cs_service_details">
