@@ -1,5 +1,5 @@
 import BreadCumb from "../Components/Common/BreadCumb";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import { Helmet } from "react-helmet-async";
 import Testimonial1 from "../Components/Testimonial/Testimonial1";
 import data from "../../public/data/testimonial1.json";
 import { buildSimplePageSchema } from "../utils/schemaBuilders";
@@ -30,8 +30,7 @@ const TestimonialsPage = ({ titleSeo, description, Author, Keyword, URL }) => {
 
     return (
         <>
-            <HelmetProvider>
-                <Helmet>
+            <Helmet>
                     <title>{metatitle}</title>
                     <meta name="description" content={metadescription} />
                     <meta name="keywords" content={metaKeyword} />
@@ -48,6 +47,7 @@ const TestimonialsPage = ({ titleSeo, description, Author, Keyword, URL }) => {
 
                     {/* Twitter Card */}
                     <meta name="twitter:card" content="summary_large_image" />
+                    <meta name="twitter:site" content="@FAJTechnical" />
                     <meta name="twitter:title" content={metatitle} />
                     <meta name="twitter:description" content={metadescription} />
                     <meta name="twitter:image" content={metaImage} />
@@ -57,8 +57,7 @@ const TestimonialsPage = ({ titleSeo, description, Author, Keyword, URL }) => {
                         </script>
                     )}
                     
-                </Helmet>
-            </HelmetProvider>
+            </Helmet>
             <section className="section cs_py_30">
                 <div className="container">
                     <h1 className="cs_fs_30 text-center mb-0">Testimonials</h1>

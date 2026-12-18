@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import { Helmet } from "react-helmet-async";
 import { buildStandaloneFaqPageSchema } from "../../utils/schemaBuilders";
 import Serviceappointemnt from '../../Components/Contact/Serviceappointemnt';
 import MaintenanceContract from "../../Components/MaintenanceContract/MaintenanceContract";
@@ -149,8 +149,7 @@ const FaqsDetail = ({ subtitle, title, bgImg }) => {
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
+      <Helmet>
           <title>{titleSeo}</title>
           <meta name="description" content={description} />
           <meta name="keywords" content={Keyword} />
@@ -192,7 +191,6 @@ const FaqsDetail = ({ subtitle, title, bgImg }) => {
               </script>
             )}
         </Helmet>
-      </HelmetProvider>
       <HeaderForm />
       <div className="cs_service_details">
 

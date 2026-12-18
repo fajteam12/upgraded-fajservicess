@@ -94,6 +94,18 @@ const Home = ({
 				/>
 
 				<link
+					rel="alternate"
+					hrefLang="en"
+					href={canonicalUrl}
+				/>
+
+				<link
+					rel="alternate"
+					hrefLang="x-default"
+					href={canonicalUrl}
+				/>
+
+				<link
 					rel="preload"
 					as="image"
 					href="https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/new-homepage-design-images/hero-image-desktop/full"
@@ -123,6 +135,36 @@ const Home = ({
 				<meta
 					property="og:url"
 					content={canonicalUrl}
+				/>
+
+				<meta
+					property="og:image"
+					content="https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/new-homepage-design-images/hero-image-desktop/full"
+				/>
+
+				<meta
+					name="twitter:card"
+					content="summary_large_image"
+				/>
+
+				<meta
+					name="twitter:site"
+					content="@FAJTechnical"
+				/>
+
+				<meta
+					name="twitter:title"
+					content={titleSeo}
+				/>
+
+				<meta
+					name="twitter:description"
+					content={description}
+				/>
+
+				<meta
+					name="twitter:image"
+					content="https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/new-homepage-design-images/hero-image-desktop/full"
 				/>
 
 				<script type="application/ld+json">

@@ -138,6 +138,11 @@ function PageMetadata({
       />
 
       <meta
+        name="twitter:site"
+        content="@FAJTechnical"
+      />
+
+      <meta
         name="twitter:title"
         content={seo.title}
       />

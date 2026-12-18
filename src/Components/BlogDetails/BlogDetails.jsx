@@ -1,6 +1,6 @@
 import { Link, useParams } from "react-router-dom";
 import { useEffect, useState, useMemo } from "react";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import { Helmet } from "react-helmet-async";
 import { createClient } from "@supabase/supabase-js";
 import TonnageCalculator from "../TonnageCalculator";
 import BlogArticleSidebar from "./BlogArticleSidebar";
@@ -658,8 +658,7 @@ const BlogDetails = ({
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
+      <Helmet>
           <title>{metatitle}</title>
           <meta name="description" content={metadescription} />
           <meta name="keywords" content={metaKeyword} />
@@ -673,6 +672,7 @@ const BlogDetails = ({
           <meta property="og:image" content={metaImage} />
           <meta property="og:url" content={metaURL} />
           <meta name="twitter:card" content="summary_large_image" />
+          <meta name="twitter:site" content="@FAJTechnical" />
           <meta name="twitter:title" content={metatitle} />
           <meta name="twitter:description" content={metadescription} />
           <meta name="twitter:image" content={metaImage} />
@@ -682,7 +682,6 @@ const BlogDetails = ({
             </script>
           )}
         </Helmet>
-      </HelmetProvider>
 
       <section className="blog-article-content">
         

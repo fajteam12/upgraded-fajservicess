@@ -57,6 +57,7 @@ const ContactPage = ({ titleSeo, description, Author, Keyword, URL }) => {
 
 				{/* Twitter Card */}
 				<meta name="twitter:card" content="summary_large_image" />
+				<meta name="twitter:site" content="@FAJTechnical" />
 				<meta name="twitter:title" content={metatitle} />
 				<meta name="twitter:description" content={metadescription} />
 				<meta name="twitter:image" content={metaImage} />

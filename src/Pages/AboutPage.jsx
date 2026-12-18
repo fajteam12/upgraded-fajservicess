@@ -2,7 +2,7 @@ import Brand1 from "../Components/Brand/Brand1";
 import Process from "../Components/Process/Process";
 import Testimonial1 from "../Components/Testimonial/Testimonial1";
 import { Link } from "react-router-dom";
-import {Helmet, HelmetProvider } from "react-helmet-async";
+import { Helmet } from "react-helmet-async";
 import TimelineSection from "../Components/About/Timelines";
 import Services3 from "../Components/Services/Services3";
 import { buildAboutPageSchema } from "../utils/schemaBuilders";
@@ -52,7 +52,6 @@ const AboutPage = () => {
 
     return (
         <>
-             <HelmetProvider>
         <Helmet>
           <title>Our Story: About us | Who We Are | FAJ Technical Services L.L.C</title>
           <meta name="description" content="Discover the story behind FAJ Tech and learn about our commitment to quality repair services. Find out who we are and what drives us to serve you better."></meta>
@@ -71,7 +70,6 @@ const AboutPage = () => {
             </script>
           )}
         </Helmet>
-      </HelmetProvider>
 
             <section
                 className="cs_page_heading cs_bg_filed cs_primary_bg"

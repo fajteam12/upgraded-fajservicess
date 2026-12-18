@@ -8,6 +8,7 @@ import servicesPageData from "../data/servicesPageData";
 import CalloutSection from "../Components/CalloutSection/CalloutSection";
 import { calloutSectionData } from "../Components/CalloutSection/calloutSectionData";
 import { buildServicesHubSchema } from "../utils/schemaBuilders";
+import { SERVICE_LINES } from "../data/serviceHierarchy";
 
 function ServicesPage({
   titleSeo = servicesPageData.seo.title,
@@ -31,7 +32,10 @@ function ServicesPage({
       description: metaDescription,
       url: metaUrl,
     },
-    services: servicesPageData.services,
+    services: SERVICE_LINES.map((line) => ({
+      title: line.name,
+      btnLink: line.path,
+    })),
   });
 
   const hasStaticRouteSchema =
@@ -54,6 +58,7 @@ function ServicesPage({
         <meta property="og:url" content={metaUrl} />
         <meta property="og:image" content={metaImage} />
         <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:site" content="@FAJTechnical" />
         <meta name="twitter:title" content={metaTitle} />
         <meta name="twitter:description" content={metaDescription} />
         <meta name="twitter:image" content={metaImage} />

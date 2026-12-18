@@ -4,6 +4,7 @@ import servicesPageData from "../src/data/servicesPageData.js";
 import airPurifierHumidifierData from "../src/data/servicePages/airPurifierHumidifier/index.js";
 import garmentSteamerData from "../src/data/servicePages/garmentSteamer/index.js";
 import contactFaqData from "../src/data/contactFaqData.js";
+import { SERVICE_LINES, SERVICE_LINE_BY_PATH } from "../src/data/serviceHierarchy.js";
 import {
   SITE_ORIGIN,
   buildAboutPageSchema,
@@ -74,13 +75,17 @@ function extractRoutesFromRouter(rootDir) {
   return [...unique];
 }
 
+const DEFAULT_SOCIAL_IMAGE =
+  "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/new-homepage-design-images/hero-image-desktop/full";
+
 function buildHeadMarkup({ routePath, seo, schema }) {
   const title = escapeHtml(seo.title || "FAJ Technical Services L.L.C");
   const description = escapeHtml(seo.description || "");
   const keywords = escapeHtml(seo.keywords || "");
   const author = escapeHtml(seo.author || "FAJ Technical Services L.L.C");
   const url = escapeHtml(toAbsoluteUrl(seo.url || routePath));
-  const image = escapeHtml(seo.image || "");
+  const image = escapeHtml(seo.image || DEFAULT_SOCIAL_IMAGE);
+  const lang = routePath.includes("تصليح-مكيفات") ? "ar" : "en";
 
   const tags = [
     `<title>${title}</title>`,
@@ -89,16 +94,19 @@ function buildHeadMarkup({ routePath, seo, schema }) {
     `<meta name="author" content="${author}" />`,
     `<meta name="robots" content="index, follow" />`,
     `<link rel="canonical" href="${url}" />`,
+    `<link rel="alternate" hreflang="${lang}" href="${url}" />`,
+    `<link rel="alternate" hreflang="x-default" href="${url}" />`,
     `<meta property="og:type" content="${seo.ogType || "website"}" />`,
-    `<meta property="og:locale" content="en_US" />`,
+    `<meta property="og:locale" content="${lang === "ar" ? "ar_AE" : "en_US"}" />`,
     `<meta property="og:title" content="${title}" />`,
     description ? `<meta property="og:description" content="${description}" />` : "",
     `<meta property="og:url" content="${url}" />`,
-    image ? `<meta property="og:image" content="${image}" />` : "",
+    `<meta property="og:image" content="${image}" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
+    `<meta name="twitter:site" content="@FAJTechnical" />`,
     `<meta name="twitter:title" content="${title}" />`,
     description ? `<meta name="twitter:description" content="${description}" />` : "",
-    image ? `<meta name="twitter:image" content="${image}" />` : "",
+    `<meta name="twitter:image" content="${image}" />`,
     `<script type="application/ld+json" data-route-schema="${escapeHtml(routePath)}">${serializeJsonLd(schema)}</script>`,
   ].filter(Boolean);
 
@@ -118,7 +126,10 @@ function getAllRouteEntries(rootDir) {
     servicesPageData.seo,
     buildServicesHubSchema({
       seo: servicesPageData.seo,
-      services: servicesPageData.services,
+      services: SERVICE_LINES.map((line) => ({
+        title: line.name,
+        btnLink: line.path,
+      })),
     })
   );
 
@@ -211,6 +222,81 @@ function getAllRouteEntries(rootDir) {
     buildSimplePageSchema({ seo: blogsSeo, pageType: "CollectionPage" })
   );
 
+  // Helper builders for area & brand lists used by hubs and sub-services
+  const routerPaths = extractRoutesFromRouter(rootDir);
+  const acAreas = routerPaths.filter((p) =>
+    p.startsWith("/services/air-conditioning-repair/coverage-area/") &&
+    p !== "/services/air-conditioning-repair/coverage-area/"
+  );
+  const haAreas = routerPaths.filter((p) =>
+    p.startsWith("/services/home-appliances-repair/coverage-area/") &&
+    p !== "/services/home-appliances-repair/coverage-area/"
+  );
+  const acBrands = routerPaths.filter((p) =>
+    p.startsWith("/services/air-conditioning-repair/brands/") &&
+    p !== "/services/air-conditioning-repair/brands/"
+  );
+  const haBrands = routerPaths.filter((p) =>
+    p.startsWith("/services/home-appliances-repair/brands/") &&
+    p !== "/services/home-appliances-repair/brands/"
+  );
+  const coffeeBrands = routerPaths.filter((p) =>
+    p.startsWith("/services/coffee-machine/brands/") &&
+    p !== "/services/coffee-machine/brands/"
+  );
+
+  const toAreaObjects = (paths) =>
+    paths.map((p) => ({
+      name: slugToTitle(p.split("/").filter(Boolean).pop())
+        .replace(/^Ac Repair In /i, "")
+        .replace(/^Appliances Repair In /i, ""),
+      url: `${SITE_ORIGIN}${p}`,
+    }));
+
+  const toBrandObjects = (paths) =>
+    paths.map((p) => ({
+      name: slugToTitle(p.split("/").filter(Boolean).pop()),
+      url: `${SITE_ORIGIN}${p}`,
+    }));
+
+  const acAreaObjects = toAreaObjects(acAreas);
+  const haAreaObjects = toAreaObjects(haAreas);
+  const acBrandObjects = toBrandObjects(acBrands);
+  const haBrandObjects = toBrandObjects(
+    haBrands.filter((p) => !p.includes("sage-coffee-machine"))
+  );
+  const coffeeBrandObjects = [
+    ...toBrandObjects(coffeeBrands),
+    {
+      name: "Sage",
+      url: `${SITE_ORIGIN}/services/home-appliances-repair/brands/sage-coffee-machine-repair-and-service-in-dubai/`,
+    },
+  ];
+  const vacuumBrandObjects = [
+    {
+      name: "Ecovacs",
+      url: `${SITE_ORIGIN}/services/home-appliances-repair/ecovacs-vacuum-cleaner-repair-and-service-in-dubai/`,
+    },
+    {
+      name: "Roborock",
+      url: `${SITE_ORIGIN}/services/home-appliances-repair/roborock-vacuum-cleaner-repair-service-in-dubai/`,
+    },
+    { name: "Dyson" },
+    { name: "Shark" },
+    { name: "Dreame" },
+    { name: "Xiaomi" },
+  ];
+  const kitchenBrandObjects = [
+    {
+      name: "Rational",
+      url: `${SITE_ORIGIN}/services/kitchen-equipment-maintenance/rational-commercial-kitchen-equipment-repair-and-maintenance-service-dubai/`,
+    },
+    {
+      name: "Unox",
+      url: `${SITE_ORIGIN}/services/kitchen-equipment-maintenance/unox-commercial-oven-repair-and-maintenance-service-dubai/`,
+    },
+  ];
+
   // 6. Consolidated Service Pages (Air Purifier & Garment Steamer)
   for (const data of [airPurifierHumidifierData, garmentSteamerData]) {
     const routePath = new URL(data.seo.url).pathname;
@@ -229,6 +315,8 @@ function getAllRouteEntries(rootDir) {
         parentServiceUrl: `${SITE_ORIGIN}/services/home-appliances-repair/`,
         pricingItems: data.pricing?.items || [],
         faqs: data.faqs?.items || [],
+        areas: haAreaObjects,
+        brands: data.brands?.items || [],
       })
     );
   }
@@ -281,28 +369,6 @@ function getAllRouteEntries(rootDir) {
   }
 
   // 8. Remaining Router Paths (Service Line Hubs, Coverage Hubs, Areas, Brand Hubs, Brands, Sub-services)
-  const routerPaths = extractRoutesFromRouter(rootDir);
-  const acAreas = routerPaths.filter((p) =>
-    p.startsWith("/services/air-conditioning-repair/coverage-area/") &&
-    p !== "/services/air-conditioning-repair/coverage-area/"
-  );
-  const haAreas = routerPaths.filter((p) =>
-    p.startsWith("/services/home-appliances-repair/coverage-area/") &&
-    p !== "/services/home-appliances-repair/coverage-area/"
-  );
-  const acBrands = routerPaths.filter((p) =>
-    p.startsWith("/services/air-conditioning-repair/brands/") &&
-    p !== "/services/air-conditioning-repair/brands/"
-  );
-  const haBrands = routerPaths.filter((p) =>
-    p.startsWith("/services/home-appliances-repair/brands/") &&
-    p !== "/services/home-appliances-repair/brands/"
-  );
-  const coffeeBrands = routerPaths.filter((p) =>
-    p.startsWith("/services/coffee-machine/brands/") &&
-    p !== "/services/coffee-machine/brands/"
-  );
-
   const routeFaqMap = {
     "/services/plumbing-services-in-dubai/": "data/PlumbingServiceFAQs.json",
     "/services/electrical-services-in-dubai/": "data/ElectricalServiceFAQs.json",
@@ -500,7 +566,8 @@ function getAllRouteEntries(rootDir) {
 
     // Service Line Hubs (2 segments under /services/<line>/)
     if (segments[0] === "services" && segments.length === 2) {
-      const lineName = slugToTitle(segments[1]);
+      const lineConfig = SERVICE_LINE_BY_PATH[routePath];
+      const lineName = lineConfig?.name || slugToTitle(segments[1]);
       const lineFaqPath = routeFaqMap[routePath];
       const lineFaqs = lineFaqPath
         ? readJsonIfExists(path.join(rootDir, "public", lineFaqPath)) || []
@@ -520,7 +587,15 @@ function getAllRouteEntries(rootDir) {
         seo,
         buildServiceLineHubSchema({
           seo,
-          service: { name: lineName, serviceType: lineName, description: seo.description },
+          service: {
+            name: lineName,
+            serviceType: lineConfig?.serviceType || lineName,
+            description: seo.description,
+          },
+          subServices: (lineConfig?.subServices || []).map((sub) => ({
+            name: sub.name,
+            url: `${SITE_ORIGIN}${sub.path}`,
+          })),
           faqs: lineFaqs,
         })
       );
@@ -559,6 +634,23 @@ function getAllRouteEntries(rootDir) {
           { name: pageName, url: fullUrl },
         ],
       };
+      let subAreas = [];
+      let subBrands = [];
+      if (routePath.startsWith("/services/air-conditioning-repair/")) {
+        subAreas = acAreaObjects;
+        subBrands = acBrandObjects;
+      } else if (routePath === "/services/home-appliances-repair/robot-vacuum-cleaner-repair/") {
+        subAreas = haAreaObjects;
+        subBrands = vacuumBrandObjects;
+      } else if (routePath.startsWith("/services/home-appliances-repair/")) {
+        subAreas = haAreaObjects;
+        subBrands = haBrandObjects;
+      } else if (routePath.startsWith("/services/coffee-machine/")) {
+        subBrands = coffeeBrandObjects;
+      } else if (routePath.startsWith("/services/kitchen-equipment-maintenance/")) {
+        subBrands = kitchenBrandObjects;
+      }
+
       addEntry(
         routePath,
         seo,
@@ -567,6 +659,8 @@ function getAllRouteEntries(rootDir) {
           service: { name: pageName, serviceType: pageName, description: seo.description },
           parentServiceUrl: `${SITE_ORIGIN}${parentPath}`,
           faqs: pageFaqs,
+          areas: subAreas,
+          brands: subBrands,
           inLanguage: isArabicAc ? "ar" : "en",
         })
       );

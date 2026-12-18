@@ -41,9 +41,12 @@ export function buildBreadcrumbNode(breadcrumbs = [], pageUrl) {
       ? breadcrumbs
       : [{ name: "Home", url: `${SITE_ORIGIN}/` }];
 
+  const lastCrumbName = safeCrumbs[safeCrumbs.length - 1]?.name;
+
   return {
     "@type": "BreadcrumbList",
     "@id": `${normalizedPageUrl}#breadcrumb`,
+    name: lastCrumbName ? `${lastCrumbName} Breadcrumb` : "Breadcrumb",
     itemListElement: safeCrumbs.map((crumb, index) => ({
       "@type": "ListItem",
       position: index + 1,
@@ -189,21 +192,19 @@ export function buildServicesHubSchema({ seo, services = [] }) {
         isPartOf: { "@id": WEBSITE_ID },
         about: { "@id": ORG_ID },
         breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
-        mainEntity: { "@id": `${pageUrl}#services` },
+        mainEntity: { "@id": `${pageUrl}#catalog` },
         inLanguage: "en",
       },
       buildBreadcrumbNode(breadcrumbs, pageUrl),
       {
-        "@type": "ItemList",
-        "@id": `${pageUrl}#services`,
+        "@type": "OfferCatalog",
+        "@id": `${pageUrl}#catalog`,
         name: "FAJ repair and maintenance services in Dubai",
-        numberOfItems: validServices.length,
-        itemListElement: validServices.map((item, index) => {
+        itemListElement: validServices.map((item) => {
           const itemUrl = toAbsoluteUrl(item.btnLink);
           return {
-            "@type": "ListItem",
-            position: index + 1,
-            item: {
+            "@type": "Offer",
+            itemOffered: {
               "@type": "Service",
               "@id": `${itemUrl}#service`,
               name: item.title,
@@ -286,6 +287,8 @@ export function buildSubServiceSchema({
   pricingItems = [],
   faqs = [],
   video,
+  areas = [],
+  brands = [],
   inLanguage = "en",
 }) {
   const pageUrl = toAbsoluteUrl(seo?.url);
@@ -296,14 +299,39 @@ export function buildSubServiceSchema({
     "@id": `${pageUrl}#service`,
     name: service.name || seo?.title || "",
     serviceType: service.serviceType || service.name || "",
-    ...(service.category ? { category: service.category } : {}),
+    ...(parentServiceUrl
+      ? {
+          category: { "@id": `${toAbsoluteUrl(parentServiceUrl)}#service` },
+          isRelatedTo: { "@id": `${toAbsoluteUrl(parentServiceUrl)}#service` },
+        }
+      : service.category
+        ? { category: service.category }
+        : {}),
     description: service.description || seo?.description || "",
     url: pageUrl,
     provider: { "@id": ORG_ID },
-    ...(parentServiceUrl
-      ? { isRelatedTo: { "@id": `${toAbsoluteUrl(parentServiceUrl)}#service` } }
+    areaServed:
+      Array.isArray(areas) && areas.length > 0
+        ? areas.map((area) => ({
+            "@type": "Place",
+            name: area.name,
+            ...(area.url ? { "@id": `${toAbsoluteUrl(area.url)}#place`, url: toAbsoluteUrl(area.url) } : {}),
+            containedInPlace: {
+              "@type": "City",
+              name: "Dubai",
+              sameAs: "https://en.wikipedia.org/wiki/Dubai",
+            },
+          }))
+        : { "@type": "City", name: "Dubai", sameAs: "https://en.wikipedia.org/wiki/Dubai" },
+    ...(Array.isArray(brands) && brands.length > 0
+      ? {
+          brand: brands.map((b) => ({
+            "@type": "Brand",
+            name: typeof b === "string" ? b : b.name,
+            ...(b?.url ? { "@id": `${toAbsoluteUrl(b.url)}#brand`, url: toAbsoluteUrl(b.url) } : {}),
+          })),
+        }
       : {}),
-    areaServed: { "@type": "City", name: "Dubai", sameAs: "https://en.wikipedia.org/wiki/Dubai" },
     providerMobility: "dynamic",
     availableChannel: {
       "@type": "ServiceChannel",
@@ -399,6 +427,7 @@ export function buildCoverageAreaHubSchema({ seo, areas = [], faqs = [] }) {
     },
   ];
 
+
   const faqNode = buildFaqNode(faqs, pageUrl);
   if (faqNode) graph.push(faqNode);
 
@@ -471,6 +500,7 @@ export function buildAreaPageSchema({
     },
   ];
 
+
   const faqNode = buildFaqNode(faqs, pageUrl);
   if (faqNode) graph.push(faqNode);
 
@@ -518,6 +548,7 @@ export function buildBrandHubSchema({ seo, brands = [], faqs = [] }) {
       }),
     },
   ];
+
 
   const faqNode = buildFaqNode(faqs, pageUrl);
   if (faqNode) graph.push(faqNode);
@@ -595,6 +626,7 @@ export function buildBrandPageSchema({
     },
   ];
 
+
   const faqNode = buildFaqNode(faqs, pageUrl);
   if (faqNode) graph.push(faqNode);
 
@@ -635,6 +667,7 @@ export function buildContactPageSchema({ seo, faqs = [] }) {
     },
     buildBreadcrumbNode(seo?.breadcrumbs, pageUrl),
   ];
+
 
   const faqNode = buildFaqNode(faqs, pageUrl);
   if (faqNode) graph.push(faqNode);
@@ -757,6 +790,7 @@ export function buildBlogPostSchema({ seo, post = {}, faqs = [], video }) {
       inLanguage: "en",
     },
   ];
+
 
   const faqNode = buildFaqNode(faqs, pageUrl);
   if (faqNode) graph.push(faqNode);
